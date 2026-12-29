@@ -1,4 +1,4 @@
-# Muslihiddinlie
+# uzbek-agent
 
 O'zbek tiliga moslangan, tool calling'da kuchli ochiq vaznli agent loyihasi.
 
