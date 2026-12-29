@@ -1,4 +1,4 @@
-# uzbek-agent
+# UzbekClausesForLLMs
 
 O'zbek tiliga moslangan, tool calling'da kuchli ochiq vaznli agent loyihasi.
 
