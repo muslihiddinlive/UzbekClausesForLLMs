@@ -1,29 +1,23 @@
-# HOLAT (oxirgi yangilanish: 29.12.2026). Yangi suhbatda avval shuni o'qing
+# HOLAT (30.12.2026). Yangi suhbatda avval shuni o'qing
 
 ## Qayerda qoldik
-Egasi `data.txt` ga birinchi 20 ta misolni yozishni boshlayapti (10 oddiy savol, 5 asbob, 5 ruxsat).
-Hali bitta ham misol tekshirilmagan.
+`data/data.txt`: 155 / 300 misol. Qolgan 145 tasi uchun DeepSeek prompti berilgan:
+55 fayl o'chirish (yangi nom va tuzilish), 50 yangi savol, 25 aniqlashtirish, 15 kasb (avval savol), 50 tadan.
 
-## Keyingi qadamlar
-1. 20 misol -> Claude faqat xatolarini ko'rsatadi -> `data.jsonl` (skript `suhbat.md` da).
-2. 300 taga yetkazish: 100 oddiy, 100 asbob, 50 ruxsat, 30 kasb, 20 "bilmayman".
-3. Kaggle'da LoRA -> merge -> GGUF -> `ollama create`. (Akkaunt hali tekshirilmagan.)
-4. Keyin: ovoz, ulanishlar, Windows -> Linux -> Android.
-
-## Maqsad
-O'zbekcha ravon, tool calling'da kuchli, qisqa va forward-thinker ochiq agent.
-Abliterated asos; o'chirish/yuborishdan oldin ruxsat so'raydi (ilova kodida ham majburiy).
-Batafsil: `gaplar/001-talablar.md`.
+## Keyin
+300 misol -> Kaggle'da LoRA (boshlang'ich: Qwen3.5-4B, HF safetensors; 9B xotiraga tor) -> merge -> GGUF -> Ollama.
 
 ## Muhit
-Windows 11, 16 GB, Iris Xe. Ollama 0.40.26, `huihui_ai/qwen3.5-abliterated:4b`, Claude Code 2.1.358.
-Hal qilinmagan: Claude Code'da "API error, retrying". `ollama run` ishlaydi, sekin.
+Windows 11, 16 GB, Iris Xe. Ollama; o'rnatilgan `huihui_ai/qwen3.5-abliterated:9b` (4b o'chirilgan), sekin.
+`setx OLLAMA_CONTEXT_LENGTH 8192` tavsiya qilingan. PowerShell'da `Gate` ruxsat funksiyasi sinalgan.
 
-## Test
-delete_file to'g'ri | Telegram: ism "Aliga" bo'lib ketdi | o'zbekcha matn yomon.
+## 9B sinovi
+Oddiy savol: yaxshi. Asbob tanlash: to'g'ri. Ism: "Aliga" (kerak "Ali").
+Bir marta asbob chaqirmay matnda so'radi. Tizim ko'rsatmasisiz savolga send_message chaqirgan (4b/9b beqaror).
 
-## Qoidalar
-- Javoblar o'zbekcha, qisqa, amaliy.
-- O'qitish misollarini egasi yozadi; Claude javoblari dataset emas.
-- "Push qil" = yangi gaplar `gaplar/` ga, holat shu faylga.
-- Litsenziya hozircha yo'q. Token faylga yozilmaydi; ish tugagach egasi revoke qiladi.
+## Eslatmalar
+- O'qitish skriptida rad etish misollari asbob natijasi (tool: rad etildi) formatiga o'girilsin.
+- Qo'shimcha kesish kodda: avval ism kontaktdan o'zicha qidirilsin.
+- Public qilishdan oldin: shaxsiy ma'lumot va token yo'qligi tekshirilsin.
+- Claude javoblari dataset emas; Claude faqat format va xatolarni tuzatadi.
+- Litsenziya hozircha yo'q.
