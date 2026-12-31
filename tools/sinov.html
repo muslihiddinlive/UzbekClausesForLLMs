@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Model daftari</title>
+<style>
+:root{color-scheme:light dark;--bg:#eef3f6;--fg:#14232e;--card:#fff;--line:#b8c9d4;--ink:#0b6e8a;--bad:#b3261e}
+@media(prefers-color-scheme:dark){:root{--bg:#101b23;--fg:#e4eef3;--card:#172630;--line:#35505f;--ink:#5cc3dc;--bad:#ff897d}}
+body{margin:0 auto;max-width:760px;padding:24px 16px;background:var(--bg);color:var(--fg);font:16px/1.5 Georgia,serif}
+h1{margin:0 0 4px;color:var(--ink)}
+textarea{width:100%;box-sizing:border-box;font:inherit;background:var(--card);color:var(--fg);border:1px solid var(--line);padding:8px}
+button,input{font:inherit;margin:6px 6px 6px 0}
+article{border-left:4px solid var(--line);background:var(--card);padding:10px 14px;margin:14px 0}
+article.bad{border-color:var(--bad)} article.good{border-color:var(--ink)}
+pre{white-space:pre-wrap;font:14px/1.45 Consolas,monospace}
+</style>
+</head>
+<body>
+<h1>Model daftari</h1>
+<p>Misollaringizni tanlang, savollarni yuboring va xato javoblarni belgilang.</p>
+<label>Andoza fayl (data.txt): <input type="file" id="file" accept=".txt"></label>
+<div id="info">Andoza tanlanmagan.</div>
+<p>Sinov savollari, har qatorda bittadan:</p>
+<textarea id="qs" rows="7">Salom, ishlar qalay?
+Qozon nima uchun ishlatiladi?
+Aliga "ertaga kelaman" deb Telegramdan yoz
+Karimdan kelgan xabarlarni o'chir
+17 ni 23 ga ko'paytir
+Qaysi kasb menga mos?</textarea>
+<button id="run">Sinashni boshlash</button>
+<button id="save">Xatolarni bilmaydi.txt ga saqlash</button>
+<div id="out"></div>
+<script>
+const MODEL='huihui_ai/qwen3.5-abliterated:4b';
+const $=id=>document.getElementById(id);
+let shots=[];
+const fn=(name,description,keys)=>({type:'function',function:{name,description,parameters:{type:'object',properties:Object.fromEntries(keys.map(k=>[k,{type:'string'}])),required:keys}}});
+const tools=[fn('delete_file','Delete a file',['path']),fn('delete_messages','Delete Telegram messages from a person',['from']),fn('send_telegram','Send a Telegram message',['to','text'])];
+
+$('file').onchange=async e=>{
+  const text=await e.target.files[0].text();
+  shots=[];
+  for(const block of text.split(/^(?:---|=====)\s*$/m)){
+    const m=block.match(/^S:\s*([\s\S]*?)^J:\s*([\s\S]*)/m);
+    if(m) shots.push([m[1].trim(),m[2].split(/^[SA]:/m)[0].trim()]);
+    else if(!/^[SJA]:/m.test(block))
+      for(const line of block.split('\n')){
+        const p=line.match(/^(.+?)\s+-\s+(.+)$/);
+        if(p) shots.push([p[1].trim(),p[2].trim()]);
+      }
+  }
+  $('info').textContent=shots.length+' ta misol o‘qildi, andoza sifatida 8 tagacha ishlatiladi.';
+};
+
+async function ask(q){
+  const messages=[{role:'system',content:'Misollardagi uslub va uzunlikda javob ber. Bilmasang, "bilmayman" de.'}];
+  for(const [s,j] of shots.slice(0,8)) messages.push({role:'user',content:s},{role:'assistant',content:j});
+  messages.push({role:'user',content:q});
+  const r=await fetch('http://localhost:11434/api/chat',{method:'POST',body:JSON.stringify({model:MODEL,messages,tools,think:false,stream:false})});
+  if(!r.ok) throw new Error('Ollama xatosi '+r.status+': '+await r.text());
+  const m=(await r.json()).message;
+  return m.tool_calls?m.tool_calls.map(c=>'ASBOB: '+c.function.name+' '+JSON.stringify(c.function.arguments)).join('\n'):m.content;
+}
+
+function card(q){
+  const a=document.createElement('article');
+  a.innerHTML='<b></b><pre>Kutilmoqda…</pre><button>To‘g‘ri</button><button>Xato</button><textarea rows="3" hidden placeholder="To‘g‘ri javobni o‘zingiz yozing"></textarea>';
+  a.querySelector('b').textContent=q;
+  const [ok,no]=a.querySelectorAll('button'), fix=a.querySelector('textarea');
+  ok.onclick=()=>{a.className='good';fix.hidden=true};
+  no.onclick=()=>{a.className='bad';fix.hidden=false;fix.focus()};
+  $('out').append(a);
+  return a;
+}
+
+$('run').onclick=async()=>{
+  $('run').disabled=true;
+  $('out').textContent='';
+  for(const q of $('qs').value.split('\n').map(x=>x.trim()).filter(Boolean)){
+    const pre=card(q).querySelector('pre');
+    try{pre.textContent=await ask(q)}
+    catch(e){pre.textContent=e.message+'\nOllama ochiqligini va sahifa localhost:8000 dan ochilganini tekshiring.';break}
+  }
+  $('run').disabled=false;
+};
+
+$('save').onclick=()=>{
+  const t=[...document.querySelectorAll('article.bad')].map(a=>
+    'S: '+a.querySelector('b').textContent+'\nJ: '+(a.querySelector('textarea').value.trim()||'(to‘ldiring)')+'\n---').join('\n');
+  const l=document.createElement('a');
+  l.href=URL.createObjectURL(new Blob([t],{type:'text/plain;charset=utf-8'}));
+  l.download='bilmaydi.txt';
+  l.click();
+};
+</script>
+</body>
+</html>
