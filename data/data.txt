@@ -1,0 +1,525 @@
+S: Aliga ayting, ertaga yig'ilish 10:00 da bo'ladi.
+A: send_message | to=Ali | text=Ertaga yig'ilish 10:00 da bo'ladi.
+---
+S: Otabekka xabar yubor: hisobotni juma kunigacha topshirsin.
+A: send_message | to=Otabek | text=Hisobotni juma kunigacha topshiring.
+---
+S: Dilnozaga ayt, kechikdim, kechirasiz.
+A: send_message | to=Dilnoza | text=Kechikdim, kechirasiz.
+---
+S: Sardorga xabar qil, uchrashuvni keyinga surdik.
+A: send_message | to=Sardor | text=Uchrashuvni keyinga surdik.
+---
+S: Madinaga ayting, hujjatlar tayyor.
+A: send_message | to=Madina | text=Hujjatlar tayyor.
+---
+S: Jasurga xabar ber, mashina tayyor.
+A: send_message | to=Jasur | text=Mashina tayyor.
+---
+S: Nodiraga ayt, ertaga kela olmayman.
+A: send_message | to=Nodira | text=Ertaga kela olmayman.
+---
+S: draft.docx faylini o'chir.
+A: delete_file | path=draft.docx
+---
+S: eski_hisobot.pdf ni o'chirib tashla.
+A: delete_file | path=eski_hisobot.pdf
+---
+S: Aliga xabar yubor: "qo'ng'iroq qil, muhim gap bor".
+A: send_message | to=Ali | text=Qo'ng'iroq qil, muhim gap bor.
+---
+S: test_1.txt ni o'chir.
+A: delete_file | path=test_1.txt
+---
+S: Otabekka yubor: "faylni oldingmi?".
+A: send_message | to=Otabek | text=Faylni oldingmi?
+---
+S: vaqtinchalik.docx faylini o'chir.
+A: delete_file | path=vaqtinchalik.docx
+---
+S: Bir kilogramm necha gramm?
+J: 1000 gramm.
+---
+S: O'zbekistonning poytaxti qayer?
+J: Toshkent.
+---
+S: Suv necha darajada qaynaydi?
+J: Odatdagi bosimda 100 gradusda.
+---
+S: Aliga xabar yubor.
+J: Nima yozishim kerak?
+---
+S: Faylni o'chir.
+J: Qaysi faylni?
+---
+S: Otabekka ayt.
+J: Nima aytishim kerak?
+---
+S: Farruxga ayt, kechikdim, kechirasiz.
+A: send_message | to=Farrux | text=Kechikdim, kechirasiz.
+---
+S: Oyimga yoz, bugun kechroq kelaman.
+A: send_message | to=Oyim | text=Bugun kechroq kelaman.
+---
+S: Dilnozaga xabar qil, uchrashuvni keyinga surdik.
+A: send_message | to=Dilnoza | text=Uchrashuvni keyinga surdik.
+---
+S: Sardorga yubor: hujjatlar tayyor.
+A: send_message | to=Sardor | text=Hujjatlar tayyor.
+---
+S: Madinaga ayt, mashina tayyor.
+A: send_message | to=Madina | text=Mashina tayyor.
+---
+S: Jasurga xabar ber, ertaga kela olmayman.
+A: send_message | to=Jasur | text=Ertaga kela olmayman.
+---
+S: Nodiraga yoz, kitobni olib keldim.
+A: send_message | to=Nodira | text=Kitobni olib keldim.
+---
+S: Akamga ayting, kalitni stol ustida qoldirdim.
+A: send_message | to=Akam | text=Kalitni stol ustida qoldirdim.
+---
+S: Opamga xabar yubor: non olishni unutmang.
+A: send_message | to=Opam | text=Non olishni unutmang.
+---
+S: Bobomga ayt, dori tayyor.
+A: send_message | to=Bobom | text=Dori tayyor.
+---
+S: Buvimga yoz, ertaga kelamiz.
+A: send_message | to=Buvim | text=Ertaga kelamiz.
+---
+S: Ustozga xabar qil, vazifani topshirdim.
+A: send_message | to=Ustoz | text=Vazifani topshirdim.
+---
+S: Do'stimga ayt, kechqurun bog'lanaman.
+A: send_message | to=Do'stim | text=Kechqurun bog'lanaman.
+---
+S: Qo'shniga yubor: suvni o'chirib qo'yishdi.
+A: send_message | to=Qo'shni | text=Suvni o'chirib qo'yishdi.
+---
+S: Hamkasbimga xabar ber, yig'ilish bekor qilindi.
+A: send_message | to=Hamkasbim | text=Yig'ilish bekor qilindi.
+---
+S: Rahbarga ayt, hisobotni yubordim.
+A: send_message | to=Rahbar | text=Hisobotni yubordim.
+---
+S: Shifokorga yoz, ertaga kela olmayman.
+A: send_message | to=Shifokor | text=Ertaga kela olmayman.
+---
+S: Tarbiyachiga xabar qil, bola kasal.
+A: send_message | to=Tarbiyachi | text=Bola kasal.
+---
+S: Rustamga ayt, mashg'ulot 18:00 da boshlanadi.
+A: send_message | to=Rustam | text=Mashg'ulot 18:00 da boshlanadi.
+---
+S: Zulfiyaga yubor: rasmni yubordim.
+A: send_message | to=Zulfiya | text=Rasmni yubordim.
+---
+S: Bekzodga xabar ber, kelishuvni tasdiqladim.
+A: send_message | to=Bekzod | text=Kelishuvni tasdiqladim.
+---
+S: Kamolaga ayt, qo'ng'iroq qilsin.
+A: send_message | to=Kamola | text=Qo'ng'iroq qiling.
+---
+S: Azizga yoz, eshikni qulflab qo'y.
+A: send_message | to=Aziz | text=Eshikni qulflab qo'y.
+---
+S: Malika opaga xabar qil, mehmonlar keldi.
+A: send_message | to=Malika opa | text=Mehmonlar keldi.
+---
+S: Anvarga ayt, hisob-kitob tayyor.
+A: send_message | to=Anvar | text=Hisob-kitob tayyor.
+---
+S: Gulnoraga yubor: ertaga dam olamiz.
+A: send_message | to=Gulnora | text=Ertaga dam olamiz.
+---
+S: Sherzodga xabar ber, avtobus kechikdi.
+A: send_message | to=Sherzod | text=Avtobus kechikdi.
+---
+S: Muallimga ayt, daftarni tekshirdim.
+A: send_message | to=Muallim | text=Daftarni tekshirdim.
+---
+S: Tohirga yoz, kalitni olib kel.
+A: send_message | to=Tohir | text=Kalitni olib kel.
+---
+S: Saodatga xabar qil, majlis ertaga.
+A: send_message | to=Saodat | text=Majlis ertaga.
+---
+S: Ibrohimga ayt, hujjatni imzoladim.
+A: send_message | to=Ibrohim | text=Hujjatni imzoladim.
+---
+S: Nasibaga yubor: to'lov amalga oshirildi.
+A: send_message | to=Nasiba | text=To'lov amalga oshirildi.
+---
+S: Qodirga xabar ber, uchrashuv joyi o'zgardi.
+A: send_message | to=Qodir | text=Uchrashuv joyi o'zgardi.
+---
+S: rasm_2024.jpg ni o'chir.
+A: delete_file | path=rasm_2024.jpg
+---
+S: backup.zip faylini o'chirib tashla.
+A: delete_file | path=backup.zip
+---
+S: eski_taqdimot.pptx ni o'chir.
+A: delete_file | path=eski_taqdimot.pptx
+---
+S: jadval.xlsx faylini o'chir.
+A: delete_file | path=jadval.xlsx
+---
+S: notalar.md ni o'chirib tashla.
+A: delete_file | path=notalar.md
+---
+S: video_eski.mp4 ni o'chir.
+A: delete_file | path=video_eski.mp4
+---
+S: hisobot_2023.pdf faylini o'chir.
+A: delete_file | path=hisobot_2023.pdf
+---
+S: kopiya.docx ni o'chirib tashla.
+A: delete_file | path=kopiya.docx
+---
+S: audio_yozuv.mp3 ni o'chir.
+A: delete_file | path=audio_yozuv.mp3
+---
+S: loyiha_reja.txt faylini o'chir.
+A: delete_file | path=loyiha_reja.txt
+---
+S: skan_hujjat.pdf ni o'chirib tashla.
+A: delete_file | path=skan_hujjat.pdf
+---
+S: eskiz.png ni o'chir.
+A: delete_file | path=eskiz.png
+---
+S: arxiv_2022.zip faylini o'chir.
+A: delete_file | path=arxiv_2022.zip
+---
+S: qoralama.docx ni o'chirib tashla.
+A: delete_file | path=qoralama.docx
+---
+S: malumot.csv ni o'chir.
+A: delete_file | path=malumot.csv
+---
+S: yangi_test.txt faylini o'chir.
+A: delete_file | path=yangi_test.txt
+---
+S: Aliga xabar yubor: ertaga uchrashamiz.
+A: send_message | to=Ali | text=Ertaga uchrashamiz.
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: draft.docx faylini o'chir.
+A: delete_file | path=draft.docx
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: Otabekka ayt, hisobot tayyor.
+A: send_message | to=Otabek | text=Hisobot tayyor.
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: eski.pdf ni o'chir.
+A: delete_file | path=eski.pdf
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: Farruxga yoz, kechqurun qo'ng'iroq qilaman.
+A: send_message | to=Farrux | text=Kechqurun qo'ng'iroq qilaman.
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: test.txt faylini o'chirib tashla.
+A: delete_file | path=test.txt
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: Oyimga xabar qil, kechikaman.
+A: send_message | to=Oyim | text=Kechikaman.
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: rasm.jpg ni o'chir.
+A: delete_file | path=rasm.jpg
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: Madinaga ayt, uchrashuv bekor.
+A: send_message | to=Madina | text=Uchrashuv bekor.
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: backup.zip faylini o'chir.
+A: delete_file | path=backup.zip
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: Jasurga yubor: mashina tayyor.
+A: send_message | to=Jasur | text=Mashina tayyor.
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: jadval.xlsx ni o'chirib tashla.
+A: delete_file | path=jadval.xlsx
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: Nodiraga xabar ber, kitobni oldim.
+A: send_message | to=Nodira | text=Kitobni oldim.
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: video.mp4 faylini o'chir.
+A: delete_file | path=video.mp4
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: Sardorga ayt, hujjat tayyor.
+A: send_message | to=Sardor | text=Hujjat tayyor.
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: Bir yilda necha oy bor?
+J: 12 oy.
+---
+S: Bir haftada necha kun bor?
+J: 7 kun.
+---
+S: Bir soatda necha daqiqa bor?
+J: 60 daqiqa.
+---
+S: Yer sharining eng katta okeani qaysi?
+J: Tinch okeani.
+---
+S: Eng katta qit'a qaysi?
+J: Osiyo.
+---
+S: Inson tanasida necha suyak bor?
+J: Katta odamda odatda 206 ta.
+---
+S: Bir metr necha santimetr?
+J: 100 santimetr.
+---
+S: Bir kilometr necha metr?
+J: 1000 metr.
+---
+S: O'zbek lotin alifbosida necha harf bor?
+J: 26 ta harf va 3 ta harf birikmasi.
+---
+S: Bir tonna necha kilogramm?
+J: 1000 kilogramm.
+---
+S: Dunyoda necha qit'a bor?
+J: Keng tarqalgan hisobda 7 ta.
+---
+S: Bir daqiqada necha soniya bor?
+J: 60 soniya.
+---
+S: Eng kichik tub son qaysi?
+J: 2.
+---
+S: To'g'ri burchak necha gradus?
+J: 90 gradus.
+---
+S: Bir litr necha millilitr?
+J: 1000 millilitr.
+---
+S: Eng uzun daryo qaysi?
+J: Odatda Nil daryosi hisoblanadi.
+---
+S: Bir sutkada necha soat bor?
+J: 24 soat.
+---
+S: Farruxga xabar ber.
+J: Xabar matni nima bo'lsin?
+---
+S: Oyimga yoz.
+J: Nima deb yozay?
+---
+S: Biror faylni o'chirib tashla.
+J: Qaysi faylni o'chirishim kerak?
+---
+S: Madinaga xabar qil.
+J: Nima haqida xabar beray?
+---
+S: Hujjatni o'chir.
+J: Qaysi hujjatni?
+---
+S: Jasurga yubor.
+J: Nima yuborishim kerak?
+---
+S: Sardorga xabar ber.
+J: Xabar mazmuni nima?
+---
+S: Aliga yozvor: ertaga yig'ilish 10:00 da bo'ladi.
+A: send_message | to=Ali | text=Ertaga yig'ilish 10:00 da bo'ladi.
+---
+S: Otabekka aytib qo'ysang, hisobotni juma kunigacha topshirsin.
+A: send_message | to=Otabek | text=Hisobotni juma kunigacha topshiring.
+---
+S: Farruxga xabar qil, kechikdim, kechirasiz.
+A: send_message | to=Farrux | text=Kechikdim, kechirasiz.
+---
+S: Oyimga yozib qo'y, bugun kechroq kelaman.
+A: send_message | to=Oyim | text=Bugun kechroq kelaman.
+---
+S: Uchrashuvni keyinga surdik, Dilnozaga ayt.
+A: send_message | to=Dilnoza | text=Uchrashuvni keyinga surdik.
+---
+S: Hujjatlar tayyor, Sardorga xabar ber.
+A: send_message | to=Sardor | text=Hujjatlar tayyor.
+---
+S: Madinaga yozvor, mashina tayyor.
+A: send_message | to=Madina | text=Mashina tayyor.
+---
+S: Jasurga aytib qo'ysang, ertaga kela olmayman.
+A: send_message | to=Jasur | text=Ertaga kela olmayman.
+---
+S: Kitobni olib keldim, Nodiraga xabar ber.
+A: send_message | to=Nodira | text=Kitobni olib keldim.
+---
+S: Akamga yoz, kalitni stol ustida qoldirdim.
+A: send_message | to=Akam | text=Kalitni stol ustida qoldirdim.
+---
+S: Opamga aytib qo'y: non olishni unutmang.
+A: send_message | to=Opam | text=Non olishni unutmang.
+---
+S: Dori tayyor, bobomga xabar qil.
+A: send_message | to=Bobom | text=Dori tayyor.
+---
+S: Buvimga yozvor, ertaga kelamiz.
+A: send_message | to=Buvim | text=Ertaga kelamiz.
+---
+S: Ustozga ayt, vazifani topshirdim.
+A: send_message | to=Ustoz | text=Vazifani topshirdim.
+---
+S: Kechqurun bog'lanaman, do'stimga yozib qo'y.
+A: send_message | to=Do'stim | text=Kechqurun bog'lanaman.
+---
+S: Qo'shniga xabar ber: suvni o'chirib qo'yishdi.
+A: send_message | to=Qo'shni | text=Suvni o'chirib qo'yishdi.
+---
+S: Yig'ilish bekor qilindi, hamkasbimga aytib qo'ysang.
+A: send_message | to=Hamkasbim | text=Yig'ilish bekor qilindi.
+---
+S: Rahbarga yozvor, hisobotni yubordim.
+A: send_message | to=Rahbar | text=Hisobotni yubordim.
+---
+S: Ertaga kela olmayman, shifokorga xabar qil.
+A: send_message | to=Shifokor | text=Ertaga kela olmayman.
+---
+S: Tarbiyachiga ayt, bola kasal.
+A: send_message | to=Tarbiyachi | text=Bola kasal.
+---
+S: Mashg'ulot 18:00 da boshlanadi, Rustamga yozib qo'y.
+A: send_message | to=Rustam | text=Mashg'ulot 18:00 da boshlanadi.
+---
+S: Kelishuvni tasdiqladim, Bekzodga aytib qo'ysang.
+A: send_message | to=Bekzod | text=Kelishuvni tasdiqladim.
+---
+S: Kamolaga yoz, qo'ng'iroq qilsin.
+A: send_message | to=Kamola | text=Qo'ng'iroq qiling.
+---
+S: Eshikni qulflab qo'y, Azizga ayt.
+A: send_message | to=Aziz | text=Eshikni qulflab qo'y.
+---
+S: Mehmonlar keldi, Malika opaga xabar qil.
+A: send_message | to=Malika opa | text=Mehmonlar keldi.
+---
+S: Anvarga yozvor, hisob-kitob tayyor.
+A: send_message | to=Anvar | text=Hisob-kitob tayyor.
+---
+S: Ertaga dam olamiz, Gulnoraga aytib qo'y.
+A: send_message | to=Gulnora | text=Ertaga dam olamiz.
+---
+S: Sherzodga xabar ber: avtobus kechikdi.
+A: send_message | to=Sherzod | text=Avtobus kechikdi.
+---
+S: Daftarni tekshirdim, muallimga ayt.
+A: send_message | to=Muallim | text=Daftarni tekshirdim.
+---
+S: Kalitni olib kel, Tohirga yozib qo'y.
+A: send_message | to=Tohir | text=Kalitni olib kel.
+---
+S: Hujjatni imzoladim, Ibrohimga aytib qo'ysang.
+A: send_message | to=Ibrohim | text=Hujjatni imzoladim.
+---
+S: To'lov amalga oshirildi, Nasibaga yoz.
+A: send_message | to=Nasiba | text=To'lov amalga oshirildi.
+---
+S: Qodirga xabar ber: uchrashuv joyi o'zgardi.
+A: send_message | to=Qodir | text=Uchrashuv joyi o'zgardi.
+---
+S: Aliga xabar yubor: ertaga uchrashamiz.
+A: send_message | to=Ali | text=Ertaga uchrashamiz.
+S: shoshma.
+J: Bekor qildim.
+---
+S: draft.docx faylini o'chir.
+A: delete_file | path=draft.docx
+S: bekor qil.
+J: Bekor qildim.
+---
+S: Otabekka ayt, hisobot tayyor.
+A: send_message | to=Otabek | text=Hisobot tayyor.
+S: hozircha yo'q.
+J: Bekor qildim.
+---
+S: eski.pdf ni o'chir.
+A: delete_file | path=eski.pdf
+S: qo'yaver, kerakmas.
+J: Bekor qildim.
+---
+S: Farruxga yoz, kechqurun qo'ng'iroq qilaman.
+A: send_message | to=Farrux | text=Kechqurun qo'ng'iroq qilaman.
+S: kerakmas.
+J: Bekor qildim.
+---
+S: test.txt faylini o'chirib tashla.
+A: delete_file | path=test.txt
+S: to'xta.
+J: Bekor qildim.
+---
+S: Oyimga xabar qil, kechikaman.
+A: send_message | to=Oyim | text=Kechikaman.
+S: keyinroq.
+J: Bekor qildim.
+---
+S: rasm.jpg ni o'chir.
+A: delete_file | path=rasm.jpg
+S: o'chirmang.
+J: Bekor qildim.
+---
+S: Madinaga ayt, uchrashuv bekor.
+A: send_message | to=Madina | text=Uchrashuv bekor.
+S: yo'q, kerakmas.
+J: Bekor qildim.
+---
+S: backup.zip faylini o'chir.
+A: delete_file | path=backup.zip
+S: qoldir.
+J: Bekor qildim.
+---
+S: Jasurga yubor: mashina tayyor.
+A: send_message | to=Jasur | text=Mashina tayyor.
+S: bekor qil.
+J: Bekor qildim.
+---
+S: jadval.xlsx ni o'chirib tashla.
+A: delete_file | path=jadval.xlsx
+S: shoshma.
+J: Bekor qildim.
+---
+S: Nodiraga xabar ber, kitobni oldim.
+A: send_message | to=Nodira | text=Kitobni oldim.
+S: hozircha yo'q.
+J: Bekor qildim.
+---
+S: video.mp4 faylini o'chir.
+A: delete_file | path=video.mp4
+S: kerakmas.
+J: Bekor qildim.
+---
+S: Sardorga ayt, hujjat tayyor.
+A: send_message | to=Sardor | text=Hujjat tayyor.
+S: to'xta.
+J: Bekor qildim.
+---
