@@ -1,0 +1,2838 @@
+S: Zubayrga ayting, ertaga yig'ilish 10:00 da bo'ladi.
+A: send_message | to=Zubayr | text=Ertaga yig'ilish 10:00 da bo'ladi.
+---
+S: Azizbekka xabar yubor: hisobotni juma kunigacha topshirsin.
+A: send_message | to=Azizbek | text=Hisobotni juma kunigacha topshiring.
+---
+S: Dilfuzaga ayt, kechikdim, kechirasiz.
+A: send_message | to=Dilfuza | text=Kechikdim, kechirasiz.
+---
+S: Muslihiddinga xabar qil, uchrashuvni keyinga surdik.
+A: send_message | to=Muslihiddin | text=Uchrashuvni keyinga surdik.
+---
+S: Muhammadrizoga ayting, hujjatlar tayyor.
+A: send_message | to=Muhammadrizo | text=Hujjatlar tayyor.
+---
+S: Barnoga xabar ber, mashina tayyor.
+A: send_message | to=Barno | text=Mashina tayyor.
+---
+S: Mustafoga ayt, ertaga kela olmayman.
+A: send_message | to=Mustafo | text=Ertaga kela olmayman.
+---
+S: draft.docx faylini o'chir.
+A: delete_file | path=draft.docx
+---
+S: eski_hisobot.pdf ni o'chirib tashla.
+A: delete_file | path=eski_hisobot.pdf
+---
+S: Durdonaga xabar yubor: "qo'ng'iroq qil, muhim gap bor".
+A: send_message | to=Durdona | text=Qo'ng'iroq qil, muhim gap bor.
+---
+S: test_1.txt ni o'chir.
+A: delete_file | path=test_1.txt
+---
+S: Lazizga yubor: "faylni oldingmi?".
+A: send_message | to=Laziz | text=Faylni oldingmi?
+---
+S: vaqtinchalik.docx faylini o'chir.
+A: delete_file | path=vaqtinchalik.docx
+---
+S: Bir kilogramm necha gramm?
+J: 1000 gramm.
+---
+S: O'zbekistonning poytaxti qayer?
+J: Toshkent.
+---
+S: Suv necha darajada qaynaydi?
+J: Odatdagi bosimda 100 gradusda.
+---
+S: Aliga xabar yubor.
+J: Nima yozishim kerak?
+---
+S: Faylni o'chir.
+J: Qaysi faylni?
+---
+S: Otabekka ayt.
+J: Nima aytishim kerak?
+---
+S: Farruxga ayt, kechikdim, kechirasiz.
+A: send_message | to=Farrux | text=Kechikdim, kechirasiz.
+---
+S: Oyimga yoz, bugun kechroq kelaman.
+A: send_message | to=Oyim | text=Bugun kechroq kelaman.
+---
+S: Jaloliddinga xabar qil, uchrashuvni keyinga surdik.
+A: send_message | to=Jaloliddin | text=Uchrashuvni keyinga surdik.
+---
+S: Sardorga yubor: hujjatlar tayyor.
+A: send_message | to=Sardor | text=Hujjatlar tayyor.
+---
+S: Madinaga ayt, mashina tayyor.
+A: send_message | to=Madina | text=Mashina tayyor.
+---
+S: Mo'minjonga xabar ber, ertaga kela olmayman.
+A: send_message | to=Mo'minjon | text=Ertaga kela olmayman.
+---
+S: Nodiraga yoz, kitobni olib keldim.
+A: send_message | to=Nodira | text=Kitobni olib keldim.
+---
+S: Akamga ayting, kalitni stol ustida qoldirdim.
+A: send_message | to=Akam | text=Kalitni stol ustida qoldirdim.
+---
+S: Opamga xabar yubor: non olishni unutmang.
+A: send_message | to=Opam | text=Non olishni unutmang.
+---
+S: Bobomga ayt, dori tayyor.
+A: send_message | to=Bobom | text=Dori tayyor.
+---
+S: Buvimga yoz, ertaga kelamiz.
+A: send_message | to=Buvim | text=Ertaga kelamiz.
+---
+S: Ustozga xabar qil, vazifani topshirdim.
+A: send_message | to=Ustoz | text=Vazifani topshirdim.
+---
+S: Do'stimga ayt, kechqurun bog'lanaman.
+A: send_message | to=Do'stim | text=Kechqurun bog'lanaman.
+---
+S: Batuhanga yubor: suvni o'chirib qo'yishdi.
+A: send_message | to=Batuhan | text=Suvni o'chirib qo'yishdi.
+---
+S: Hamkasbimga xabar ber, yig'ilish bekor qilindi.
+A: send_message | to=Hamkasbim | text=Yig'ilish bekor qilindi.
+---
+S: Rahbarga ayt, hisobotni yubordim.
+A: send_message | to=Rahbar | text=Hisobotni yubordim.
+---
+S: Nuriddinga yoz, ertaga kela olmayman.
+A: send_message | to=Nuriddin | text=Ertaga kela olmayman.
+---
+S: Ahmetga xabar qil, bola kasal.
+A: send_message | to=Ahmet | text=Bola kasal.
+---
+S: Dilraboga ayt, mashg'ulot 18:00 da boshlanadi.
+A: send_message | to=Dilrabo | text=Mashg'ulot 18:00 da boshlanadi.
+---
+S: Zulfiyaga yubor: rasmni yubordim.
+A: send_message | to=Zulfiya | text=Rasmni yubordim.
+---
+S: Bekzodga xabar ber, kelishuvni tasdiqladim.
+A: send_message | to=Bekzod | text=Kelishuvni tasdiqladim.
+---
+S: Kamolaga ayt, qo'ng'iroq qilsin.
+A: send_message | to=Kamola | text=Qo'ng'iroq qiling.
+---
+S: Mansurga yoz, eshikni qulflab qo'y.
+A: send_message | to=Mansur | text=Eshikni qulflab qo'y.
+---
+S: Malika opaga xabar qil, mehmonlar keldi.
+A: send_message | to=Malika opa | text=Mehmonlar keldi.
+---
+S: Fatmaga ayt, hisob-kitob tayyor.
+A: send_message | to=Fatma | text=Hisob-kitob tayyor.
+---
+S: Gulnoraga yubor: ertaga dam olamiz.
+A: send_message | to=Gulnora | text=Ertaga dam olamiz.
+---
+S: Muhammaddiyorga xabar ber, avtobus kechikdi.
+A: send_message | to=Muhammaddiyor | text=Avtobus kechikdi.
+---
+S: Musfiraga ayt, daftarni tekshirdim.
+A: send_message | to=Musfira | text=Daftarni tekshirdim.
+---
+S: Selinga yoz, kalitni olib kel.
+A: send_message | to=Selin | text=Kalitni olib kel.
+---
+S: Saodatga xabar qil, majlis ertaga.
+A: send_message | to=Saodat | text=Majlis ertaga.
+---
+S: Muhammadga ayt, hujjatni imzoladim.
+A: send_message | to=Muhammad | text=Hujjatni imzoladim.
+---
+S: Zaydga yubor: to'lov amalga oshirildi.
+A: send_message | to=Zayd | text=To'lov amalga oshirildi.
+---
+S: Tuğbaga xabar ber, uchrashuv joyi o'zgardi.
+A: send_message | to=Tuğba | text=Uchrashuv joyi o'zgardi.
+---
+S: rasm_2024.jpg ni o'chir.
+A: delete_file | path=rasm_2024.jpg
+---
+S: backup.zip faylini o'chirib tashla.
+A: delete_file | path=backup.zip
+---
+S: eski_taqdimot.pptx ni o'chir.
+A: delete_file | path=eski_taqdimot.pptx
+---
+S: jadval.xlsx faylini o'chir.
+A: delete_file | path=jadval.xlsx
+---
+S: notalar.md ni o'chirib tashla.
+A: delete_file | path=notalar.md
+---
+S: video_eski.mp4 ni o'chir.
+A: delete_file | path=video_eski.mp4
+---
+S: hisobot_2023.pdf faylini o'chir.
+A: delete_file | path=hisobot_2023.pdf
+---
+S: kopiya.docx ni o'chirib tashla.
+A: delete_file | path=kopiya.docx
+---
+S: audio_yozuv.mp3 ni o'chir.
+A: delete_file | path=audio_yozuv.mp3
+---
+S: loyiha_reja.txt faylini o'chir.
+A: delete_file | path=loyiha_reja.txt
+---
+S: skan_hujjat.pdf ni o'chirib tashla.
+A: delete_file | path=skan_hujjat.pdf
+---
+S: eskiz.png ni o'chir.
+A: delete_file | path=eskiz.png
+---
+S: arxiv_2022.zip faylini o'chir.
+A: delete_file | path=arxiv_2022.zip
+---
+S: qoralama.docx ni o'chirib tashla.
+A: delete_file | path=qoralama.docx
+---
+S: malumot.csv ni o'chir.
+A: delete_file | path=malumot.csv
+---
+S: yangi_test.txt faylini o'chir.
+A: delete_file | path=yangi_test.txt
+---
+S: Shahriyorga xabar yubor: ertaga uchrashamiz.
+A: send_message | to=Shahriyor | text=Ertaga uchrashamiz.
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: draft.docx faylini o'chir.
+A: delete_file | path=draft.docx
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: Otabekka ayt, hisobot tayyor.
+A: send_message | to=Otabek | text=Hisobot tayyor.
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: eski.pdf ni o'chir.
+A: delete_file | path=eski.pdf
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: Mirjalolga yoz, kechqurun qo'ng'iroq qilaman.
+A: send_message | to=Mirjalol | text=Kechqurun qo'ng'iroq qilaman.
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: test.txt faylini o'chirib tashla.
+A: delete_file | path=test.txt
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: Oyimga xabar qil, kechikaman.
+A: send_message | to=Oyim | text=Kechikaman.
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: rasm.jpg ni o'chir.
+A: delete_file | path=rasm.jpg
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: Madinaga ayt, uchrashuv bekor.
+A: send_message | to=Madina | text=Uchrashuv bekor.
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: backup.zip faylini o'chir.
+A: delete_file | path=backup.zip
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: Shaxzodaga yubor: mashina tayyor.
+A: send_message | to=Shaxzoda | text=Mashina tayyor.
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: jadval.xlsx ni o'chirib tashla.
+A: delete_file | path=jadval.xlsx
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: Muslimaga xabar ber, kitobni oldim.
+A: send_message | to=Muslima | text=Kitobni oldim.
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: video.mp4 faylini o'chir.
+A: delete_file | path=video.mp4
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: Sanjarga ayt, hujjat tayyor.
+A: send_message | to=Sanjar | text=Hujjat tayyor.
+S: yo'q, kerak emas.
+J: Bekor qildim.
+---
+S: Bir yilda necha oy bor?
+J: 12 oy.
+---
+S: Bir haftada necha kun bor?
+J: 7 kun.
+---
+S: Bir soatda necha daqiqa bor?
+J: 60 daqiqa.
+---
+S: Yer sharining eng katta okeani qaysi?
+J: Tinch okeani.
+---
+S: Eng katta qit'a qaysi?
+J: Osiyo.
+---
+S: Inson tanasida necha suyak bor?
+J: Katta odamda odatda 206 ta.
+---
+S: Bir metr necha santimetr?
+J: 100 santimetr.
+---
+S: Bir kilometr necha metr?
+J: 1000 metr.
+---
+S: O'zbek lotin alifbosida necha harf bor?
+J: 26 ta harf va 3 ta harf birikmasi.
+---
+S: Bir tonna necha kilogramm?
+J: 1000 kilogramm.
+---
+S: Dunyoda necha qit'a bor?
+J: Keng tarqalgan hisobda 7 ta.
+---
+S: Bir daqiqada necha soniya bor?
+J: 60 soniya.
+---
+S: Eng kichik tub son qaysi?
+J: 2.
+---
+S: To'g'ri burchak necha gradus?
+J: 90 gradus.
+---
+S: Bir litr necha millilitr?
+J: 1000 millilitr.
+---
+S: Eng uzun daryo qaysi?
+J: Odatda Nil daryosi hisoblanadi.
+---
+S: Bir sutkada necha soat bor?
+J: 24 soat.
+---
+S: Farruxga xabar ber.
+J: Xabar matni nima bo'lsin?
+---
+S: Oyimga yoz.
+J: Nima deb yozay?
+---
+S: Biror faylni o'chirib tashla.
+J: Qaysi faylni o'chirishim kerak?
+---
+S: Madinaga xabar qil.
+J: Nima haqida xabar beray?
+---
+S: Hujjatni o'chir.
+J: Qaysi hujjatni?
+---
+S: Jasurga yubor.
+J: Nima yuborishim kerak?
+---
+S: Sardorga xabar ber.
+J: Xabar mazmuni nima?
+---
+S: Aliga yozvor: ertaga yig'ilish 10:00 da bo'ladi.
+A: send_message | to=Ali | text=Ertaga yig'ilish 10:00 da bo'ladi.
+---
+S: Javlonga aytib qo'ysang, hisobotni juma kunigacha topshirsin.
+A: send_message | to=Javlon | text=Hisobotni juma kunigacha topshiring.
+---
+S: Qahramonga xabar qil, kechikdim, kechirasiz.
+A: send_message | to=Qahramon | text=Kechikdim, kechirasiz.
+---
+S: Oyimga yozib qo'y, bugun kechroq kelaman.
+A: send_message | to=Oyim | text=Bugun kechroq kelaman.
+---
+S: Uchrashuvni keyinga surdik, Oygulga ayt.
+A: send_message | to=Oygul | text=Uchrashuvni keyinga surdik.
+---
+S: Hujjatlar tayyor, Mervega xabar ber.
+A: send_message | to=Merve | text=Hujjatlar tayyor.
+---
+S: Imonaga yozvor, mashina tayyor.
+A: send_message | to=Imona | text=Mashina tayyor.
+---
+S: Jasurga aytib qo'ysang, ertaga kela olmayman.
+A: send_message | to=Jasur | text=Ertaga kela olmayman.
+---
+S: Kitobni olib keldim, Yusufga xabar ber.
+A: send_message | to=Yusuf | text=Kitobni olib keldim.
+---
+S: Akamga yoz, kalitni stol ustida qoldirdim.
+A: send_message | to=Akam | text=Kalitni stol ustida qoldirdim.
+---
+S: Opamga aytib qo'y: non olishni unutmang.
+A: send_message | to=Opam | text=Non olishni unutmang.
+---
+S: Dori tayyor, bobomga xabar qil.
+A: send_message | to=Bobom | text=Dori tayyor.
+---
+S: Buvimga yozvor, ertaga kelamiz.
+A: send_message | to=Buvim | text=Ertaga kelamiz.
+---
+S: Ustozga ayt, vazifani topshirdim.
+A: send_message | to=Ustoz | text=Vazifani topshirdim.
+---
+S: Kechqurun bog'lanaman, do'stimga yozib qo'y.
+A: send_message | to=Do'stim | text=Kechqurun bog'lanaman.
+---
+S: Shuhratga xabar ber: suvni o'chirib qo'yishdi.
+A: send_message | to=Shuhrat | text=Suvni o'chirib qo'yishdi.
+---
+S: Yig'ilish bekor qilindi, hamkasbimga aytib qo'ysang.
+A: send_message | to=Hamkasbim | text=Yig'ilish bekor qilindi.
+---
+S: Sarvarga yozvor, hisobotni yubordim.
+A: send_message | to=Sarvar | text=Hisobotni yubordim.
+---
+S: Ertaga kela olmayman, shifokorga xabar qil.
+A: send_message | to=Shifokor | text=Ertaga kela olmayman.
+---
+S: Ardaga ayt, bola kasal.
+A: send_message | to=Arda | text=Bola kasal.
+---
+S: Mashg'ulot 18:00 da boshlanadi, Jahonbonuga yozib qo'y.
+A: send_message | to=Jahonbonu | text=Mashg'ulot 18:00 da boshlanadi.
+---
+S: Kelishuvni tasdiqladim, Bekzodga aytib qo'ysang.
+A: send_message | to=Bekzod | text=Kelishuvni tasdiqladim.
+---
+S: Javohirga yoz, qo'ng'iroq qilsin.
+A: send_message | to=Javohir | text=Qo'ng'iroq qiling.
+---
+S: Eshikni qulflab qo'y, Azizga ayt.
+A: send_message | to=Aziz | text=Eshikni qulflab qo'y.
+---
+S: Mehmonlar keldi, Malika opaga xabar qil.
+A: send_message | to=Malika opa | text=Mehmonlar keldi.
+---
+S: Anvarga yozvor, hisob-kitob tayyor.
+A: send_message | to=Anvar | text=Hisob-kitob tayyor.
+---
+S: Ertaga dam olamiz, Muhammadyusufga aytib qo'y.
+A: send_message | to=Muhammadyusuf | text=Ertaga dam olamiz.
+---
+S: Erkinga xabar ber: avtobus kechikdi.
+A: send_message | to=Erkin | text=Avtobus kechikdi.
+---
+S: Daftarni tekshirdim, muallimga ayt.
+A: send_message | to=Muallim | text=Daftarni tekshirdim.
+---
+S: Kalitni olib kel, Zarinaga yozib qo'y.
+A: send_message | to=Zarina | text=Kalitni olib kel.
+---
+S: Hujjatni imzoladim, Ibrohimga aytib qo'ysang.
+A: send_message | to=Ibrohim | text=Hujjatni imzoladim.
+---
+S: To'lov amalga oshirildi, Nasibaga yoz.
+A: send_message | to=Nasiba | text=To'lov amalga oshirildi.
+---
+S: Burakka xabar ber: uchrashuv joyi o'zgardi.
+A: send_message | to=Burak | text=Uchrashuv joyi o'zgardi.
+---
+S: Lolaga xabar yubor: ertaga uchrashamiz.
+A: send_message | to=Lola | text=Ertaga uchrashamiz.
+S: shoshma.
+J: Bekor qildim.
+---
+S: draft.docx faylini o'chir.
+A: delete_file | path=draft.docx
+S: bekor qil.
+J: Bekor qildim.
+---
+S: Abdullohga ayt, hisobot tayyor.
+A: send_message | to=Abdulloh | text=Hisobot tayyor.
+S: hozircha yo'q.
+J: Bekor qildim.
+---
+S: eski.pdf ni o'chir.
+A: delete_file | path=eski.pdf
+S: qo'yaver, kerakmas.
+J: Bekor qildim.
+---
+S: Muhammadziyoga yoz, kechqurun qo'ng'iroq qilaman.
+A: send_message | to=Muhammadziyo | text=Kechqurun qo'ng'iroq qilaman.
+S: kerakmas.
+J: Bekor qildim.
+---
+S: test.txt faylini o'chirib tashla.
+A: delete_file | path=test.txt
+S: to'xta.
+J: Bekor qildim.
+---
+S: Oyimga xabar qil, kechikaman.
+A: send_message | to=Oyim | text=Kechikaman.
+S: keyinroq.
+J: Bekor qildim.
+---
+S: rasm.jpg ni o'chir.
+A: delete_file | path=rasm.jpg
+S: o'chirmang.
+J: Bekor qildim.
+---
+S: Yulduzga ayt, uchrashuv bekor.
+A: send_message | to=Yulduz | text=Uchrashuv bekor.
+S: yo'q, kerakmas.
+J: Bekor qildim.
+---
+S: backup.zip faylini o'chir.
+A: delete_file | path=backup.zip
+S: qoldir.
+J: Bekor qildim.
+---
+S: Oyshaga yubor: mashina tayyor.
+A: send_message | to=Oysha | text=Mashina tayyor.
+S: bekor qil.
+J: Bekor qildim.
+---
+S: jadval.xlsx ni o'chirib tashla.
+A: delete_file | path=jadval.xlsx
+S: shoshma.
+J: Bekor qildim.
+---
+S: Abdurahmonga xabar ber, kitobni oldim.
+A: send_message | to=Abdurahmon | text=Kitobni oldim.
+S: hozircha yo'q.
+J: Bekor qildim.
+---
+S: video.mp4 faylini o'chir.
+A: delete_file | path=video.mp4
+S: kerakmas.
+J: Bekor qildim.
+---
+S: Bunyodga ayt, hujjat tayyor.
+A: send_message | to=Bunyod | text=Hujjat tayyor.
+S: to'xta.
+J: Bekor qildim.
+---
+S: Akmalga ertaga soat 9:00 da uchrashuv borligini yoz.
+A: send_message | to=Akmal | text=Ertaga soat 9:00 da uchrashuvimiz bor.
+T: yuborildi
+J: Xabar Akmalga yuborildi.
+---
+S: Onamga kechqurun uyga kechroq borishimni aytib qo'y.
+A: send_message | to=Onam | text=Bugun uyga kechroq boraman.
+T: yuborildi
+J: Xabar onangizga yetkazildi.
+---
+S: temp.txt faylini o'chirvor.
+A: delete_file | path=temp.txt
+T: o'chirildi
+J: temp.txt fayli o'chirildi.
+---
+S: Hilolaga yangi loyiha tayyorligini xabar qil.
+A: send_message | to=Hilola | text=Yangi loyiha tayyor bo'ldi.
+T: xato: kontakt topilmadi
+J: Hilola nomli kontakt topilmadi. Ismni yoki kontakt ma'lumotlarini aniqlashtirasizmi?
+---
+S: downloads.zip faylini o'chir.
+A: delete_file | path=downloads.zip
+T: o'chirildi
+J: downloads.zip muvaffaqiyatli o'chirildi.
+---
+S: Dilnozaga bugungi dars bekor bo'lganini yoz.
+A: send_message | to=Dilnoza | text=Bugungi dars bekor qilindi.
+T: yuborildi
+J: Dilnozaga xabar yuborildi.
+---
+S: backup_old.sql ni o'chirib yubor.
+A: delete_file | path=backup_old.sql
+T: o'chirildi
+J: backup_old.sql fayli o'chirildi.
+---
+S: Ustozimga topshiriqni ertaga topshirishimni ayt.
+A: send_message | to=Ustozim | text=Topshiriqni ertaga topshiraman.
+T: yuborildi
+J: Ustozingizga xabar yuborildi.
+---
+S: keraksiz_rasmlar papkasidagi rasm1.png faylini o'chir.
+A: delete_file | path=rasm1.png
+T: xato: fayl topilmadi
+J: rasm1.png fayli topilmadi. Fayl nomi yoki joylashuvini tekshirib, aniqlashtiring.
+---
+S: Boburga bugun futbolga borolmasligimni yozvor.
+A: send_message | to=Bobur | text=Bugun futbolga bora olmayman.
+T: yuborildi
+J: Boburga xabar yuborildi.
+---
+S: Opamga yangi telefon olganimni ayt.
+A: send_message | to=Opam | text=Men yangi telefon oldim.
+T: yuborildi
+J: Opangizga xabar yuborildi.
+---
+S: eski_reja.txt ni o'chirib tashla.
+A: delete_file | path=eski_reja.txt
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+S: Abbosga ertaga birga kutubxonaga borishni taklif qil.
+A: send_message | to=Abbos | text=Ertaga birga kutubxonaga boramizmi?
+T: yuborildi
+J: Taklif Abbosga yuborildi.
+---
+S: report_final.pdf ni o'chir.
+A: delete_file | path=report_final.pdf
+T: o'chirildi
+J: report_final.pdf fayli o'chirildi.
+---
+S: Ziyodaga buyurtma yetib kelganini bildiring.
+A: send_message | to=Ziyoda | text=Buyurtmangiz yetib keldi.
+T: yuborildi
+J: Ziyodaga xabar yuborildi.
+---
+S: test.py faylini o'chirib yubor.
+A: delete_file | path=test.py
+T: o'chirildi
+J: test.py fayli o'chirildi.
+---
+S: Shohistaga majlis soat 14:00 ga ko'chirilganini ayt.
+A: send_message | to=Shohista | text=Majlis soat 14:00 ga ko'chirildi.
+T: xato: kontakt topilmadi
+J: Shohista nomli kontakt topilmadi. Boshqa ism bilan saqlangan bo'lishi mumkinmi?
+---
+S: cache.tmp faylini o'chir.
+A: delete_file | path=cache.tmp
+T: o'chirildi
+J: cache.tmp o'chirildi.
+---
+S: Akamga bozordan non olib kelishini yoz.
+A: send_message | to=Akam | text=Iltimos, bozordan non olib keling.
+T: yuborildi
+J: Xabar akangizga yuborildi.
+---
+S: presentation.pptx faylini o'chirvor.
+A: delete_file | path=presentation.pptx
+T: o'chirildi
+J: presentation.pptx o'chirildi.
+---
+S: Ecega safar chiptalari olinganini xabar qil.
+A: send_message | to=Ece | text=Safar chiptalari olindi.
+T: yuborildi
+J: Ecega xabar yuborildi.
+---
+S: old_database.db ni o'chir.
+A: delete_file | path=old_database.db
+T: o'chirildi
+J: old_database.db fayli o'chirildi.
+---
+S: Ruxshonaga bugun ishga biroz kechikishimni aytib qo'y.
+A: send_message | to=Ruxshona | text=Bugun ishga biroz kechikaman.
+T: yuborildi
+J: Ruxshonaga xabar yuborildi.
+---
+S: notes_backup.txt faylini o'chir.
+A: delete_file | path=notes_backup.txt
+T: o'chirildi
+J: Fayl muvaffaqiyatli o'chirildi.
+---
+S: Gulbahorga tug'ilgan kuni bilan tabrik yo'lla.
+A: send_message | to=Gulbahor | text=Tug'ilgan kuningiz muborak bo'lsin! Sizga sog'lik va baxt tilayman.
+T: yuborildi
+J: Tabrik Gulbahorga yuborildi.
+---
+S: archive_2024.zip ni o'chir.
+A: delete_file | path=archive_2024.zip
+T: o'chirildi
+J: archive_2024.zip fayli o'chirildi.
+---
+S: Muqaddasga bugun kasal bo'lganim uchun darsga kelolmasligimni yoz.
+A: send_message | to=Muqaddas | text=Bugun o'zimni yaxshi his qilmayapman, shu sababli darsga kela olmayman.
+T: yuborildi
+J: Xabar o'qituvchingizga yuborildi.
+---
+S: unused_config.json faylini o'chirib tashla.
+A: delete_file | path=unused_config.json
+T: xato: fayl topilmadi
+J: unused_config.json nomli fayl topilmadi. Fayl nomini qayta tekshirasizmi?
+---
+S: Feruzaga yig'ilish boshlanishini kutayotganimizni yoz.
+A: send_message | to=Feruza | text=Yig'ilish boshlanishini kutyapmiz.
+T: yuborildi
+J: Feruzaga xabar yetkazildi.
+---
+S: log_2025.txt ni o'chir.
+A: delete_file | path=log_2025.txt
+T: o'chirildi
+J: log_2025.txt o'chirildi.
+---
+S: temp_backup.rar faylini o'chir.
+A: delete_file | path=temp_backup.rar
+T: o'chirildi
+J: temp_backup.rar o'chirildi.
+---
+S: Karim bilan ertaga soat 11 da uchrashishimizni kelishib ol.
+A: send_message | to=Karim | text=Ertaga soat 11:00 da uchrashamiz.
+T: yuborildi
+J: Uchrashuv haqidagi xabar Karimga yuborildi.
+---
+S: unused_image.jpg faylini o'chir.
+A: delete_file | path=unused_image.jpg
+T: o'chirildi
+J: unused_image.jpg fayli o'chirildi.
+---
+S: Aylinga imtihondan muvaffaqiyatli o'tganimni yoz.
+A: send_message | to=Aylin | text=Imtihondan muvaffaqiyatli o'tdim!
+T: yuborildi
+J: Aylinga xabar yuborildi.
+---
+S: Faridaga hujjatlarni ertaga olib kelishimni ayt.
+A: send_message | to=Farida | text=Hujjatlarni ertaga olib kelaman.
+T: yuborildi
+J: Xabar hamkasbingizga yuborildi.
+---
+S: unused_script.js ni o'chirib yubor.
+A: delete_file | path=unused_script.js
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+S: Umarga safardan sog'-salomat yetib kelganimni xabar qil.
+A: send_message | to=Umar | text=Sog'-salomat yetib keldim.
+T: yuborildi
+J: Umarga xabar yuborildi.
+---
+S: Zaynabga yangi ish boshlaganimni ayt.
+A: send_message | to=Zaynab | text=Yangi ish boshladim.
+T: yuborildi
+J: Zaynabga xabar yuborildi.
+---
+S: test_data.csv ni o'chirib tashla.
+A: delete_file | path=test_data.csv
+T: o'chirildi
+J: test_data.csv o'chirildi.
+---
+S: Buvimga dam olish kuni borishimizni yoz.
+A: send_message | to=Buvim | text=Dam olish kuni siznikiga boramiz.
+T: yuborildi
+J: Xabar buvingizga yuborildi.
+---
+S: Kumushga ertaga hujjatlarni olib kelishini ayt.
+A: send_message | to=Kumush | text=Iltimos, ertaga hujjatlarni olib keling.
+T: yuborildi
+J: Kumushga xabar yuborildi.
+---
+S: Anas bilan bugun uchrashuvni bekor qil.
+A: send_message | to=Anas | text=Bugungi uchrashuvimiz bekor qilindi.
+T: yuborildi
+J: Anas uchrashuv bekor qilinganidan xabardor qilindi.
+---
+S: old_project.rar ni o'chirib tashla.
+A: delete_file | path=old_project.rar
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+S: Iroda uchun yangi yil tabrigini yubor.
+A: send_message | to=Iroda | text=Yangi yilingiz muborak bo'lsin! Sizga omad va quvonch tilayman.
+T: yuborildi
+J: Tabrik Irodaga yuborildi.
+---
+S: Buxorodagi mehmonxonada joy band qilganimni Nodirga bildir.
+A: send_message | to=Nodir | text=Buxorodagi mehmonxonadan joy band qildim.
+T: yuborildi
+J: Nodirga xabar yetkazildi.
+---
+S: eski_shartnoma.docx hujjatini kompyuterdan olib tashla.
+A: delete_file | path=eski_shartnoma.docx
+T: o'chirildi
+J: eski_shartnoma.docx o'chirildi.
+---
+S: Keremga buyurtmani ertaga olib ketishimni yozvor.
+A: send_message | to=Kerem | text=Buyurtmani ertaga olib ketaman.
+T: yuborildi
+J: Keremga xabar yuborildi.
+---
+S: Klinikaga borishimni amakimga aytib qo'y.
+A: send_message | to=Amakim | text=Bugun klinikaga boraman.
+T: yuborildi
+J: Xabar amakingizga yuborildi.
+---
+S: project_old.zip arxivini o'chirib yubor.
+A: delete_file | path=project_old.zip
+T: o'chirildi
+J: project_old.zip fayli o'chirildi.
+---
+S: Bekzoddan qarz olgan pulimni juma kuni qaytarishimni so'rab yoz.
+A: send_message | to=Bekzod | text=Qarz olgan pulimni juma kuni qaytaraman.
+T: yuborildi
+J: Bekzodga xabar yuborildi.
+---
+S: data_unused.json faylini o'chirvor.
+A: delete_file | path=data_unused.json
+T: o'chirildi
+J: data_unused.json o'chirildi.
+---
+S: Sevaraga poyezdimiz kechikayotganini ma'lum qil.
+A: send_message | to=Sevara | text=Poyezdimiz kechikyapti, biroz kechroq yetib boramiz.
+T: yuborildi
+J: Sevaraga xabar yuborildi.
+---
+S: old_invoice.pdf ni o'chir.
+A: delete_file | path=old_invoice.pdf
+T: o'chirildi
+J: old_invoice.pdf fayli o'chirildi.
+---
+S: Sherzoddan bugun olib kelgan kitobimni qaytarib berishini so'ra.
+A: send_message | to=Sherzod | text=Bugun olib kelgan kitobimni qaytarib bera olasanmi?
+T: yuborildi
+J: So'rovingiz Sherzodga yuborildi.
+---
+S: eski_video.mp4 faylini yo'qot.
+A: delete_file | path=eski_video.mp4
+T: o'chirildi
+J: eski_video.mp4 o'chirildi.
+---
+S: Hamzaga yangi manzilga ko'chib o'tganimizni xabar qil.
+A: send_message | to=Hamza | text=Biz yangi manzilga ko'chib o'tdik.
+T: yuborildi
+J: Hamzaga xabar yuborildi.
+---
+S: Direktorimga taklifimni ko'rib chiqishini so'rab yoz.
+A: send_message | to=Direktor | text=Iltimos, yuborgan taklifimni ko'rib chiqing.
+T: yuborildi
+J: Xabar direktor nomiga yuborildi.
+---
+S: eski_dizayn.psd faylini o'chirib tashla.
+A: delete_file | path=eski_dizayn.psd
+T: o'chirildi
+J: eski_dizayn.psd o'chirildi.
+---
+S: Charosga aeroportga yetib kelganimni ayt.
+A: send_message | to=Charos | text=Aeroportga yetib keldim.
+T: yuborildi
+J: Charosga xabar jo'natildi.
+---
+S: Rustamga ertalabki navbatchilikni almashtirishni taklif qil.
+A: send_message | to=Rustam | text=Ertalabki navbatchilikni o'zaro almashtirsak bo'ladimi?
+T: yuborildi
+J: Taklif Rustamga yuborildi.
+---
+S: eski_audio.wav faylini o'chirib yubor.
+A: delete_file | path=eski_audio.wav
+T: o'chirildi
+J: eski_audio.wav fayli o'chirildi.
+---
+S: Maktabdagi yig'ilishga ota-onam kelishini so'rab xabar yubor.
+A: send_message | to=Otam | text=Iltimos, maktabdagi ota-onalar yig'ilishiga keling.
+T: yuborildi
+J: Xabar otangizga yuborildi.
+---
+S: unused_fonts.zip arxivini o'chir.
+A: delete_file | path=unused_fonts.zip
+T: o'chirildi
+J: unused_fonts.zip o'chirildi.
+---
+S: Xadicha bilan bozor narxlarini solishtirish uchun uchrashishni kelish.
+A: send_message | to=Xadicha | text=Bozor narxlarini birga solishtirish uchun uchrashsak qanday?
+T: yuborildi
+J: Xadichaga taklif yuborildi.
+---
+S: Shodibekka hujjatlarni qabul qilib olganimni tasdiqla.
+A: send_message | to=Shodibek | text=Hujjatlarni qabul qilib oldim, rahmat.
+T: yuborildi
+J: Tasdiq xabari Shodibekka yuborildi.
+---
+S: Nigina, safarimizni keyingi haftaga sursak bo'lishini so'rab yoz.
+A: send_message | to=Nigina | text=Safarimizni keyingi haftaga sursak bo'ladimi?
+T: yuborildi
+J: Xabar Niginaga yuborildi.
+---
+S: unused_theme.css faylini o'chirib tashla.
+A: delete_file | path=unused_theme.css
+T: o'chirildi
+J: unused_theme.css o'chirildi.
+---
+S: Muhammadsoliga shifokor qabuliga yozilganimni ayt.
+A: send_message | to=Muhammadsoli | text=Shifokor qabuliga yozildim.
+T: yuborildi
+J: Muhammadsoliga xabar yuborildi.
+---
+S: unused_certificate.pem faylini o'chirib tashla.
+A: delete_file | path=unused_certificate.pem
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+S: Bahodirga uchrashuv joyini o'zgartirganimizni xabar qil.
+A: send_message | to=Bahodir | text=Uchrashuv joyimiz o'zgardi. Yangi manzilni keyinroq yuboraman.
+T: yuborildi
+J: Bahodirga xabar yetkazildi.
+---
+S: Abdullaga mehmonlar soat oltida kelishini ayt.
+A: send_message | to=Abdulla | text=Mehmonlar soat 18:00 da kelishadi.
+T: yuborildi
+J: Abdullaga xabar yuborildi.
+---
+S: unused_notes.rtf ni o'chirvor.
+A: delete_file | path=unused_notes.rtf
+T: o'chirildi
+J: unused_notes.rtf o'chirildi.
+---
+S: Sayyoraga yangi kursga qabul qilinganini tabriklab yoz.
+A: send_message | to=Sayyora | text=Yangi kursga qabul qilinganliging bilan tabriklayman! Omad tilayman.
+T: yuborildi
+J: Tabrik Sayyoraga yuborildi.
+---
+S: Xolamga yakshanba kuni mehmonga borishimizni aytib qo'y.
+A: send_message | to=Xolam | text=Yakshanba kuni siznikiga mehmonga boramiz.
+T: yuborildi
+J: Xolangizga xabar yuborildi.
+---
+S: Shahinadan ta'mirlash ishlarining qachon tugashini so'ra.
+A: send_message | to=Shahina | text=Ta'mirlash ishlari qachon tugashini ayta olasizmi?
+T: yuborildi
+J: Savolingiz Shahinaga yuborildi.
+---
+S: deleted_candidates.csv faylini o'chirib yubor.
+A: delete_file | path=deleted_candidates.csv
+T: o'chirildi
+J: deleted_candidates.csv fayli o'chirildi.
+---
+S: Mohiraga internet ishlamayotgani haqida yoz.
+A: send_message | to=Mohira | text=Uyda internet ishlamayapti. Sizlarda ham shundaymi?
+T: yuborildi
+J: Mohiraga xabar yuborildi.
+---
+S: Farhodga buyurtma raqamini tekshirib berishini so'ra.
+A: send_message | to=Farhod | text=Iltimos, buyurtma raqamini tekshirib bera olasizmi?
+T: yuborildi
+J: So'rov Farhodga jo'natildi.
+---
+S: eski_avatar.webp rasmini o'chir.
+A: delete_file | path=eski_avatar.webp
+T: o'chirildi
+J: eski_avatar.webp o'chirildi.
+---
+S: Kaan bilan ertangi taqdimot vazifalarini taqsimlab olmoqchiman, yoz.
+A: send_message | to=Kaan | text=Ertangi taqdimot uchun vazifalarni bugun taqsimlab olsak.
+T: yuborildi
+J: Kaanga xabar yuborildi.
+---
+S: unused_config_old.ini faylini o'chirib tashla.
+A: delete_file | path=unused_config_old.ini
+T: o'chirildi
+J: unused_config_old.ini o'chirildi.
+---
+S: Ilhomga yo'lda ekanimni, taxminan yarim soatda yetishimni ayt.
+A: send_message | to=Ilhom | text=Yo'ldaman, taxminan yarim soatda yetib boraman.
+T: yuborildi
+J: Ilhomga xabar yuborildi.
+---
+S: Malohatga buyurtma tayyorligini xabar qil.
+A: send_message | to=Malohat | text=Buyurtmangiz tayyor bo'ldi.
+T: yuborildi
+J: Xabar Malohatga yuborildi.
+---
+S: Fayzullohga bugun mashg'ulot bo'lmasligini yoz.
+A: send_message | to=Fayzulloh | text=Bugun mashg'ulot bo'lmaydi.
+T: yuborildi
+J: Fayzullohga xabar yuborildi.
+---
+S: temp_cache.tmp faylini yo'qot.
+A: delete_file | path=temp_cache.tmp
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+S: Jamshidga yig'ilish kechikishini bildir.
+A: send_message | to=Jamshid | text=Yig'ilish biroz kechikadi.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Maryamga ertaga darsga kelmasligimni yoz.
+A: send_message | to=Maryam | text=Ertaga darsga kela olmayman.
+T: yuborildi
+J: Maryamga xabar yuborildi.
+---
+S: Oydinga mehmonlar kelishini aytib qo'y.
+A: send_message | to=Oydin | text=Bugun uyimizga mehmonlar keladi.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Hakanga ertaga bozorga borishimizni yoz.
+A: send_message | to=Hakan | text=Ertaga birga bozorga boramiz.
+T: yuborildi
+J: Xabar Hakanga yuborildi.
+---
+S: old_archive.rar faylini o'chirvor.
+A: delete_file | path=old_archive.rar
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+S: Solihaga buyurtma yetib kelganini yoz.
+A: send_message | to=Soliha | text=Buyurtma yetib keldi.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Dildoraga bugun biroz kechikishimni xabar qil.
+A: send_message | to=Dildora | text=Bugun biroz kechikaman.
+T: yuborildi
+J: Xabar Dildoraga yuborildi.
+---
+S: Munisaga onamning ahvoli yaxshilanganini ayt.
+A: send_message | to=Munisa | text=Onamning ahvoli yaxshilandi.
+T: yuborildi
+J: Xabar Munisaga yuborildi.
+---
+S: Enesga hujjatlarni qachon topshirishimni so'rab yoz.
+A: send_message | to=Enes | text=Hujjatlarni qachon topshirishim kerak?
+T: yuborildi
+J: Savol Enesga yuborildi.
+---
+S: Husanga tug'ilgan kuni bilan tabrik yubor.
+A: send_message | to=Husan | text=Tug'ilgan kuningiz muborak bo'lsin! Sizga baxt va omad tilayman.
+T: yuborildi
+J: Tabrik yuborildi.
+---
+S: Muhammadaminga yangi ishga kirganimni ayt.
+A: send_message | to=Muhammadamin | text=Yangi ishga kirdim.
+T: yuborildi
+J: Xabar Muhammadaminga yuborildi.
+---
+S: temp_export.csv faylini o'chirib yubor.
+A: delete_file | path=temp_export.csv
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+S: Asadbekka bugungi topshiriqni tugatganimni xabar qil.
+A: send_message | to=Asadbek | text=Bugungi topshiriqni tugatdim.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Shohruxga pulni dushanba kuni o'tkazishimni ayt.
+A: send_message | to=Shohrux | text=Pulni dushanba kuni o'tkazaman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Elyorjon bilan bugungi dars materiallarini bo'lishmoqchiman.
+A: send_message | to=Elyorjon | text=Bugungi dars materiallarini siz bilan bo'lishmoqchiman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Sirojiddinga yig'ilish xonasini almashtirganimizni bildir.
+A: send_message | to=Sirojiddin | text=Yig'ilish xonasini o'zgartirdik.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Sumayyaga ertaga shifokorga borishimni ayt.
+A: send_message | to=Sumayya | text=Ertaga shifokor qabuliga boraman.
+T: yuborildi
+J: Xabar Sumayyaga yuborildi.
+---
+S: Yiğitga yangi loyiha ustida ishlayotganimni ayt.
+A: send_message | to=Yiğit | text=Yangi loyiha ustida ishlayapman.
+T: yuborildi
+J: Xabar Yiğitga yuborildi.
+---
+S: Kamron bilan loyiha muddatini muhokama qilishni so'ra.
+A: send_message | to=Kamron | text=Loyiha muddatini bugun muhokama qilsak bo'ladimi?
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: temp_document.doc faylini o'chirib yubor.
+A: delete_file | path=temp_document.doc
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+S: Nozimaga mehmonlar uchun dasturxon tayyorlashni eslat.
+A: send_message | to=Nozima | text=Mehmonlar kelishidan oldin dasturxon tayyorlab qo'ying.
+T: yuborildi
+J: Xabar Nozimaga yuborildi.
+---
+S: O'tkirga imtihon natijalarini olganimni bildir.
+A: send_message | to=O'tkir | text=Imtihon natijalarini oldim.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Fotimaga buyurtmani qabul qilib olganimni yoz.
+A: send_message | to=Fotima | text=Buyurtmani qabul qilib oldim, rahmat.
+T: yuborildi
+J: Xabar Fotimaga yuborildi.
+---
+S: Xurshidga bugun uchrashishga vaqtim yo'qligini ayt.
+A: send_message | to=Xurshid | text=Bugun uchrashishga vaqtim yo'q.
+T: yuborildi
+J: Xabar Xurshidga yuborildi.
+---
+S: old_project_backup.zip ni o'chirib yubor.
+A: delete_file | path=old_project_backup.zip
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+S: Doniyor bilan tushlikni soat birga belgilab qo'y.
+A: send_message | to=Doniyor | text=Bugun soat 13:00 da birga tushlik qilamizmi?
+T: yuborildi
+J: Taklif Doniyorga yuborildi.
+---
+S: Hafsaga safardan qaytganimni xabar qil.
+A: send_message | to=Hafsa | text=Safardan qaytdim.
+T: yuborildi
+J: Xabar Hafsaga yuborildi.
+---
+S: old_map.png rasmini o'chir.
+A: delete_file | path=old_map.png
+T: o'chirildi
+J: Rasm o'chirildi.
+---
+S: Elbekka ertangi dars uchun kitob olib kelishini eslat.
+A: send_message | to=Elbek | text=Ertangi darsga kitob olib kelishni unutmang.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Oybekka ertaga uchrashuvga bora olmasligimni ayt.
+A: send_message | to=Oybek | text=Ertaga uchrashuvga bora olmayman.
+T: yuborildi
+J: Xabar Oybekka yuborildi.
+---
+S: Saodatga bugun oilaviy tadbir bo'lishini xabar qil.
+A: send_message | to=Saodat | text=Bugun oilaviy tadbirimiz bor.
+T: yuborildi
+J: Xabar Saodatga yuborildi.
+---
+S: Shukrona bilan bozor oldida uchrashishimizni ayt.
+A: send_message | to=Shukrona | text=Bozor oldida uchrashamiz.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: G'ayratga ish hujjatlarini olib kelishimni ayt.
+A: send_message | to=G'ayrat | text=Ish hujjatlarini olib kelaman.
+T: yuborildi
+J: Xabar G'ayratga yuborildi.
+---
+S: Mustafaga yangi loyiha bo'yicha uchrashuvni taklif qil.
+A: send_message | to=Mustafa | text=Yangi loyiha bo'yicha uchrashuv o'tkazsak qanday?
+T: yuborildi
+J: Taklif yuborildi.
+---
+S: Sirojga bugun ishxonaga borishimni xabar qil.
+A: send_message | to=Siroj | text=Bugun ishxonaga boraman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Haticega ertaga ertalab qo'ng'iroq qilishimni ayt.
+A: send_message | to=Hatice | text=Ertaga ertalab sizga qo'ng'iroq qilaman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Davronga bugun hujjatlarni olib ketishimni yoz.
+A: send_message | to=Davron | text=Bugun hujjatlarni olib ketaman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Gulchehraga bugun uyga mehmon kelishini ayt.
+A: send_message | to=Gulchehra | text=Bugun uyimizga mehmon keladi.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Mushtariyga bugun ishni yakunlaganimni yoz.
+A: send_message | to=Mushtariy | text=Bugungi ishni yakunladim.
+T: yuborildi
+J: Xabar Mushtariyga yuborildi.
+---
+S: Defne bilan ertangi xaridlar ro'yxatini muhokama qil.
+A: send_message | to=Defne | text=Ertangi xaridlar ro'yxatini bugun kelishib olsak.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Muslihiddinga yangi darslik sotib olganimni ayt.
+A: send_message | to=Muslihiddin | text=Yangi darslik sotib oldim.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Ayşega ertaga ishga chiqmasligimni xabar qil.
+A: send_message | to=Ayşe | text=Ertaga ishga chiqa olmayman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Farhodbekka yangi loyiha uchun rahmat ayt.
+A: send_message | to=Farhodbek | text=Yangi loyiha bo'yicha yordamingiz uchun rahmat.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Abdulhafiz bilan ertaga dars tayyorlashni kelishib ol.
+A: send_message | to=Abdulhafiz | text=Ertaga birga dars tayyorlasak bo'ladimi?
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Sulaymonga bugun mehmon kutishimizni ayt.
+A: send_message | to=Sulaymon | text=Bugun mehmon kutamiz.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Jahongirga ertaga soat 9 da kelishimni ayt.
+A: send_message | to=Jahongir | text=Ertaga soat 09:00 da kelaman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Shamsiddinga bugun darsdan keyin kutishimni ayt.
+A: send_message | to=Shamsiddin | text=Bugun darsdan keyin sizni kutaman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Yasminaga ishni tugatganimni yoz.
+A: send_message | to=Yasmina | text=Ishni tugatdim.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Oishaga ertaga safarga chiqishimizni bildir.
+A: send_message | to=Oisha | text=Ertaga safarga chiqamiz.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Imronga bugungi uchrashuvni eslat.
+A: send_message | to=Imron | text=Bugun uchrashuvimiz borligini eslatib qo'ymoqchiman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Islomga hujjatlarni ertaga topshirishimni xabar qil.
+A: send_message | to=Islom | text=Hujjatlarni ertaga topshiraman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Berkka yangi loyiha haqida xabar ber.
+A: send_message | to=Berk | text=Yangi loyiha ustida ish boshladik.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Odilga ertaga mehmon kelishini xabar qil.
+A: send_message | to=Odil | text=Ertaga uyimizga mehmon keladi.
+T: yuborildi
+J: Xabar Odilga yuborildi.
+---
+S: Muslihiddinga safardan qaytganimizni ayt.
+A: send_message | to=Muslihiddin | text=Safardan qaytdik.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Muslihiddin bilan bugungi darsdan keyin gaplashishimni ayt.
+A: send_message | to=Muslihiddin | text=Bugungi darsdan keyin siz bilan gaplashaman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Hulkarga yangi kompyuter olganimni ayt.
+A: send_message | to=Hulkar | text=Yangi kompyuter sotib oldim.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Zeynepga bugun dars materiallarini yuborishimni yoz.
+A: send_message | to=Zeynep | text=Bugun dars materiallarini sizga yuboraman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Nurbek bilan bugun bozorga chiqishni kelish.
+A: send_message | to=Nurbek | text=Bugun birga bozorga boramizmi?
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Temurga yangi telefon olganimni ayt.
+A: send_message | to=Temur | text=Yangi telefon oldim.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Zafarbekka ertaga soat 10 da ofisda bo'lishimni yoz.
+A: send_message | to=Zafarbek | text=Ertaga soat 10:00 da ofisda bo'laman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Dilshodga bugungi uchrashuvni tasdiqlashimni ayt.
+A: send_message | to=Dilshod | text=Bugungi uchrashuvni tasdiqlayman.
+T: yuborildi
+J: Xabar Dilshodga yuborildi.
+---
+S: Mohigulga ertaga soat 10:00 da kelishini yoz.
+A: send_message | to=Mohigul | text=Ertaga soat 10:00 da keling.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda shunchaki ertaga uchrashuv borligini ayt.
+A: send_message | to=Mohigul | text=Ertaga uchrashuvimiz bor.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Onamga bugun kech qolishimni ayt.
+A: send_message | to=Onam | text=Bugun kechroq qaytaman.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: backup_old.zip ni o'chirib yubor.
+A: delete_file | path=backup_old.zip
+T: rad etildi
+J: Fayl o'chirilmadi.
+---
+S: unused_data.csv faylini o'chir.
+A: delete_file | path=unused_data.csv
+T: rad etildi
+J: Fayl o'chirilmadi.
+---
+S: Safiyaga hujjatlarni olib kelishini eslat.
+A: send_message | to=Safiya | text=Iltimos, hujjatlarni olib kelishni unutmang.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: eski_video.mov faylini o'chirib tashla.
+A: delete_file | path=eski_video.mov
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Unda shu faylni qayta o'chirib ko'r.
+A: delete_file | path=eski_video.mov
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+S: eski_database.db faylini o'chir.
+A: delete_file | path=eski_database.db
+T: rad etildi
+J: Fayl o'chirilmadi.
+---
+S: Sitoraga uchrashuv joyini eslat.
+A: send_message | to=Sitora | text=Uchrashuv joyimiz o'zgarmagan, avvalgi manzilda ko'rishamiz.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: temp_image.png ni o'chirib tashla.
+A: delete_file | path=temp_image.png
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Unda shu rasmni o'chirishga yana urin.
+A: delete_file | path=temp_image.png
+T: o'chirildi
+J: Rasm fayli o'chirildi.
+---
+S: eski_presentation.pptx ni o'chir.
+A: delete_file | path=eski_presentation.pptx
+T: rad etildi
+J: Fayl o'chirilmadi.
+---
+S: old_config.yaml faylini o'chir.
+A: delete_file | path=old_config.yaml
+T: rad etildi
+J: Fayl o'chirilmadi.
+---
+S: Nigora bilan ertaga kutubxonada uchrashishni kelish.
+A: send_message | to=Nigora | text=Ertaga kutubxonada uchrashamizmi?
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda uchrashuvni soat 11:00 ga belgilashni taklif qil.
+A: send_message | to=Nigora | text=Ertaga soat 11:00 da kutubxonada uchrashsak qanday?
+T: yuborildi
+J: Taklif yuborildi.
+---
+S: Malika bilan ertaga uchrashuvimiz borligini eslat.
+A: send_message | to=Malika | text=Ertaga uchrashuvimiz borligini eslatib qo'ymoqchiman.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: temp_video.mp4 faylini o'chir.
+A: delete_file | path=temp_video.mp4
+T: rad etildi
+J: Fayl o'chirilmadi.
+---
+S: Hasanni vokzaldan kutib olishimni ayt.
+A: send_message | to=Hasan | text=Sizni vokzaldan kutib olaman.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda vokzalga borishimni qisqa yoz.
+A: send_message | to=Hasan | text=Vokzalga ketyapman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: temp_backup_2.zip faylini o'chir.
+A: delete_file | path=temp_backup_2.zip
+T: rad etildi
+J: Fayl o'chirilmadi.
+---
+S: Büşraga hujjatlarni bugun jo'natishimni yoz.
+A: send_message | to=Büşra | text=Hujjatlarni bugun jo'nataman.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Abdujalilga yangi o'quv kursi boshlanganini ayt.
+A: send_message | to=Abdujalil | text=Yangi o'quv kursi boshlandi.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Ulug'bekka ertaga soat 8 da yo'lga chiqishimizni yoz.
+A: send_message | to=Ulug'bek | text=Ertaga soat 08:00 da yo'lga chiqamiz.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda faqat ertaga safarga chiqishimizni ayt.
+A: send_message | to=Ulug'bek | text=Ertaga safarga chiqamiz.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: old_cache.bin faylini o'chirib tashla.
+A: delete_file | path=old_cache.bin
+T: rad etildi
+J: Fayl o'chirilmadi.
+---
+S: Zakariyo bilan dam olish kunlari sayohat qilishni taklif et.
+A: send_message | to=Zakariyo | text=Dam olish kunlari birga sayohat qilsak qanday?
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Bilolga ertaga hujjatlarni olib kelishimni bildir.
+A: send_message | to=Bilol | text=Hujjatlarni ertaga olib kelaman.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda hujjatlarni tayyorlab qo'yganimni ayt.
+A: send_message | to=Bilol | text=Hujjatlarni tayyorlab qo'ydim.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Ismoilga yangi jadvalni ko'rib chiqishini so'ra.
+A: send_message | to=Ismoil | text=Iltimos, yangi jadvalni ko'rib chiqing.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Dilyoraga ertaga ta'mirlash ustasi kelishini ayt.
+A: send_message | to=Dilyora | text=Ertaga ta'mirlash ustasi keladi.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Gavharga hujjatlarimni tekshirib berishini so'ra.
+A: send_message | to=Gavhar | text=Hujjatlarimni tekshirib bera olasizmi?
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda faqat hujjatlarni ko'rib chiqishini so'ra.
+A: send_message | to=Gavhar | text=Iltimos, hujjatlarni ko'rib chiqing.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: temp_cache_09.tmp ni o'chir.
+A: delete_file | path=temp_cache_09.tmp
+T: rad etildi
+J: Fayl o'chirilmadi.
+---
+S: Ömerga yangi buyurtma kelganini bildir.
+A: send_message | to=Ömer | text=Yangi buyurtma keldi.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Zuhraga ertaga mehmon kutishimizni ayt.
+A: send_message | to=Zuhra | text=Ertaga uyimizda mehmon kutamiz.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda mehmonlar kelishini qisqa qilib yoz.
+A: send_message | to=Zuhra | text=Ertaga mehmonlar keladi.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Usmonga safar chiptalarini olganimni yoz.
+A: send_message | to=Usmon | text=Safar chiptalarini sotib oldim.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: backup_14.json faylini o'chirib tashla.
+A: delete_file | path=backup_14.json
+T: rad etildi
+J: Fayl o'chirilmadi.
+---
+S: Asmira bilan ertangi uchrashuvni tasdiqla.
+A: send_message | to=Asmira | text=Ertangi uchrashuvimiz tasdiqlandi.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda uchrashuvni ertaga deb eslat.
+A: send_message | to=Asmira | text=Ertaga uchrashuvimiz bor.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Zeboga taqdimot boshlanish vaqtini so'ra.
+A: send_message | to=Zebo | text=Taqdimot soat nechada boshlanadi?
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Umidaga bugungi uchrashuvni boshqa kunga ko'chirishni taklif qil.
+A: send_message | to=Umida | text=Bugungi uchrashuvni boshqa kunga ko'chirsak bo'ladimi?
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Mehriniso bilan safar uchun kerakli narsalarni ro'yxat qilishni so'ra.
+A: send_message | to=Mehriniso | text=Safar uchun kerakli narsalar ro'yxatini birga tuzaylikmi?
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Ominaga bugungi buyurtma bekor qilinganini yoz.
+A: send_message | to=Omina | text=Bugungi buyurtma bekor qilindi.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda buyurtma haqida keyinroq xabar berishimni ayt.
+A: send_message | to=Omina | text=Buyurtma haqida sizga keyinroq xabar beraman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Safinurga ertangi rejalarim o'zgarganini bildir.
+A: send_message | to=Safinur | text=Ertangi rejalarim o'zgardi.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Tojimamatga bugun bozorga chiqishimizni ayt.
+A: send_message | to=Tojimamat | text=Bugun bozorga chiqamiz.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Muniraga bugun uyga erta qaytishimni ayt.
+A: send_message | to=Munira | text=Bugun uyga erta qaytaman.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda uyga qaytayotganimni yoz.
+A: send_message | to=Munira | text=Uyga qaytyapman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Emrega bugun ishga chiqishimni yoz.
+A: send_message | to=Emre | text=Bugun ishga chiqaman.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Erenga yangi manzilga ko'chganimizni ayt.
+A: send_message | to=Eren | text=Biz yangi manzilga ko'chdik.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Ozodaga ertangi tadbirga borishimni tasdiqla.
+A: send_message | to=Ozoda | text=Ertangi tadbirga boraman.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda tadbirga qatnashishimni ayt.
+A: send_message | to=Ozoda | text=Tadbirda qatnashaman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Gulzodaga bugun kechqurun qo'ng'iroq qilishimni ayt.
+A: send_message | to=Gulzoda | text=Bugun kechqurun sizga qo'ng'iroq qilaman.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Sherali bilan ertaga soat 12 da uchrashishni taklif qil.
+A: send_message | to=Sherali | text=Ertaga soat 12:00 da uchrashsak bo'ladimi?
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Malik bilan ertaga uchrashishni so'ra.
+A: send_message | to=Malik | text=Ertaga uchrashishga vaqtingiz bormi?
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda uchrashuv haqida keyin kelishishimizni yoz.
+A: send_message | to=Malik | text=Uchrashuv vaqtini keyinroq kelishib olamiz.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Mahmudga ertaga ishga kechikishim mumkinligini bildir.
+A: send_message | to=Mahmud | text=Ertaga ishga biroz kechikishim mumkin.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Nodirbek bilan hujjatlarni ertaga ko'rib chiqishni kelishib ol.
+A: send_message | to=Nodirbek | text=Hujjatlarni ertaga birga ko'rib chiqsak bo'ladimi?
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Yoqubga bugun uyga mehmon kelishini ayt.
+A: send_message | to=Yoqub | text=Bugun uyimizga mehmon keladi.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Surayyoga ertaga safarga chiqishimizni xabar qil.
+A: send_message | to=Surayyo | text=Ertaga safarga chiqamiz.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda safarga tayyorlanishimizni ayt.
+A: send_message | to=Surayyo | text=Safarga tayyorlanyapmiz.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Mashhuraga ertaga hujjatlarni topshirishimni yoz.
+A: send_message | to=Mashhura | text=Ertaga hujjatlarni topshiraman.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Yahyoga bugun ishxonaga borishimni ayt.
+A: send_message | to=Yahyo | text=Bugun ishxonaga boraman.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Firdavsga ertaga soat 9 da uchrashishimizni ayt.
+A: send_message | to=Firdavs | text=Ertaga soat 09:00 da uchrashamiz.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda ertaga uchrashuvimiz borligini yoz.
+A: send_message | to=Firdavs | text=Ertaga uchrashuvimiz bor.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Elyorga bugun topshiriqni tugatganimni xabar qil.
+A: send_message | to=Elyor | text=Bugun topshiriqni tugatdim.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Muhammadaliga bugun uchrashishga vaqtim borligini yoz.
+A: send_message | to=Muhammadali | text=Bugun uchrashishga vaqtim bor.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Rayhona bilan ertaga darsdan keyin kutubxonaga borishni taklif qil.
+A: send_message | to=Rayhona | text=Ertaga darsdan keyin kutubxonaga borsak qanday?
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda kutubxonaga borish haqida keyin gaplashishimizni yoz.
+A: send_message | to=Rayhona | text=Kutubxonaga borish masalasini keyinroq kelishib olamiz.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Serkanga ertaga soat 8 da yo'lga chiqishimni ayt.
+A: send_message | to=Serkan | text=Ertaga soat 08:00 da yo'lga chiqaman.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Shahnozaga yangi kursga yozilganimni bildir.
+A: send_message | to=Shahnoza | text=Yangi kursga yozildim.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Asilbekka yangi loyiha haqida gaplashishimiz kerakligini ayt.
+A: send_message | to=Asilbek | text=Yangi loyiha haqida gaplashib olishimiz kerak.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda loyiha bo'yicha uchrashishni taklif qil.
+A: send_message | to=Asilbek | text=Loyiha bo'yicha uchrashsak bo'ladimi?
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Melisaga ertaga ishga chiqishimni xabar qil.
+A: send_message | to=Melisa | text=Ertaga ishga chiqaman.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Sodiqqa bugun uchrashuvga kechikishimni ayt.
+A: send_message | to=Sodiq | text=Bugun uchrashuvga biroz kechikaman.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Dilsoraga ertaga hujjatlarni olib kelishimni ayt.
+A: send_message | to=Dilsora | text=Ertaga hujjatlarni olib kelaman.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda hujjatlarni tayyorlab qo'yganimni yoz.
+A: send_message | to=Dilsora | text=Hujjatlarni tayyorlab qo'ydim.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Behruz bilan ertaga darsdan so'ng uchrashishni taklif qil.
+A: send_message | to=Behruz | text=Ertaga darsdan keyin uchrashsak bo'ladimi?
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Dilmurodga bugun ishni tugatganimni ayt.
+A: send_message | to=Dilmurod | text=Bugungi ishni tugatdim.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Oğuzga safardan qaytganimni xabar qil.
+A: send_message | to=Oğuz | text=Safardan qaytdim.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Furkanga ertaga ishga borishimni ayt.
+A: send_message | to=Furkan | text=Ertaga ishga boraman.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda ertaga band bo'lishimni bildir.
+A: send_message | to=Furkan | text=Ertaga band bo'laman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Mavludaga yakshanba kuni uchrashishimizni yoz.
+A: send_message | to=Mavluda | text=Yakshanba kuni uchrashamiz.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Ruxsoraga bugun taqdimot tayyor ekanini xabar qil.
+A: send_message | to=Ruxsora | text=Bugungi taqdimot tayyor.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Ayubga ertaga bozorga chiqishimizni ayt.
+A: send_message | to=Ayub | text=Ertaga bozorga boramiz.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda bozorga borish rejamiz borligini yoz.
+A: send_message | to=Ayub | text=Ertaga bozorga borish rejamiz bor.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Abdulazizga ertaga uchrashuvga kelishimni ayt.
+A: send_message | to=Abdulaziz | text=Ertaga uchrashuvga kelaman.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Eminjonga ertaga darsga kelishimni ayt.
+A: send_message | to=Eminjon | text=Ertaga darsga kelaman.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Abubakrga bugun uyga kech qaytishimni bildir.
+A: send_message | to=Abubakr | text=Bugun uyga kechroq qaytaman.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda bugun band bo'lishimni ayt.
+A: send_message | to=Abubakr | text=Bugun bandman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Gizem bilan ertaga sayr qilishni taklif et.
+A: send_message | to=Gizem | text=Ertaga birga sayr qilsak qanday?
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Akbarga yangi loyiha boshlaganimni xabar qil.
+A: send_message | to=Akbar | text=Yangi loyiha boshladim.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Sa'diya bilan ertaga uchrashuv vaqtini kelishib ol.
+A: send_message | to=Sa'diya | text=Ertaga uchrashuv vaqtini kelishib olsak bo'ladimi?
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda uchrashuv haqida keyinroq gaplashishimizni yoz.
+A: send_message | to=Sa'diya | text=Uchrashuv haqida keyinroq gaplashamiz.
+T: yuborildi
+J: Xabar yuborildi.
+---
+S: Marjonaga bugun buyurtmani olib ketishimni yoz.
+A: send_message | to=Marjona | text=Bugun buyurtmani olib ketaman.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Muzaffarga bugun ishga borishimni bildir.
+A: send_message | to=Muzaffar | text=Bugun ishga boraman.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: Nafisaga yangi reja tayyor ekanini ayt.
+A: send_message | to=Nafisa | text=Yangi reja tayyor bo'ldi.
+T: rad etildi
+J: Xabar yuborilmadi.
+---
+S: O'zbekistonning poytaxti qaysi shahar?
+J: O'zbekistonning poytaxti — Toshkent.
+---
+S: Suvning kimyoviy formulasi nima?
+J: Suvning kimyoviy formulasi H₂O.
+---
+S: Fotosintez nima?
+J: Fotosintez — o'simliklarning quyosh nuri yordamida suv va karbonat angidriddan organik moddalar hosil qilish jarayoni.
+---
+S: Yer Quyosh atrofini qancha vaqtda aylanib chiqadi?
+J: Taxminan 365 kun va 6 soatda.
+---
+S: Eng katta okean qaysi?
+J: Tinch okeani — dunyodagi eng katta okean.
+---
+S: HTML nima uchun ishlatiladi?
+J: HTML veb-sahifalarning tuzilishini yaratish uchun ishlatiladi.
+---
+S: CSS ning vazifasi nima?
+J: CSS veb-sahifalarning ko'rinishi, ranglari, joylashuvi va dizaynini boshqaradi.
+---
+S: Python dasturlash tilini kim yaratgan?
+J: Python dasturlash tilini Guido van Rossum yaratgan.
+---
+S: Quyosh yulduzmi yoki sayyorami?
+J: Quyosh — yulduz.
+---
+S: Odam tanasida nechta yurak bor?
+J: Odam tanasida bitta yurak bor.
+---
+S: 15 ning kvadrati nechaga teng?
+J: 15 ning kvadrati 225 ga teng.
+---
+S: Amir Temur qachon tug'ilgan?
+J: Amir Temur 1336-yil 9-aprelda tug'ilgan.
+---
+S: Elektr tok kuchining o'lchov birligi nima?
+J: Elektr tok kuchining o'lchov birligi — amper.
+---
+S: Yerning tabiiy yo'ldoshi nima?
+J: Yerning tabiiy yo'ldoshi — Oy.
+---
+S: Dunyodagi eng baland tog' qaysi?
+J: Everest — dunyodagi eng baland tog'.
+---
+S: JSON nima?
+J: JSON — ma'lumotlarni saqlash va uzatish uchun ishlatiladigan matnli format.
+---
+S: RAM qanday xotira?
+J: RAM — kompyuterning vaqtinchalik tezkor xotirasi.
+---
+S: HTTP nimaning qisqartmasi?
+J: HTTP — Hypertext Transfer Protocol.
+---
+S: O'zbekiston mustaqillikka qachon erishgan?
+J: O'zbekiston 1991-yil 31-avgustda mustaqilligini e'lon qilgan.
+---
+S: Bir baytda necha bit bor?
+J: Odatda bir bayt 8 bitdan iborat.
+---
+S: Yer atmosferasida eng ko'p uchraydigan gaz qaysi?
+J: Azot. U atmosfera tarkibining taxminan 78 foizini tashkil qiladi.
+---
+S: Git nima?
+J: Git — dasturiy koddagi o'zgarishlarni kuzatish va boshqarish uchun versiya nazorati tizimi.
+---
+S: API nima degani?
+J: API — turli dasturiy tizimlarning o'zaro muloqot qilishiga imkon beruvchi interfeys.
+---
+S: O'zbek tilida nechta unli tovush bor?
+J: O'zbek adabiy tilida 6 ta unli tovush bor.
+---
+S: 1 gektar necha kvadrat metr?
+J: 1 gektar 10 000 kvadrat metrga teng.
+---
+S: Fotosintez uchun o'simlikka nimalar kerak?
+J: Fotosintez uchun yorug'lik, suv va karbonat angidrid kerak.
+---
+S: Eng tez yuguradigan quruqlik hayvoni qaysi?
+J: Gepard — eng tez yuguradigan quruqlik hayvoni.
+---
+S: DNS ning vazifasi nima?
+J: DNS domen nomlarini IP manzillarga moslashtiradi.
+---
+S: Dunyodagi eng katta sayyora qaysi?
+J: Yupiter — Quyosh tizimidagi eng katta sayyora.
+---
+S: Oltinning kimyoviy belgisi nima?
+J: Oltinning kimyoviy belgisi — Au.
+---
+S: 144 ning kvadrat ildizi nechaga teng?
+J: 144 ning kvadrat ildizi 12 ga teng.
+---
+S: Internet va World Wide Web bir xil narsami?
+J: Yo'q. Internet — global tarmoq, World Wide Web esa undan foydalanadigan xizmatlardan biri.
+---
+S: Bir asr necha yil?
+J: Bir asr 100 yil.
+---
+S: Kompyuterning markaziy protsessori nima deb ataladi?
+J: U CPU, ya'ni Central Processing Unit deb ataladi.
+---
+S: Antarktida qaysi qutbda joylashgan?
+J: Antarktida Yerning janubiy qutbi atrofida joylashgan.
+---
+S: Elektron pochta manzilida @ belgisi nima vazifani bajaradi?
+J: @ belgisi elektron pochta manzilida foydalanuvchi nomini domen nomidan ajratadi.
+---
+S: SQL nima uchun kerak?
+J: SQL ma'lumotlar bazalaridagi ma'lumotlarni boshqarish va so'rovlar yuborish uchun ishlatiladi.
+---
+S: Odam skeletida katta yoshda nechta suyak bo'ladi?
+J: Odatda katta yoshli odam skeletida 206 ta suyak bo'ladi.
+---
+S: Eng katta sutemizuvchi hayvon qaysi?
+J: Ko'k kit — dunyodagi eng katta sutemizuvchi hayvon.
+---
+S: 90 gradusli burchak qanday ataladi?
+J: 90 gradusli burchak to'g'ri burchak deyiladi.
+---
+S: Oy o'zidan yorug'lik chiqaradimi?
+J: Yo'q. Oy Quyoshdan kelayotgan yorug'likni qaytaradi.
+---
+S: Linux nima?
+J: Linux — ochiq kodli operatsion tizim yadrosi.
+---
+S: Blockchain nima?
+J: Blockchain — ma'lumotlar bloklar ko'rinishida bog'langan va taqsimlangan holda saqlanadigan texnologiya.
+---
+S: Vodorodning kimyoviy belgisi nima?
+J: Vodorodning kimyoviy belgisi — H.
+---
+S: Qaysi sayyora Qizil sayyora deb ataladi?
+J: Mars Qizil sayyora deb ataladi.
+---
+S: Matematikada pi soni taxminan nechaga teng?
+J: Pi soni taxminan 3,14159 ga teng.
+---
+S: Faylni o'zim kompyuterimdan qanday o'chirsam bo'ladi?
+J: Faylni tanlab, Delete tugmasini bosishingiz mumkin. Butunlay o'chirish uchun savatni ham bo'shatish kerak.
+---
+S: Telegramda xabarni hammadan qanday o'chiraman?
+J: Xabarni bosib turing, o'chirish belgisini tanlang va mavjud bo'lsa, barcha uchun o'chirish variantini belgilang.
+---
+S: Ali ismli odamga tabrik yozishim kerak. Qanday boshlasam bo'ladi?
+J: Masalan, "Assalomu alaykum, Ali! Sizni bugungi quvonchli kun bilan tabriklayman!" deb boshlashingiz mumkin.
+---
+S: Kompyuterda papka qanday yaratiladi?
+J: Ish stolida yoki kerakli katalogda sichqonchaning o'ng tugmasini bosing va New Folder bandini tanlang.
+---
+S: Akmalga xabar yuborish uchun nima qilishim kerak?
+J: Xabarni Akmalning Telegram yoki boshqa messenjeridagi chatiga yozib, yuborish tugmasini bosing.
+---
+S: PDF faylni qanday ochish mumkin?
+J: PDF faylni brauzer, Adobe Acrobat yoki boshqa PDF o'quvchi dasturida ochishingiz mumkin.
+---
+S: Telefonimdagi rasmlarni kompyuterga qanday o'tkazaman?
+J: USB kabel, Bluetooth yoki bulutli saqlash xizmatlari orqali rasmlarni o'tkazishingiz mumkin.
+---
+S: Sardor bilan uchrashuvga kech qolmaslik uchun nima qilay?
+J: Uchrashuv vaqtini taqvimga kiriting va oldindan eslatma o'rnating.
+---
+S: Word hujjatini PDF ga qanday aylantiraman?
+J: Word dasturida File → Save As yoki Export bo'limiga o'tib, PDF formatini tanlang.
+---
+S: Fayl nomini o'zgartirish uchun nima qilinadi?
+J: Faylni tanlang, F2 tugmasini bosing va yangi nomni kiriting.
+---
+S: Telegram guruhida xabarni qanday mahkamlash mumkin?
+J: Xabar ustiga bosing va menyudan Pin yoki Mahkamlash bandini tanlang. Buning uchun tegishli ruxsat kerak bo'lishi mumkin.
+---
+S: Onamga tug'ilgan kun tabrigi yozib ber.
+J: "Onajon, tug'ilgan kuningiz muborak bo'lsin! Sizga mustahkam sog'liq, baxt va uzoq umr tilayman!"
+---
+S: Google Drive nima uchun ishlatiladi?
+J: Google Drive fayllarni internetda saqlash, boshqalar bilan ulashish va ularga turli qurilmalardan kirish uchun ishlatiladi.
+---
+S: Telegramda yangi kanal ochish qanday amalga oshiriladi?
+J: Telegram menyusidan New Channel bandini tanlang, kanal nomini kiriting va kerakli sozlamalarni belgilang.
+---
+S: Excelda ikki katakdagi sonlarni qanday qo'shaman?
+J: Masalan, A1 va B1 kataklarini qo'shish uchun =A1+B1 formulasidan foydalaning.
+---
+S: Gmail parolimni unutdim. Nima qilishim kerak?
+J: Google hisobni tiklash sahifasiga o'ting va shaxsingizni tasdiqlash orqali parolni yangilang.
+---
+S: Shavkatning telefon raqamini qayerdan topaman?
+J: Agar uning raqami kontaktlaringizda saqlangan bo'lsa, telefoningizdagi Contacts ilovasidan qidirishingiz mumkin.
+---
+S: Kompyuterimda skrinshot qanday olinadi?
+J: Windows tizimida Win + Shift + S tugmalarini bosib, ekranning kerakli qismini suratga olishingiz mumkin.
+---
+S: O'qituvchimga darsga kelolmasligimni qanday yozsam bo'ladi?
+J: "Assalomu alaykum, ustoz. Bugun darsga qatnasha olmayman. Noqulaylik uchun uzr so'rayman."
+---
+S: Telegramda foydalanuvchini bloklash uchun nima qilish kerak?
+J: Uning profilini oching, menyuga kiring va Block User bandini tanlang.
+---
+S: ZIP fayl nima va uni qanday ochaman?
+J: ZIP — siqilgan fayllar arxivi. Uni Windows yoki arxiv dasturlari orqali Extract qilib ochishingiz mumkin.
+---
+S: Mening kompyuterimdagi eng katta fayl qaysi?
+J: Kompyuteringiz fayllarini ko'ra olmayman, shuning uchun eng katta faylni aniqlay olmayman. File Explorer orqali hajm bo'yicha saralab tekshirishingiz mumkin.
+---
+S: Bugun Toshkentda yomg'ir yog'adimi?
+J: Hozirgi ob-havo ma'lumotlariga kira olmayman. Shuning uchun bugun yomg'ir yog'ishini aniq ayta olmayman.
+---
+S: Hozir bir dollar necha so'm?
+J: Menda real vaqt valyuta kursi mavjud emas. Aniq kursni Markaziy bank yoki bank ilovasidan tekshiring.
+---
+S: Redmi Note 13 ning bugungi narxi qancha?
+J: Bugungi do'kon narxlarini bilmayman. Narx sotuvchi, xotira hajmi va telefon holatiga qarab farq qilishi mumkin.
+---
+S: Ertaga Toshkentdan Samarqandga poyezd chiptasi bormi?
+J: Hozirgi chipta mavjudligini tekshira olmayman. Buni temir yo'lning rasmiy chipta xizmatidan bilib olishingiz mumkin.
+---
+S: Bugun quyosh qachon botadi?
+J: Hozirgi astronomik ma'lumotlarni tekshira olmayman. Quyosh botish vaqtini mahalliy ob-havo yoki astronomiya xizmatidan ko'rishingiz mumkin.
+---
+S: Hozir Bitcoin narxi qancha?
+J: Bitcoinning real vaqt narxini bilmayman. Joriy qiymatni ishonchli kripto birjasi orqali tekshiring.
+---
+S: Toshkentdagi eng yaqin dorixona hozir ochiqmi?
+J: Sizga yaqin dorixonalarning hozirgi ish vaqtini aniqlay olmayman. Xarita ilovasidan ochiq dorixonalarni qidirib ko'ring.
+---
+S: Bugun O'zbekiston terma jamoasining o'yini soat nechada?
+J: Joriy sport jadvaliga kira olmayman. O'yin vaqtini rasmiy futbol tashkiloti yoki sport yangiliklaridan tekshiring.
+---
+S: Hozir bozorda bir kilogramm pomidor qancha turadi?
+J: Bugungi bozor narxlarini bilmayman. Narx hudud va mahsulot sifatiga qarab o'zgaradi.
+---
+S: Toshkentdan Istanbulga eng arzon aviachipta qancha?
+J: Hozirgi aviachipta narxlarini ko'ra olmayman. Narx sana, aviakompaniya va bagaj shartlariga bog'liq.
+---
+S: Bugun maktablarda dars bormi?
+J: Sizning maktabingizdagi bugungi jadvalni bilmayman. Maktab ma'muriyati yoki sinf rahbaringizdan aniqlashtiring.
+---
+S: Hozir YouTube'da eng ko'p ko'rilayotgan video qaysi?
+J: YouTube'dagi real vaqt tomosha statistikasiga kira olmayman. Shu sababli hozirgi eng ko'p ko'rilayotgan videoni aniq ayta olmayman.
+---
+S: Toshkent metrosi hozir ishlayaptimi?
+J: Metro faoliyatining ayni paytdagi holatini bilmayman. Rasmiy metro axborot kanallaridan tekshiring.
+---
+S: Bugun internet tezligi necha megabit?
+J: Sizning internet ulanishingiz tezligini masofadan aniqlay olmayman. Speedtest kabi xizmat orqali o'lchashingiz mumkin.
+---
+S: Hozir oltinning bir grammi necha pul?
+J: Oltinning joriy narxini bilmayman. Markaziy bank yoki banklarning qimmatbaho metallar bo'yicha narxlarini tekshiring.
+---
+S: Ertaga yomg'ir yog'ishi ehtimoli necha foiz?
+J: Ertangi ob-havo prognozini ko'ra olmayman. Aniq ehtimolni meteorologik xizmatdan tekshirishingiz kerak.
+---
+S: Hozir Toshkent aeroportida reyslar kechikyaptimi?
+J: Aeroportning real vaqt parvoz ma'lumotlariga kira olmayman. Reysingiz holatini aeroport yoki aviakompaniya saytida tekshiring.
+---
+S: Bugun elektr energiyasi tariflari o'zgardimi?
+J: Bugungi tariflar bo'yicha yangilangan ma'lumotim yo'q. Rasmiy elektr ta'minoti manbasidan tekshirishingiz mumkin.
+---
+S: Hozir dunyodagi eng qimmat telefon qaysi?
+J: Hozirgi bozor takliflarini tekshira olmayman. Bundan tashqari, eng qimmat telefon mezoni ishlab chiqarilgan buyumlar va maxsus buyurtmalarga qarab o'zgaradi.
+---
+S: Bugun Toshkentda havo sifati indeksi qancha?
+J: Hozirgi havo sifati ko'rsatkichlarini bilmayman. AQI monitoring xizmatidan real vaqt ma'lumotlarini ko'rishingiz mumkin.
+---
+S: Kompyuterimdagi eski loyihani o'chirib tashla.
+J: Loyihaning fayl nomi qanday?
+S: eski_sayt.zip
+A: delete_file | path=eski_sayt.zip
+T: o'chirildi
+J: eski_sayt.zip fayli o'chirildi.
+---
+S: Keraksiz hujjatni o'chir.
+J: Qaysi hujjatni o'chirishim kerak? Fayl nomini yozing.
+S: shartnoma_nusxa.docx
+A: delete_file | path=shartnoma_nusxa.docx
+T: o'chirildi
+J: shartnoma_nusxa.docx o'chirildi.
+---
+S: Yuklab olingan eski faylni yo'qot.
+J: Qaysi faylni o'chirish kerak?
+S: video_test.mp4
+A: delete_file | path=video_test.mp4
+T: o'chirildi
+J: video_test.mp4 fayli o'chirildi.
+---
+S: Sinfdoshimga bugungi vazifani yubor.
+J: Sinfdoshingizning ismi kim va unga qanday xabar yuboray?
+S: Aziza. Matematikadan 12-mashqni bajarish kerakligini ayt.
+A: send_message | to=Aziza | text=Matematikadan 12-mashqni bajarish kerak ekan.
+T: yuborildi
+J: Xabar Azizaga yuborildi.
+---
+S: Kompyuterdagi vaqtinchalik faylni o'chir.
+J: Vaqtinchalik faylning aniq nomini yozing.
+S: temp_backup.tmp
+A: delete_file | path=temp_backup.tmp
+T: o'chirildi
+J: temp_backup.tmp fayli o'chirildi.
+---
+S: Bir eski rasmni o'chirib yubor.
+J: Rasmning fayl nomi qanday?
+S: eski_avatar.png
+A: delete_file | path=eski_avatar.png
+T: o'chirildi
+J: eski_avatar.png o'chirildi.
+---
+S: Murabbiyimga bugun mashg'ulotga bora olmasligimni yoz.
+J: Murabbiyingizning ismi nima?
+S: Kamol.
+A: send_message | to=Kamol | text=Assalomu alaykum. Bugun mashg'ulotga bora olmayman.
+T: yuborildi
+J: Xabar Kamolga yuborildi.
+---
+S: Eski taqdimotni o'chirish kerak.
+J: Taqdimot faylining nomini yozing.
+S: loyiha_old.pptx
+A: delete_file | path=loyiha_old.pptx
+T: o'chirildi
+J: loyiha_old.pptx fayli o'chirildi.
+---
+S: Keraksiz audio yozuvni o'chir.
+J: Qaysi audio faylni nazarda tutyapsiz?
+S: voice_old.ogg
+A: delete_file | path=voice_old.ogg
+T: o'chirildi
+J: voice_old.ogg fayli o'chirildi.
+---
+S: Guruh rahbariga yig'ilish vaqtini so'rab yoz.
+J: Guruh rahbarining ismi kim?
+S: Dilmuhammad.
+A: send_message | to=Dilmuhammad | text=Assalomu alaykum. Yig'ilish soat nechada bo'lishini ayta olasizmi?
+T: yuborildi
+J: Xabar Dilmuhammadga yuborildi.
+---
+S: Kompyuterdagi takroriy hujjatni o'chir.
+J: Hujjatning fayl nomi qanday?
+S: hisobot_copy.pdf
+A: delete_file | path=hisobot_copy.pdf
+T: o'chirildi
+J: hisobot_copy.pdf o'chirildi.
+---
+S: Eski kod faylini o'chir.
+J: Qaysi kod faylini o'chiray?
+S: main_old.py
+A: delete_file | path=main_old.py
+T: o'chirildi
+J: main_old.py o'chirildi.
+---
+S: Eski zaxira nusxasini o'chir.
+J: Zaxira faylining nomini yozing.
+S: database_backup_old.sql
+A: delete_file | path=database_backup_old.sql
+T: o'chirildi
+J: database_backup_old.sql fayli o'chirildi.
+---
+S: Noutbukdagi eski log faylini o'chir.
+J: Faylning to'liq nomini yozing.
+S: server_debug.log
+A: delete_file | path=server_debug.log
+T: o'chirildi
+J: server_debug.log o'chirildi.
+---
+S: Keraksiz matn hujjatini o'chir.
+J: Hujjat nomini kiriting.
+S: notes_draft.txt
+A: delete_file | path=notes_draft.txt
+T: o'chirildi
+J: notes_draft.txt o'chirildi.
+---
+S: Eski arxivni o'chirib tashla.
+J: Arxiv faylining nomi qanday?
+S: photos_2023.zip
+A: delete_file | path=photos_2023.zip
+T: o'chirildi
+J: photos_2023.zip fayli o'chirildi.
+---
+S: Keraksiz rasm nusxasini o'chir.
+J: Rasm faylining aniq nomi nima?
+S: banner_final_copy.jpg
+A: delete_file | path=banner_final_copy.jpg
+T: o'chirildi
+J: banner_final_copy.jpg o'chirildi.
+---
+S: Sayohatga birga boradigan odamga manzilni so'rab yoz.
+J: U odamning ismi kim?
+S: Elif.
+A: send_message | to=Elif | text=Sayohat uchun uchrashadigan manzilni yubora olasanmi?
+T: yuborildi
+J: Xabar Elifga yuborildi.
+---
+S: Eski konfiguratsiya faylini o'chir.
+J: Konfiguratsiya faylining nomini kiriting.
+S: settings_backup.json
+A: delete_file | path=settings_backup.json
+T: o'chirildi
+J: settings_backup.json fayli o'chirildi.
+---
+S: Yuklab olingan eski PDFni o'chir.
+J: PDF faylining nomi qanday?
+S: qo'llanma_eski.pdf
+A: delete_file | path=qo'llanma_eski.pdf
+T: o'chirildi
+J: qo'llanma_eski.pdf o'chirildi.
+---
+S: Kursdoshimga dars materiallarini so'rab yoz.
+J: Kursdoshingizning ismini ayting.
+S: Nilufar.
+A: send_message | to=Nilufar | text=Salom, dars materiallarini menga yubora olasanmi?
+T: yuborildi
+J: Xabar Nilufarga yuborildi.
+---
+S: Ish stolidagi eski faylni o'chir.
+J: Faylning aniq nomi qanday?
+S: test_version_2.docx
+A: delete_file | path=test_version_2.docx
+T: o'chirildi
+J: test_version_2.docx o'chirildi.
+---
+S: Eski video montaj faylini o'chir.
+J: Video loyiha faylining nomini yozing.
+S: clip_draft.mov
+A: delete_file | path=clip_draft.mov
+T: o'chirildi
+J: clip_draft.mov o'chirildi.
+---
+S: Shifokor qabuliga yozilganimni dadamga bildir.
+J: Dadangizning ismi nima?
+S: Anvar.
+A: send_message | to=Anvar | text=Shifokor qabuliga yozildim.
+T: yuborildi
+J: Xabar Anvarga yuborildi.
+---
+S: Eski jadval faylini kompyuterdan o'chir.
+J: Jadval faylining nomini kiriting.
+S: xarajatlar_old.xlsx
+A: delete_file | path=xarajatlar_old.xlsx
+T: o'chirildi
+J: xarajatlar_old.xlsx o'chirildi.
+---
+S: Eski dastur o'rnatuvchi faylini o'chir.
+J: O'rnatuvchi fayl nomini yozing.
+S: setup_old.exe
+A: delete_file | path=setup_old.exe
+T: o'chirildi
+J: setup_old.exe o'chirildi.
+---
+S: Keraksiz subtitr faylini o'chir.
+J: Subtitr faylining aniq nomi qanday?
+S: film_old.srt
+A: delete_file | path=film_old.srt
+T: o'chirildi
+J: film_old.srt fayli o'chirildi.
+---
+S: Universitetdagi tanishimga hujjatlar ro'yxatini so'rab yoz.
+J: Tanishingizning ismi kim?
+S: Mehmet.
+A: send_message | to=Mehmet | text=Salom, kerakli hujjatlar ro'yxatini yubora olasizmi?
+T: yuborildi
+J: Xabar Mehmetga yuborildi.
+---
+S: Eski ma'lumotlar faylini o'chirish kerak.
+J: Qaysi fayl ekanini nomi bilan aniqlashtiring.
+S: data_test.csv
+A: delete_file | path=data_test.csv
+T: o'chirildi
+J: data_test.csv o'chirildi.
+---
+S: Eski shrift faylini o'chir.
+J: Shrift faylining nomini yozing.
+S: font_test.ttf
+A: delete_file | path=font_test.ttf
+T: o'chirildi
+J: font_test.ttf o'chirildi.
+---
+S: Jamoamizdagi odamga uchrashuvni boshqa kunga ko'chirishni ayt.
+J: U odamning ismi kim?
+S: Mubina.
+A: send_message | to=Mubina | text=Uchrashuvni boshqa kunga ko'chirsak bo'ladimi?
+T: yuborildi
+J: Xabar Mubinaga yuborildi.
+---
+S: Eski loyiha papkasiga tegishli arxivni o'chir.
+J: Arxivning fayl nomi nima?
+S: loyiha_2024_backup.tar
+A: delete_file | path=loyiha_2024_backup.tar
+T: o'chirildi
+J: loyiha_2024_backup.tar o'chirildi.
+---
+S: Do'kondagi sotuvchiga buyurtmam tayyormi deb yoz.
+J: Sotuvchining ismini ayting.
+S: Nargiza.
+A: send_message | to=Nargiza | text=Assalomu alaykum. Buyurtmam tayyor bo'ldimi?
+T: yuborildi
+J: Xabar Nargizaga yuborildi.
+---
+S: Eski shrift sozlamalari faylini o'chir.
+J: Faylning aniq nomini yuboring.
+S: theme_old.css
+A: delete_file | path=theme_old.css
+T: o'chirildi
+J: theme_old.css o'chirildi.
+---
+S: Eski ovozli loyiha faylini o'chir.
+J: Ovozli faylning nomi qanday?
+S: podcast_raw.wav
+A: delete_file | path=podcast_raw.wav
+T: o'chirildi
+J: podcast_raw.wav fayli o'chirildi.
+---
+S: Kutubxonadagi xodimga kitobni qaytarish muddatini so'rab yoz.
+J: Xodimning ismi kim?
+S: Saida.
+A: send_message | to=Saida | text=Assalomu alaykum. Kitobni qaytarish muddati qachongacha?
+T: yuborildi
+J: Xabar Saidaga yuborildi.
+---
+S: Keraksiz diagramma faylini o'chir.
+J: Diagramma faylining nomini kiriting.
+S: chart_draft.svg
+A: delete_file | path=chart_draft.svg
+T: o'chirildi
+J: chart_draft.svg o'chirildi.
+---
+S: Jamoa sardoriga ertaga mashq bo'lishini ayt.
+J: Sardorning ismi nima?
+S: Emine.
+A: send_message | to=Emine | text=Ertaga mashg'ulot bo'ladi.
+T: yuborildi
+J: Xabar Eminega yuborildi.
+---
+S: Eski matnli ro'yxatni o'chir.
+J: Ro'yxat faylining nomi qanday?
+S: tasks_old.txt
+A: delete_file | path=tasks_old.txt
+T: o'chirildi
+J: tasks_old.txt o'chirildi.
+---
+S: Eski logotipning nusxasini o'chir.
+J: Logotip faylining nomini yozing.
+S: logo_draft.png
+A: delete_file | path=logo_draft.png
+T: o'chirildi
+J: logo_draft.png o'chirildi.
+---
+S: Hamkorimga shartlarni muhokama qilishni taklif qil.
+J: Hamkoringizning ismi kim?
+S: Ishoq.
+A: send_message | to=Ishoq | text=Shartlarni birga muhokama qilish uchun vaqt ajrata olasizmi?
+T: yuborildi
+J: Xabar Ishoqqa yuborildi.
+---
+S: Eski elektron jadval nusxasini o'chir.
+J: Fayl nomini aniq yozing.
+S: budget_copy.xlsx
+A: delete_file | path=budget_copy.xlsx
+T: o'chirildi
+J: budget_copy.xlsx o'chirildi.
+---
+S: Xizmat ko'rsatuvchi ustaga ertaga kelishini eslat.
+J: Ustaning ismi nima?
+S: Mayram.
+A: send_message | to=Mayram | text=Eslatma: ertaga kelishingiz kerak.
+T: yuborildi
+J: Xabar Mayramga yuborildi.
+---
+S: Keraksiz JSON faylni o'chir.
+J: JSON faylining aniq nomini yozing.
+S: response_test.json
+A: delete_file | path=response_test.json
+T: o'chirildi
+J: response_test.json o'chirildi.
+---
+S: Sinf rahbarimga ota-onalar yig'ilishi haqida so'rab yoz.
+J: Sinf rahbaringizning ismi kim?
+S: Munavvar.
+A: send_message | to=Munavvar | text=Assalomu alaykum. Ota-onalar yig'ilishi qachon bo'ladi?
+T: yuborildi
+J: Xabar Munavvarga yuborildi.
+---
+S: Eski veb-sahifa zaxirasini o'chir.
+J: Zaxira faylining nomi nima?
+S: homepage_backup.html
+A: delete_file | path=homepage_backup.html
+T: o'chirildi
+J: homepage_backup.html fayli o'chirildi.
+---
+S: Kelajakda qaysi kasbni tanlashni bilmayapman.
+J: Hozir qaysi fanlar yoki mashg'ulotlar sizga ko'proq qiziq? Nima bilan shug'ullanishni o'zingiz tanlasangiz, nimadan boshlardingiz?
+S: Biologiya va tarixni yaxshi ko'raman, lekin hali aniq yo'nalishim yo'q.
+J: Bu fanlarda sizni ko'proq nima jalb qiladi: ma'lumotlarni tahlil qilishmi, tajriba o'tkazishmi yoki odamlar va jamiyat hayotini o'rganishmi?
+S: Odamlar va jamiyat tarixini o'rganish yoqadi.
+J: Shu mavzuni uzoq vaqt o'rganganingizda o'zingizni qanday his qilasiz? Charchaysizmi yoki yanada ko'proq bilgingiz keladimi?
+S: Ko'proq bilishga qiziqaman.
+J: Hozircha tarix, arxivshunoslik, antropologiya va muzeyshunoslik kabi yo'nalishlarni o'rganib ko'rish mumkin. Qaysi birining kundalik ishlari sizga mosligini bilish uchun shu sohalardagi mutaxassislar faoliyati bilan tanishing.
+---
+S: Odamlar bilan ishlash menga yoqadi, lekin qaysi kasb mosligini bilmayman.
+J: Odamlar bilan ishlaganda ko'proq nimani yoqtirasiz: ularga yordam berish, o'rgatish, tashkilotchilik qilish yoki muammolarini tinglash?
+S: O'rgatish va tushuntirish yoqadi.
+J: Oldin birovga biror narsani o'rgatib ko'rganmisiz? Qaysi mavzuni tushuntirgan edingiz?
+S: Ukamga matematika masalalarini tushuntirganman.
+J: Shu ishni qilganingizda o'zingizni qanday his qilardingiz?
+S: U tushunganida xursand bo'lardim, lekin ba'zan sabrim tugardi.
+J: Demak, tushuntirish sizga qiziq, sabrni boshqarish esa rivojlantirishingiz mumkin bo'lgan ko'nikma. O'qituvchilik, trenerlik yoki ta'lim metodikasi yo'nalishlarini sinab ko'ring. Avval kichik guruhga dars o'tib ko'rish foydali.
+---
+S: Men kelajakda biznes qilmoqchiman.
+J: Sizni biznesning qaysi tomoni ko'proq qiziqtiradi: mahsulot yaratish, savdo, moliya yoki jamoani boshqarish?
+S: Mahsulot yaratish va savdo.
+J: Hozirgacha biror mahsulot yoki xizmatni sotishga urinib ko'rganmisiz? Natijasi qanday bo'lgan?
+S: Bir marta kichik onlayn sahifa ochganman, lekin mijoz topolmaganman.
+J: Mijoz topishda sizga eng qiyin bo'lgan narsa nima edi?
+S: Odamlarga mahsulotim nima uchun kerakligini tushuntirish.
+J: Bu tajriba foydali boshlanish. Marketing, mahsulot boshqaruvi va tadbirkorlik asoslarini o'rganing. Kichik muammoni tanlab, uning yechimini bir necha odamga taklif qilib ko'ring.
+---
+S: Qaysi kasbni tanlashni bilmayapman. Ota-onam shifokor bo'lishimni xohlaydi.
+J: Sizning o'zingiz tibbiyotga qiziqasizmi yoki bu tanlov asosan ota-onangizning istagimi?
+S: Odamlarga yordam berish yoqadi, lekin qon va shifoxona muhitidan cho'chiyaman.
+J: Sog'liqni saqlash sohasining boshqa yo'nalishlari haqida ham o'ylab ko'rganmisiz? Masalan, laboratoriya, farmatsiya yoki sog'liqni saqlash boshqaruvi.
+S: Farmatsiya qiziq tuyulyapti.
+J: Kimyo va biologiya bilan shug'ullanish sizga yoqadimi? Shu fanlardan qaysi biri osonroq?
+S: Kimyoni yaxshi ko'raman.
+J: Hozircha farmatsiya va kimyo bilan bog'liq laboratoriya yo'nalishlarini o'rganing. Tibbiyotga oid kasblarning kundalik vazifalarini solishtirmasdan turib yakuniy qaror qilmang.
+---
+S: Men ijodiy kasb xohlayman.
+J: Qaysi ijod turi sizga yaqin: rasm, musiqa, yozish, sahna san'ati yoki boshqa narsa?
+S: Rasm chizish va hikoya yozish.
+J: Bu ishlarni faqat o'zingiz uchun qilasizmi yoki boshqalarga ham ko'rsatib, fikrlarini olishni yoqtirasizmi?
+S: Odamlar ko'rishini ham xohlayman, lekin tanqid yoqmaydi.
+J: Ishingizga tanqid bildirilganda odatda qanday munosabat bildirasiz?
+S: Avval xafa bo'laman, keyin foydali fikr bo'lsa tuzataman.
+J: Sizga illyustratsiya, grafik hikoya yaratish, animatsiya yoki yozuvchilik yo'nalishlari mos kelishi mumkin. Portfolio tayyorlab, turli formatlarda ijod qilib ko'ring.
+---
+S: Kelajakda huquqshunos bo'lish haqida o'ylayapman.
+J: Sizni huquq sohasida nima qiziqtiradi: adolat, bahs-munozara, qonunlarni o'rganish yoki odamlarga huquqiy yordam berish?
+S: Adolat va odamlarga yordam berish.
+J: Maktabdagi munozaralarda yoki nizolarni hal qilishda qatnashganmisiz?
+S: Ha, sinfdoshlar orasidagi kelishmovchiliklarni hal qilishga yordam berganman.
+J: Ikki tomonning fikrini tinglash sizga osonmi yoki bir tarafni qo'llab-quvvatlashga moyilmisiz?
+S: Ikkalasini ham tinglashga harakat qilaman.
+J: Huquqshunoslik, mediatsiya va davlat boshqaruvi yo'nalishlarini o'rganishingiz mumkin. Huquqiy matnlarni o'qish ham kundalik ishning katta qismi ekanini hisobga oling.
+---
+S: Men tabiat bilan bog'liq kasb tanlamoqchiman.
+J: Tabiatda ishlashning qaysi jihati sizga yoqadi: hayvonlar, o'simliklar, ekologiya yoki geografik tadqiqotlar?
+S: Hayvonlarni kuzatish va o'rganish.
+J: Hayvonlar haqida kitob o'qish bilan amalda kuzatishning qaysi biri sizga ko'proq yoqadi?
+S: Amalda kuzatish. Bir joyda uzoq turish ham muammo emas.
+J: Shu ishni qilganingizda o'zingizni qanday his qilardingiz?
+S: Tinchlanaman va vaqt o'tganini sezmay qolaman.
+J: Zoologiya, ekologiya, veterinariya va yovvoyi tabiatni muhofaza qilish yo'nalishlarini ko'rib chiqing. Ularning har biri turlicha bilim va ish sharoitini talab qiladi.
+---
+S: Menga odamlarni boshqarish yoqadi. Qaysi kasbni tanlasam bo'ladi?
+J: Qaysi vaziyatda jamoani boshqarib ko'rgansiz?
+S: Maktab tadbirida kichik guruhga rahbarlik qilganman.
+J: O'sha paytda sizga reja tuzish yoqdimi yoki odamlarning ishini muvofiqlashtirishmi?
+S: Ishlarni taqsimlash va hammani bir maqsadga olib kelish.
+J: Jamoada kimdir vazifasini bajarmasa, qanday yo'l tutasiz?
+S: Avval sababini so'rayman, keyin boshqa yechim qidiraman.
+J: Loyiha boshqaruvi, tadbir tashkilotchiligi, operatsion boshqaruv va menejment yo'nalishlarini o'rganing. Kichik jamoa bilan yana loyiha olib borib, tajribangizni tekshiring.
+---
+S: Men yaxshi daromad topadigan kasb xohlayman, lekin nimaga qiziqishimni bilmayman.
+J: Puldan tashqari, ishda siz uchun nimalar muhim: erkin jadval, ijodkorlik, barqarorlik yoki odamlarga foyda keltirish?
+S: Erkin jadval va foydali ish.
+J: Hozir bo'sh vaqtingizda nimalar bilan shug'ullanasiz? Qaysi mashg'ulot sizni o'ziga tortadi?
+S: Video montaj qilaman, ba'zan sayohat haqidagi maqolalarni o'qiyman.
+J: Montaj qilayotganingizda sizga qaysi qismi yoqadi: hikoya tuzish, tasvir tanlash yoki texnik sozlash?
+S: Hikoya tuzish va tasvir tanlash.
+J: Kontent ishlab chiqarish, videomontaj, reklama ijodkorligi va sayohat jurnalistikasi kabi sohalarni o'rganing. Daromadni esa faqat kasb nomi bilan emas, tajriba va bozor talabi bilan baholang.
+---
+S: Men muhandis bo'lishni xohlayman, lekin qaysi turini bilmayman.
+J: Sizga ko'proq nima qiziq: mexanizmlar, binolar, elektronika, transport yoki ishlab chiqarish jarayonlari?
+S: Mexanizmlar va transport.
+J: Biror narsani yig'ish yoki ta'mirlash tajribangiz bormi?
+S: Velosipedimni o'zim tuzatganman, konstruktor yig'ishni ham yoqtiraman.
+J: Bunday vazifalarda sizga muammoni topish yoqadimi yoki yangi narsa yasashmi?
+S: Ikkalasi ham.
+J: Mashinasozlik, avtomobilsozlik, mexatronika va transport muhandisligini o'rganib ko'ring. Fizika va matematikaga tayyorgarlik ham muhim bo'ladi.
+---
+S: Men jurnalist bo'lish haqida o'ylayapman.
+J: Sizni jurnalistikada nima qiziqtiradi: odamlar bilan suhbat, yangiliklarni tekshirish, maqola yozish yoki video reportaj?
+S: Odamlar bilan suhbat va maqola yozish.
+J: Biror mavzu bo'yicha mustaqil ravishda ma'lumot to'plab, maqola yozganmisiz?
+S: Maktab gazetasi uchun yozganman.
+J: Manbalarni tekshirish va qarama-qarshi fikrlarni solishtirish sizga yoqadimi?
+S: Ha, lekin ba'zan ma'lumot ko'p bo'lib ketadi.
+J: Jurnalistika, tahrirchilik va kommunikatsiya yo'nalishlarini o'rganing. Faktlarni tekshirish va aniq yozish ko'nikmalarini muntazam mashq qiling.
+---
+S: Men kelajakda arxitektor bo'lishni istayman.
+J: Sizni arxitekturaning qaysi tomoni qiziqtiradi: chizma, bino dizayni, shaharsozlik yoki qurilish jarayoni?
+S: Bino dizayni va chizma.
+J: Hozirgacha biror uy yoki xona rejasini o'zingiz chizib ko'rganmisiz?
+S: Ha, xonamni qayta joylashtirish uchun reja chizganman.
+J: Chizmada sizga ko'proq estetik ko'rinish muhimmi yoki joydan samarali foydalanishmi?
+S: Ikkalasini uyg'unlashtirish.
+J: Arxitektura, interyer dizayni va shaharsozlik yo'nalishlarini solishtiring. Geometriya, tasviriy fikrlash va texnik chizma asoslarini o'rganish foydali.
+---
+S: Men psixolog bo'lishni o'ylayapman.
+J: Psixologiyada sizni qaysi jihat qiziqtiradi: odamlarni tinglash, xulq-atvorni o'rganish yoki ilmiy tadqiqot?
+S: Odamlarni tinglash va tushunish.
+J: Do'stlaringiz muammolarini aytishsa, ularni tinglash sizga qanday ta'sir qiladi?
+S: Tinglashga harakat qilaman, lekin ba'zan ularning muammosini o'zimga olib qo'yaman.
+J: Bunday suhbatlardan keyin o'zingizni qanday his qilasiz?
+S: Ba'zan charchayman.
+J: Psixologiya bilan birga pedagogika, ijtimoiy ish va maslahat berish sohalarini ham o'rganing. Bu kasblarda tinglash bilan birga professional chegaralarni saqlash ham muhim.
+---
+S: Men oshpazlikni kasb qilmoqchiman.
+J: Uyda ovqat tayyorlashni yoqtirasizmi yoki yangi taomlarni o'ylab topish ham qiziqtiradimi?
+S: Yangi taomlar tayyorlashni yaxshi ko'raman.
+J: Oldin biror taomni o'zingiz retseptsiz tayyorlab ko'rganmisiz?
+S: Ha, lekin natijasi har doim ham yaxshi chiqmaydi.
+J: Xatolarni topib, retseptni qayta sinash sizga qiziqmi yoki bundan zerikasizmi?
+S: Qayta sinash yoqadi.
+J: Oshpazlik, qandolatchilik va oziq-ovqat texnologiyasi yo'nalishlarini ko'rib chiqing. Avval oddiy retseptlarni takrorlab, keyin o'z variantlaringizni yarating.
+---
+S: Menga iqtisodiyot yoqadi, lekin aniq kasb tanlay olmayapman.
+J: Iqtisodiyotda qaysi mavzu ko'proq qiziq: pul va banklar, biznes, xalqaro savdo yoki davlat siyosati?
+S: Biznes va xalqaro savdo.
+J: Jadval va raqamlarni tahlil qilishni yoqtirasizmi?
+S: Ha, lekin uzoq formulalardan tez zerikaman.
+J: Biror biznesning daromadi va xarajatini hisoblab ko'rganmisiz?
+S: Maktab loyihasi uchun kichik hisob-kitob qilganman.
+J: Biznes iqtisodiyoti, xalqaro savdo va marketing tahlili yo'nalishlarini o'rganing. Statistikaga qiziqishingizni kichik amaliy loyihalar orqali tekshiring.
+---
+S: Men tarjimon bo'lishni xohlayman.
+J: Qaysi tillarni bilasiz yoki o'rganishga qiziqasiz?
+S: Ingliz tilini o'rganyapman, yana koreys tiliga qiziqaman.
+J: Sizga matn tarjima qilish yoqadimi yoki odamlar bilan og'zaki suhbatda tarjimonlik qilishmi?
+S: Hozircha matn tarjimasi.
+J: Bir matnni tarjima qilishda so'z tanlash va mazmunni saqlash sizga qiyin bo'ladimi?
+S: Ba'zan so'zlarni bilaman, lekin tabiiy gap tuzish qiyin.
+J: Yozma tarjima, muharrirlik va lokalizatsiya yo'nalishlarini o'rganing. Har kuni qisqa matnlarni tarjima qilib, tahrirlash ko'nikmasini rivojlantiring.
+---
+S: Men sport bilan bog'liq kasb tanlamoqchiman.
+J: Sportning qaysi tomoni sizga yaqin: professional musobaqa, murabbiylik, sport tibbiyoti yoki tashkilotchilik?
+S: Murabbiylik.
+J: Boshqalarga mashqni o'rgatib ko'rganmisiz?
+S: Ukamga va do'stimga bir necha mashqni ko'rsatganman.
+J: Ular sizni tinglamasa yoki mashqni tushunmasa, qanday yo'l tutasiz?
+S: Boshqa usulda tushuntiraman, lekin sabr qilishim kerak.
+J: Sport murabbiyligi, jismoniy tarbiya pedagogikasi va sport menejmentini o'rganing. Murabbiylik uchun xavfsizlik va to'g'ri metodika ham juda muhim.
+---
+S: Men dizayner bo'lishni istayman, lekin qaysi yo'nalishi ekanini bilmayman.
+J: Sizga ko'proq nimalarni yaratish yoqadi: kiyim, interyer, grafik material yoki mahsulot shakli?
+S: Kiyim va mahsulot shakli.
+J: Oldin o'zingiz biror buyum yoki kiyim dizaynini chizganmisiz?
+S: Daftarga ko'p eskiz chizaman.
+J: Chizganlaringizni boshqalarga ko'rsatib, fikrlarini olish sizga yoqadimi?
+S: Ha, foydali tanqidni qabul qilaman.
+J: Moda dizayni, sanoat dizayni va mahsulot dizaynini o'rganib ko'ring. Har biridan kichik portfolio tayyorlab, qaysi jarayon sizga ko'proq yoqishini solishtiring.
+---
+S: Men uchuvchi bo'lishni orzu qilaman.
+J: Sizni uchuvchilikning o'zi qiziqtiradimi yoki aviatsiya sohasidagi boshqa ishlar ham qiziqmi?
+S: Samolyotni boshqarish qiziq.
+J: Fizika va matematikaga munosabatingiz qanday?
+S: Fizika yaxshi, matematikada esa ba'zi mavzular qiyin.
+J: Qiyin masalani yechishga vaqt ajratsangiz, natijadan zavqlanasizmi yoki tez tushkunlikka tushasizmi?
+S: Yechsam, juda xursand bo'laman.
+J: Fuqaro aviatsiyasi uchuvchiligi va aviatsiya muhandisligini o'rganing. Uchuvchilikning ta'lim, tibbiy va litsenziya talablarini rasmiy manbalardan tekshirish kerak.
+---
+S: Men fotograf bo'lishni xohlayman.
+J: Qaysi turdagi suratlar sizga yoqadi: portret, tabiat, sport, mahsulot yoki hujjatli fotografiya?
+S: Tabiat va ko'cha hayoti.
+J: Suratga olayotganda ko'proq nimaga e'tibor berasiz?
+S: Yorug'lik va kadrdagi hikoyaga.
+J: Suratlarni tanlash va tahrirlash jarayoni ham sizga yoqadimi?
+S: Ha, lekin ba'zan ko'p vaqt ketadi.
+J: Hujjatli fotografiya, sayohat fotografiyasi va fotojurnalistika yo'nalishlarini sinab ko'ring. Turli mavzularda kichik foto-hikoyalar tayyorlash tajriba beradi.
+---
+S: Men diplomat bo'lishni xohlayman.
+J: Sizni xalqaro munosabatlarda nima qiziqtiradi: tillar, muzokaralar, tarix yoki davlatlar siyosati?
+S: Tillar va muzokaralar.
+J: Qarama-qarshi fikrdagi odamlar bilan tinch muhokama olib borishni yoqtirasizmi?
+S: Ha, lekin ba'zan fikrimni aniq ifodalash qiyin.
+J: Qaysi tillarni o'rganyapsiz va omma oldida gapirish tajribangiz bormi?
+S: Ingliz tilini o'rganyapman, maktabda bir marta nutq so'zlaganman.
+J: Xalqaro munosabatlar, siyosatshunoslik va xalqaro huquq yo'nalishlarini ko'rib chiqing. Til, tarix va yozma muloqot ko'nikmalarini birgalikda rivojlantiring.
+---
+S: Men fermerlik yoki qishloq xo'jaligi sohasiga qiziqaman.
+J: Sizni ko'proq nima qiziqtiradi: ekin yetishtirish, chorvachilik, texnika yoki mahsulotni bozorga chiqarish?
+S: Ekin yetishtirish va yangi usullar.
+J: O'simlik parvarishida amaliy tajribangiz bormi?
+S: Uyda ko'chat ekkanman, ayrimlari qurib qolgan.
+J: Nima sababdan quriganini aniqlashga urinib ko'rdingizmi?
+S: Suv va quyosh yetishmagan bo'lishi mumkin deb o'yladim.
+J: Agronomiya, o'simlikshunoslik va agrotexnologiya yo'nalishlarini o'rganing. Kichik tajriba daftari yuritib, o'simliklarning o'sishini kuzating.
+---
+S: Men aktyor bo'lishni xohlayman.
+J: Sizga teatr, kino, ovoz berish yoki sahna ortidagi ijodiy ishlar qiziqmi?
+S: Teatr va kino.
+J: Maktab sahnasida qatnashganmisiz?
+S: Bir marta kichik rol o'ynaganman.
+J: Tomoshabinlar oldida chiqqaningizda qanday his qilgansiz?
+S: Boshida hayajonlandim, keyin o'zimni erkin his qildim.
+J: Aktyorlik, teatr san'ati va sahna nutqi yo'nalishlarini o'rganing. Dramatik to'garakda qatnashib, turli rollarni sinab ko'rish foydali.
+---
+S: Men logistika sohasiga qiziqyapman.
+J: Sizga logistikaning qaysi qismi qiziq: yuk tashish, ombor boshqaruvi, rejalashtirish yoki xalqaro yetkazib berish?
+S: Rejalashtirish va xalqaro yetkazib berish.
+J: Biror tadbir yoki safar uchun yo'l va vaqtni rejalashtirib ko'rganmisiz?
+S: Oilaviy sayohatni rejalashtirishga yordam berganman.
+J: Reja o'zgarganda yangi yechim topish sizga qiyin bo'ladimi?
+S: Avval asabiylashaman, keyin moslashaman.
+J: Logistika, ta'minot zanjiri boshqaruvi va transport menejmentini o'rganing. Rejalashtirish va muammolarni tez hal qilish bo'yicha kichik mashqlar qiling.
+---
+S: Men olim bo'lishni xohlayman, lekin qaysi fan bo'yicha bilmayman.
+J: Qaysi fanlarda savollaringiz ko'p tug'iladi: fizika, kimyo, biologiya, matematika yoki ijtimoiy fanlar?
+S: Fizika va astronomiya.
+J: Sizga tayyor ma'lumotlarni o'qish yoqadimi yoki o'zingiz tajriba va kuzatish o'tkazishmi?
+S: Kuzatish va tajriba.
+J: Natija kutganingizdek chiqmasa, qayta tekshirishga qiziqasizmi?
+S: Ha, sababini topmagunimcha o'ylayman.
+J: Fizika, astronomiya va amaliy tadqiqot yo'nalishlarini ko'rib chiqing. Ilmiy kundalik yuriting va oddiy kuzatuvlarni yozib boring.
+---
+S: Men kutubxonachi bo'lish haqida o'ylayapman.
+J: Sizga kitoblarni o'qish, tartiblash, tavsiya qilish yoki axborot izlashning qaysi biri ko'proq yoqadi?
+S: Kitoblarni tavsiya qilish va ma'lumot izlash.
+J: Boshqalarga kerakli kitobni topishga yordam berganmisiz?
+S: Ha, sinfdoshlarimga bir necha marta.
+J: Siz uchun odamlarning ehtiyojini tushunish qanchalik oson?
+S: Avval savol beraman, keyin tavsiya qilaman.
+J: Kutubxonashunoslik, axborot-kutubxona faoliyati va arxivshunoslikni o'rganing. Bu sohalarda raqamli axborotni boshqarish ham muhim.
+---
+S: Menga qurilish sohasi yoqadi.
+J: Qurilishda sizni qaysi ish qiziqtiradi: loyiha chizish, texnik nazorat, materiallar yoki ishlarni boshqarish?
+S: Texnik nazorat va loyihani tushunish.
+J: Qurilish jarayonini kuzatganmisiz yoki biror amaliy ishda qatnashganmisiz?
+S: Qarindoshlarimning uy qurilishida kuzatganman.
+J: Sizga aniqlik va qoidalarga rioya qilish yoqadimi?
+S: Ha, xatolarni topishga qiziqaman.
+J: Qurilish muhandisligi, qurilish nazorati va loyiha boshqaruvi yo'nalishlarini o'rganing. Xavfsizlik qoidalari va texnik chizmalarni o'rganishdan boshlang.
+---
+S: Men musiqachi bo'lishni xohlayman.
+J: Sizni qaysi yo'nalish ko'proq qiziqtiradi: cholg'u ijrosi, qo'shiq aytish, bastakorlik yoki ovoz yozish?
+S: Bastakorlik va ovoz yozish.
+J: Musiqa yaratish uchun biror dastur yoki cholg'u asbobidan foydalanganmisiz?
+S: Oddiy dasturda qisqa kuylar yasaganman.
+J: Tayyor kuylarni tahrirlash yoqadimi yoki boshidan yangi musiqa yaratishmi?
+S: Yangi musiqa yaratish.
+J: Bastakorlik, musiqiy prodakshn va ovoz rejissyorligi yo'nalishlarini ko'rib chiqing. Musiqa nazariyasi bilan birga amaliy loyihalar ham qiling.
+---
+S: Men ijtimoiy sohaga foydam tegishini istayman.
+J: Qaysi muammolar sizni ko'proq o'ylantiradi: ta'lim, kambag'allik, nogironligi bo'lgan insonlarni qo'llab-quvvatlash yoki yoshlar masalalari?
+S: Ta'lim imkoniyatlari.
+J: Shu masalada ko'ngilli ish qilganmisiz?
+S: Kichik sinf o'quvchilariga bepul dars berganman.
+J: Shu ishni qilganingizda o'zingizni qanday his qilardingiz?
+S: Foydam tegayotganini sezib, xursand bo'lardim.
+J: Ta'lim siyosati, ijtimoiy ish, pedagogika va notijorat tashkilotlar boshqaruvini o'rganishingiz mumkin. Qaysi rolda ko'proq natija berishingizni amaliy tajriba ko'rsatadi.
+---
+S: Qaysi kasb menga mosligini bilmay qoldim. Biror ishni oxirigacha yetkazish qiyin.
+J: Qaysi mashg'ulotni boshlaganingizda vaqt qanday o'tganini sezmay qolasiz?
+S: Biror narsani qo'lda yasaganimda.
+J: Nimalar yasagansiz? Jarayonning qaysi qismi yoqadi?
+S: Karton va yog'ochdan kichik buyumlar. O'lchash va yig'ish yoqadi.
+J: Ishda qiyinchilik chiqsa, davom ettirasizmi yoki boshqa loyihaga o'tib ketasizmi?
+S: Ko'pincha biroz tanaffus qilib, yana qaytaman.
+J: Hunarmandchilik, mahsulot dizayni, mebelsozlik va texnik ishlab chiqarish yo'nalishlarini sinab ko'ring. Bir kichik buyumni reja asosida oxirigacha tayyorlash tajriba beradi.
+---
+S: Men mehmonxona sohasida ishlashni xohlayman.
+J: Sizga mehmonlar bilan muloqot qilish, tadbir tashkil etish yoki mehmonxona ishini boshqarish yoqadimi?
+S: Mehmonlar bilan muloqot va tashkilotchilik.
+J: Notanish odamlar bilan gaplashish sizga osonmi?
+S: Avvaliga biroz tortinaman, keyin ochilaman.
+J: Biror tadbirda mehmonlarni kutib olish yoki yo'naltirish tajribangiz bormi?
+S: Maktab tadbirida yordam berganman.
+J: Mehmonxona boshqaruvi, turizm va tadbirlar menejmentini o'rganib ko'ring. Til bilish va xizmat ko'rsatish madaniyati bu sohada muhim.
+---
+S: Men matematikani yaxshi ko'raman, lekin matematik bo'lishni xohlaymanmi bilmayman.
+J: Matematikada sizga ko'proq nima yoqadi: murakkab masalalarni yechish, nazariya, statistika yoki real muammolarni hisoblash?
+S: Murakkab masalalarni yechish.
+J: Masalaning javobi darrov chiqmasa, qancha vaqt urinib ko'rasiz?
+S: Ba'zan bir necha soat.
+J: Yechimni topganingizda o'zingizni qanday his qilasiz?
+S: Juda mamnun bo'laman.
+J: Sof matematika, amaliy matematika, statistika va matematik modellashtirish yo'nalishlarini ko'rib chiqing. Har birining amaliy qo'llanilishini o'rganib, qaysi biri sizga mosligini tekshiring.
+---
+S: Men tarixchi bo'lishni o'ylayapman.
+J: Sizni ko'proq qaysi davr yoki mavzu qiziqtiradi?
+S: O'rta asrlar va Markaziy Osiyo tarixi.
+J: Tarixiy manbalarni o'qish, muzeylarni ko'rish yoki tarixiy joylarni o'rganishdan qaysi biri sizga yaqin?
+S: Manbalarni o'qish va joylarni ko'rish.
+J: Ma'lumotlar bir-biriga zid bo'lsa, dalillarni solishtirishga sabringiz yetadimi?
+S: Ha, qaysi biri ishonchli ekanini bilishni istayman.
+J: Tarix, manbashunoslik, arxeologiya va madaniy merosni muhofaza qilish yo'nalishlarini o'rganing. Manba bilan ishlash ko'nikmasini rivojlantiring.
+---
+S: Men dasturchi bo'lishim kerakmi yoki boshqa kasb tanlaymi?
+J: Kompyuter bilan ishlash sizga nimalari uchun yoqadi: muammo yechish, dizayn, avtomatlashtirish yoki odamlar bilan muloqot?
+S: Muammo yechish va nimadir yaratish.
+J: Dasturlashni amalda sinab ko'rganmisiz yoki hozircha faqat kuzatgansiz?
+S: AI yordamida bir nechta kichik loyiha qilganman, kodni hali yaxshi tushunmayman.
+J: Yaratgan loyihangiz ishlamay qolsa, ichki sababini o'rganishga qiziqasizmi?
+S: Ha, lekin ba'zan nimadan boshlashni bilmayman.
+J: Dasturiy ta'minot, muhandislik, avtomatlashtirish va texnik mahsulot yaratish yo'nalishlarini ko'rib chiqing. Bir kichik loyihada kodni bosqichma-bosqich tushunib borish sizga bu soha mosligini tekshiradi.
+---
+S: Men ekolog bo'lishni o'ylayapman.
+J: Ekologiyada qaysi muammo sizni qiziqtiradi: havo, suv, chiqindilar, iqlim yoki biologik xilma-xillik?
+S: Suv va chiqindilar muammosi.
+J: Bu mavzuda biror kichik tadqiqot o'tkazganmisiz?
+S: Maktab atrofidagi chiqindilarni kuzatib, ro'yxat qilganman.
+J: Ma'lumot yig'ish va natijalarni boshqalarga tushuntirish sizga yoqdimi?
+S: Ha, ayniqsa sababini izlash.
+J: Ekologiya, atrof-muhit muhandisligi va suv resurslarini boshqarish yo'nalishlarini o'rganing. Tabiiy fanlar va ma'lumot tahliliga e'tibor bering.
+---
+S: Men tadbirkor bo'lishni istayman, lekin hozircha g'oyam yo'q.
+J: Odamlarning kundalik hayotida qaysi muammo sizning e'tiboringizni tortadi?
+S: O'quvchilarga kerakli materiallarni topish qiyinligini ko'rganman.
+J: Bu muammoni hal qilish uchun qanday yechimni tasavvur qilasiz?
+S: Materiallar jamlangan qulay platforma.
+J: Sizga ko'proq mahsulotni yaratish yoqadimi yoki mijoz topish va jamoa bilan ishlashmi?
+S: Mahsulotni yaratish. Lekin mijoz bilan gaplashishni ham o'rganishim kerak.
+J: Ta'lim texnologiyalari, mahsulot boshqaruvi va tadbirkorlikni o'rganing. Avval kichik prototip tayyorlab, bir nechta o'quvchining fikrini oling.
+---
+S: Men parvozlar bilan bog'liq bo'lmagan, lekin aeroportda ishlashni xohlayman.
+J: Aeroport ishlarining qaysi tomoni sizga qiziq: yo'lovchilarga xizmat, xavfsizlik, logistika yoki boshqaruv?
+S: Logistika va yo'lovchilarga xizmat ko'rsatish.
+J: Odamlar ko'p bo'lgan va tez o'zgaradigan muhitda ishlash sizga mosmi?
+S: Ha, lekin tartib bo'lishi kerak.
+J: Bosim ostida bir nechta vazifani bajarish tajribangiz bormi?
+S: Maktab tadbirlarida shunday holat bo'lgan.
+J: Aviatsiya menejmenti, aeroport operatsiyalari va logistika yo'nalishlarini o'rganing. Bu ishlarning smenali jadvali va mas'uliyatini ham hisobga oling.
+---
+S: Men tibbiyotga qiziqaman, lekin shifokor bo'lishdan ikkilanayapman.
+J: Sizni tibbiyotda aynan nima qiziqtiradi?
+S: Inson organizmi va kasalliklarning sababini tushunish.
+J: Bemorlar bilan bevosita ishlashni xohlaysizmi yoki laboratoriya va tadqiqot ko'proq qiziqtiradimi?
+S: Laboratoriya va tadqiqot.
+J: Biologiya va kimyo bo'yicha amaliy mashg'ulotlar sizga yoqadimi?
+S: Ha, ayniqsa tajriba natijalarini tahlil qilish.
+J: Biotibbiyot, laboratoriya diagnostikasi, biokimyo va tibbiy tadqiqot yo'nalishlarini ko'rib chiqing. Har birining ta'lim talablarini alohida tekshiring.
+---
+S: Men kelajakda yozuvchi bo'lishni xohlayman.
+J: Qanday yozuvlar sizga yoqadi: hikoya, roman, maqola, she'r yoki ilmiy-ommabop matn?
+S: Hikoya va roman.
+J: Hozir yozgan asarlaringiz bormi?
+S: Bir nechta boshlaganman, lekin tugatmaganman.
+J: Asarni tugatishga nima xalaqit beradi: g'oya yetishmasligi, vaqt yoki yozganingizdan ko'nglingiz to'lmasligi?
+S: O'rtasiga kelganda g'oyalarim chalkashib ketadi.
+J: Badiiy yozuv, ssenariynavislik va adabiy tahrir yo'nalishlarini o'rganing. Kichik hikoyalarni oxirigacha yozish orqali uslubingizni rivojlantiring.
+---
+S: Men moliyachi bo'lishni o'ylayapman.
+J: Moliyaning qaysi qismi sizni qiziqtiradi: investitsiya tahlili, buxgalteriya, bank, audit yoki shaxsiy moliya?
+S: Audit va moliyaviy tahlil.
+J: Raqamlar orasidagi xatolarni topish va hujjatlarni tekshirish sizga yoqadimi?
+S: Ha, tartibli ishlashni yaxshi ko'raman.
+J: Uzoq vaqt diqqat bilan ishlash siz uchun qiyin emasmi?
+S: Ba'zan charchayman, lekin ishni oxiriga yetkazaman.
+J: Audit, buxgalteriya, moliyaviy tahlil va risk boshqaruvi yo'nalishlarini o'rganing. Aniqlik, etika va statistika bu sohalarda muhim.
+---
+S: Men bolalar bilan ishlaydigan kasb tanlamoqchiman.
+J: Sizga bolalarni o'qitish, parvarish qilish, rivojlanishini kuzatish yoki ijodiy mashg'ulot o'tkazish yoqadimi?
+S: Ijodiy mashg'ulot o'tkazish.
+J: Bolalar e'tiborini jamlay olmasa, qanday yo'l tutasiz?
+S: O'yin yoki boshqa usul bilan qiziqtirishga harakat qilaman.
+J: Shu ishni qilganingizda o'zingizni qanday his qilardingiz?
+S: Ular yangi narsa o'rgansa, xursand bo'laman.
+J: Maktabgacha ta'lim, boshlang'ich ta'lim, bolalar psixologiyasi va ta'lim metodikasi yo'nalishlarini ko'rib chiqing.
+---
+S: Men shaharlar qanday rivojlanishini o'rganishni yaxshi ko'raman.
+J: Sizga shaharsozlikning qaysi tomoni qiziq: transport, binolar, jamoat joylari yoki ekologik rejalashtirish?
+S: Transport va jamoat joylari.
+J: Shahringizdagi qaysi muammoni birinchi bo'lib o'zgartirgan bo'lardingiz?
+S: Piyodalar uchun qulay yo'llar ko'payishini istardim.
+J: Bu muammoni hal qilish uchun xarita va statistik ma'lumotlarni o'rganish sizga qiziqmi?
+S: Ha, ayniqsa turli hududlarni solishtirish.
+J: Shaharsozlik, transport rejalashtirish va geografiya yo'nalishlarini o'rganing. Xaritalar va shahar infratuzilmasini kuzatishdan boshlang.
+---
+S: Men hunarmand bo'lish haqida o'ylayapman.
+J: Qaysi material bilan ishlashni yoqtirasiz: yog'och, metall, mato, loy yoki boshqa material?
+S: Yog'och va loy.
+J: Qo'lda buyum yasaganda sizga jarayonning o'zi yoqadimi yoki tayyor mahsulotni ko'rishmi?
+S: Ikkalasi ham.
+J: Bir buyum muvaffaqiyatsiz chiqsa, qayta yasashga tayyormisiz?
+S: Ha, yangi usul sinab ko'raman.
+J: Yog'och o'ymakorligi, kulolchilik, amaliy san'at va mahsulot dizayni yo'nalishlarini sinab ko'ring. Xavfsiz ustaxona sharoitida tajriba orttiring.
+---
+S: Men tahlilchi bo'lishni xohlayman, lekin qaysi sohada bilmayman.
+J: Sizga qaysi turdagi ma'lumotlarni tahlil qilish qiziq: biznes, sport, jamiyat, fan yoki texnologiya?
+S: Sport va biznes.
+J: Jadval, natija va raqamlar asosida xulosa chiqarish sizga yoqadimi?
+S: Ha, ayniqsa oldindan taxmin qilish.
+J: Xulosangiz noto'g'ri chiqsa, sababini tahlil qilishga ham qiziqasizmi?
+S: Ha, xatoni topishga harakat qilaman.
+J: Ma'lumotlar tahlili, biznes tahlili va sport tahlili yo'nalishlarini o'rganing. Statistika va jadval dasturlarida kichik loyihalar bajaring.
+---
+S: Men aviatsiya muhandisi bo'lishni o'ylayapman.
+J: Sizni samolyotning qaysi jihati qiziqtiradi: aerodinamika, dvigatel, elektronika yoki materiallar?
+S: Aerodinamika va dvigatel.
+J: Fizikadan qaysi mavzular sizga qiziqarli?
+S: Harakat va kuchlar mavzusi.
+J: Murakkab texnik chizmalarni o'rganishga tayyormisiz?
+S: Ha, lekin hali tajribam yo'q.
+J: Aviatsiya muhandisligi, aerokosmik muhandislik va mexanika yo'nalishlarini o'rganing. Fizika, matematika va texnik chizma asoslarini mustahkamlang.
+---
+S: Men tadqiqotchi bo'lishni xohlayman, lekin odamlar bilan ko'p gaplashishni yoqtirmayman.
+J: Mustaqil ishlash sizga yoqadimi? Qaysi mavzular ustida yolg'iz ishlashga qiziqasiz?
+S: Tarixiy hujjatlar va eski yozuvlar.
+J: Hujjatlarni uzoq vaqt o'qish va ularni solishtirish sizni charchatmaydimi?
+S: Yo'q, aksincha qiziqaman.
+J: Natijalarni boshqalarga yozma ravishda tushuntirishga qanday qaraysiz?
+S: Yozishim mumkin, faqat omma oldida gapirish qiyin.
+J: Arxivshunoslik, manbashunoslik, tarixiy tadqiqot va hujjatshunoslik yo'nalishlarini ko'rib chiqing. Ilmiy yozuv ko'nikmasini rivojlantirish foydali.
+---
+S: Men kelajakda o'z restoranini ochmoqchiman.
+J: Sizni ko'proq qaysi ish qiziqtiradi: taom yaratish, mijozlar bilan ishlash yoki biznesni boshqarish?
+S: Biznesni boshqarish va menyu tuzish.
+J: Ovqatlanish joylarida mijozlar nimaga e'tibor berishini kuzatganmisiz?
+S: Narx, xizmat va taom sifatiga.
+J: Xarajatlarni hisoblash va kundalik ishlarni tashkil etish sizga qiziqmi?
+S: Ha, lekin tajribam kam.
+J: Restoran menejmenti, mehmonxona-restoran boshqaruvi va tadbirkorlikni o'rganing. Avval kichik loyiha uchun menyu va xarajatlar rejasini tuzib ko'ring.
+---
+S: Men tarjimon emas, til o'qituvchisi bo'lishni ham o'ylayapman.
+J: Boshqalarga til o'rgatish sizga qanchalik yoqadi?
+S: Yoqadi, lekin grammatikani tushuntirishda qiynalaman.
+J: O'zingiz til o'rganayotganda qaysi usul sizga yaxshi yordam beradi?
+S: Misollar va suhbat.
+J: Boshqa odam ham aynan shu usulda tezroq o'rganishini kutasizmi yoki usulni unga moslaysizmi?
+S: Har kimga moslash kerak deb o'ylayman.
+J: Til pedagogikasi, lingvistika va ta'lim metodikasi yo'nalishlarini o'rganing. Turli o'quvchilarga bitta mavzuni tushuntirib ko'ring.
+---
+S: Men qutqaruvchi bo'lishni xohlayman.
+J: Sizni bu kasbga nima jalb qiladi: odamlarga yordam berish, jamoada ishlash yoki favqulodda vaziyatlarda muammolarni hal qilish?
+S: Odamlarga yordam berish va jamoaviy ish.
+J: Bosim bo'lgan vaziyatlarda o'zingizni qanday tutasiz?
+S: Avval hayajonlanaman, keyin vazifani bajarishga harakat qilaman.
+J: Jismoniy tayyorgarlik va xavfsizlik qoidalarini muntazam o'rganishga tayyormisiz?
+S: Ha, tayyorman.
+J: Qutqaruv xizmati, favqulodda vaziyatlar boshqaruvi va fuqaro muhofazasi yo'nalishlarini o'rganing. Bu kasblar maxsus tayyorgarlik va qat'iy xavfsizlik talablariga ega.
+---
+S: Men universitetda ilmiy daraja olishni xohlayman, ammo qaysi yo'nalishda ekanini bilmayman.
+J: Qaysi mavzuda savollaringiz ko'p va javobini chuqur izlashni xohlaysiz?
+S: Inson miyasi va xotira.
+J: Sizni bu mavzuda biologik jarayonlar qiziqtiradimi yoki insonlarning o'rganish va eslab qolish usullari?
+S: Ikkalasi ham.
+J: Tajriba natijalarini qayd etish va ilmiy maqolalarni o'qishga qiziqasizmi?
+S: Ha, ammo ilmiy maqolalar qiyin tuyuladi.
+J: Neyrobiologiya, kognitiv fanlar va psixologiya yo'nalishlarini o'rganing. Ilmiy maqolalarni sodda sharhlardan boshlab o'qishga o'ting.
+---
+S: Men televideniyeda ishlashni xohlayman.
+J: Sizga ko'proq qaysi vazifa yoqadi: boshlovchilik, montaj, ssenariy yozish yoki ko'rsatuvni tashkil etish?
+S: Ssenariy yozish va ko'rsatuv tashkil etish.
+J: Maktab tadbiri yoki video uchun ssenariy yozganmisiz?
+S: Bir marta tadbir uchun yozganman.
+J: Voqealarni qiziqarli tartibda joylashtirish sizga yoqadimi?
+S: Ha, lekin muddat yaqin bo'lsa qiynalaman.
+J: Telejurnalistika, ssenariynavislik va media ishlab chiqarish yo'nalishlarini ko'rib chiqing. Kichik video loyihalar orqali tajriba orttiring.
+---
+S: Men kelajakda ilmiy laboratoriyada ishlashni xohlayman.
+J: Qaysi fan bo'yicha laboratoriya ishlari sizga ko'proq qiziq: kimyo, biologiya, fizika yoki materialshunoslik?
+S: Kimyo.
+J: Tajribani aniq ko'rsatma asosida bajarish sizga yoqadimi yoki yangi usul izlashmi?
+S: Ikkalasi ham, lekin xavfsizlik qoidalariga rioya qilaman.
+J: Natijalarni yozib borish va xatolarni tahlil qilishga sabringiz yetadimi?
+S: Ha.
+J: Kimyo, analitik kimyo, materialshunoslik va laboratoriya texnologiyasi yo'nalishlarini o'rganing. Laboratoriyada xavfsizlik va aniqlik birinchi o'rinda turadi.
+---
+S: Men turizm sohasida ishlamoqchiman, lekin gid bo'lishni xohlamayman.
+J: Turizmning qaysi qismi sizga qiziq: sayohatlarni rejalashtirish, mehmonxona boshqaruvi, marketing yoki turistik xizmatlar yaratish?
+S: Sayohatlarni rejalashtirish.
+J: Odamlarning qiziqishi va budjetiga mos reja tuzish sizga yoqadimi?
+S: Ha, turli variantlarni solishtirishni yoqtiraman.
+J: Biror safar uchun yo'nalish va xarajatlarni oldin hisoblaganmisiz?
+S: Oilam bilan safar uchun hisob-kitob qilganman.
+J: Turizm menejmenti, sayohat operatsiyalari va turizm marketingini o'rganing. Reja tuzish hamda mijoz ehtiyojini tushunish ko'nikmalarini rivojlantiring.
+---
+S: Men kelajakda diplomat bo'lmasam ham, xalqaro tashkilotda ishlashni istayman.
+J: Sizni qaysi mavzular qiziqtiradi: ta'lim, ekologiya, iqtisodiyot, inson huquqlari yoki sog'liqni saqlash?
+S: Ta'lim va ekologiya.
+J: Siz ko'proq tadqiqot bilan shug'ullanishni xohlaysizmi yoki loyihalarni amalda tashkil etishnimi?
+S: Loyihalarni tashkil etish.
+J: Jamoada turli qarashdagi odamlar bilan ishlash sizga qanchalik qulay?
+S: Fikrlarni tinglay olaman, lekin kelishuvga kelish ba'zan qiyin.
+J: Xalqaro rivojlanish, loyiha boshqaruvi va davlat siyosati yo'nalishlarini o'rganing. Ingliz tili, tadqiqot va muzokara ko'nikmalarini mustahkamlang.
+---
+S: Men o'zimni ijodkor deb hisoblayman, lekin kasb tanlashda qiynalyapman.
+J: Ijodkorlikni qaysi shaklda namoyon qilishni yoqtirasiz: vizual tasvir, matn, musiqa, qo'l mehnati yoki yangi g'oya ishlab chiqish?
+S: Yangi g'oya va vizual tasvir.
+J: G'oyani boshqalarga tushunarli qilib ko'rsatish sizga yoqadimi?
+S: Ha, lekin g'oyamni tushunishmasa, hafsalam pir bo'ladi.
+J: Boshqalarning fikrini olib, g'oyani qayta ishlashga tayyormisiz?
+S: Ha, yaxshi fikr bo'lsa.
+J: Kreativ strategiya, reklama ijodkorligi, vizual kommunikatsiya va mahsulot dizayni yo'nalishlarini o'rganing. Bir nechta turli loyiha qilib, qaysi jarayon sizga mosligini solishtiring.
+---
+S: Internetning asosiy protokollar oilasi qanday ataladi?
+J: Internetning asosiy protokollar oilasi TCP/IP deb ataladi.
+---
+S: Inson tanasidagi eng katta a'zo qaysi?
+J: Inson tanasidagi eng katta a'zo — teri.
+---
+S: Mening kompyuterimdagi loyiha.zip fayli qayerda saqlangan?
+J: loyiha.zip faylining kompyuteringizdagi aniq joylashuvini bilmayman.
+---
+S: Kecha Aliga qanday xabar yuborgan edim?
+J: Kecha Aliga yuborgan xabaringiz mazmuni menga ma'lum emas.
+---
+S: backup.sql faylini o'chirmasdan uning nomini o'zgartirsam bo'ladimi?
+J: Ha, faylni o'chirmasdan ham nomini o'zgartirish mumkin. Buning uchun fayl menejeridan foydalanishingiz mumkin.
+---
+S: README.md faylida odatda nimalar yoziladi?
+J: README.md faylida loyiha tavsifi, o'rnatish tartibi, foydalanish yo'riqnomasi va boshqa muhim ma'lumotlar yoziladi.
+---
+S: Sardorga yuboriladigan xabarni qanday muloyimroq yozish mumkin?
+J: Masalan: "Assalomu alaykum, Sardor! Imkoningiz bo'lsa, ushbu masalani ko'rib chiqishingizni so'rayman."
+---
+S: Hozir yonimda kim o'tirgan?
+J: Atrofingizni ko'ra olmayman, shuning uchun yoningizda kim o'tirganini bilmayman.
+---
+S: Ertaga soat 15:00 da menga kim qo'ng'iroq qiladi?
+J: Kelajakdagi qo'ng'iroqlar haqida ma'lumotim yo'q, shu sababli kim qo'ng'iroq qilishini bilmayman.
+---
+S: Hozir Akmalning kayfiyati qanday?
+J: Akmalning hozirgi holati haqida ma'lumot berilmagan, shuning uchun uning kayfiyatini bilmayman.
+---

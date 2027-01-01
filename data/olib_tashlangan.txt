@@ -1,0 +1,1573 @@
+# fayl nomi o'ylab topilgan
+S: Eski hisobot faylini o'chirib tashla.
+A: delete_file | path=eski_hisobot.pdf
+T: o'chirildi
+J: Eski hisobot fayli o'chirildi.
+---
+# savol/buyruq takror (data.txt bilan ham)
+S: draft.docx faylini o'chir.
+A: delete_file | path=draft.docx
+T: o'chirildi
+J: draft.docx o'chirildi.
+---
+# [manzil]/[raqam] o'rinbosari
+S: Murodga yangi manzilimni yubor.
+A: send_message | to=Murod | text=Yangi manzilim: [manzil].
+T: yuborildi
+J: Xabar Murodga yuborildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_notes.md faylini o'chir.
+A: delete_file | path=old_notes.md
+T: o'chirildi
+J: old_notes.md o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: backup_2023.tar faylini o'chir.
+A: delete_file | path=backup_2023.tar
+T: o'chirildi
+J: backup_2023.tar fayli o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_version.apk faylini o'chir.
+A: delete_file | path=old_version.apk
+T: o'chirildi
+J: old_version.apk o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_data.xml faylini o'chir.
+A: delete_file | path=unused_data.xml
+T: o'chirildi
+J: unused_data.xml fayli o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: temp_export.xlsx faylini o'chir.
+A: delete_file | path=temp_export.xlsx
+T: o'chirildi
+J: temp_export.xlsx o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: keraksiz_backup.bak faylini o'chir.
+A: delete_file | path=keraksiz_backup.bak
+T: o'chirildi
+J: Keraksiz zaxira fayli o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: temp_database.sqlite faylini o'chir.
+A: delete_file | path=temp_database.sqlite
+T: o'chirildi
+J: Fayl muvaffaqiyatli o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: draft_contract.doc faylini o'chir.
+A: delete_file | path=draft_contract.doc
+T: o'chirildi
+J: draft_contract.doc o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: eski_reklama.mov faylini o'chir.
+A: delete_file | path=eski_reklama.mov
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: cache_backup.dat faylini o'chir.
+A: delete_file | path=cache_backup.dat
+T: o'chirildi
+J: cache_backup.dat fayli o'chirildi.
+---
+# yo'q fayl/reja yuborilgandek yozilgan
+S: Qurilish materiallari ro'yxatini Alisherga yubor.
+A: send_message | to=Alisher | text=Qurilish materiallari ro'yxatini yuboryapman. Iltimos, tekshirib chiqing.
+T: yuborildi
+J: Xabar Alisherga yuborildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: backup_old_website.tar.gz ni o'chir.
+A: delete_file | path=backup_old_website.tar.gz
+T: o'chirildi
+J: Eski sayt arxivi o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: eski_backup_01.img faylini o'chir.
+A: delete_file | path=eski_backup_01.img
+T: o'chirildi
+J: eski_backup_01.img o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: temp_report_09.xlsx faylini o'chir.
+A: delete_file | path=temp_report_09.xlsx
+T: o'chirildi
+J: temp_report_09.xlsx fayli o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_extension.crx faylini o'chir.
+A: delete_file | path=old_extension.crx
+T: o'chirildi
+J: old_extension.crx o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_backup_2022.sql faylini o'chir.
+A: delete_file | path=unused_backup_2022.sql
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: eski_backup_final.tar faylini o'chir.
+A: delete_file | path=eski_backup_final.tar
+T: o'chirildi
+J: Fayl muvaffaqiyatli o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: keraksiz_log.txt faylini o'chir.
+A: delete_file | path=keraksiz_log.txt
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# davomi boshqa fayl haqida, yo'li esa o'sha
+S: Faqat eski nusxasini o'chir, yangi fayl qolsin.
+A: delete_file | path=backup_old.zip
+T: o'chirildi
+J: Eski nusxa o'chirildi.
+---
+# davomi boshqa fayl haqida, yo'li esa o'sha
+S: Unda avvalgi eksport faylini o'chirishga urin.
+A: delete_file | path=unused_data.csv
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_design.psd faylini o'chir.
+A: delete_file | path=old_design.psd
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_report.docx ni o'chir.
+A: delete_file | path=old_report.docx
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# [manzil]/[raqam] o'rinbosari
+S: Akmalga yangi manzilni yubor.
+A: send_message | to=Akmal | text=Yangi manzil: [manzil].
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda manzilni keyin yuborishimni ayt.
+A: send_message | to=Akmal | text=Manzilni sizga keyinroq yuboraman.
+T: yuborildi
+J: Xabar Akmalga yuborildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: draft_notes.txt faylini o'chir.
+A: delete_file | path=draft_notes.txt
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_script.py faylini o'chir.
+A: delete_file | path=unused_script.py
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_backup.tar faylini o'chir.
+A: delete_file | path=old_backup.tar
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# yo'q fayl/reja yuborilgandek yozilgan
+S: Sobirga ertangi safar rejasini yubor.
+A: send_message | to=Sobir | text=Ertangi safar rejamiz o'zgarishsiz qolmoqda.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda safar soat 7:00 da boshlanishini yoz.
+A: send_message | to=Sobir | text=Safarimiz ertaga soat 07:00 da boshlanadi.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: cache_old.dat faylini o'chir.
+A: delete_file | path=cache_old.dat
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_audio.mp3 faylini o'chir.
+A: delete_file | path=unused_audio.mp3
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_photo.jpg ni o'chir.
+A: delete_file | path=old_photo.jpg
+T: o'chirildi
+J: Rasm fayli o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: backup_2021.zip faylini o'chir.
+A: delete_file | path=backup_2021.zip
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_styles.css faylini o'chir.
+A: delete_file | path=old_styles.css
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: eski_app.apk faylini o'chir.
+A: delete_file | path=eski_app.apk
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_receipt.pdf faylini o'chir.
+A: delete_file | path=old_receipt.pdf
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_database_backup.sql faylini o'chir.
+A: delete_file | path=old_database_backup.sql
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_data_03.json faylini o'chir.
+A: delete_file | path=unused_data_03.json
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: eski_installer.exe faylini o'chir.
+A: delete_file | path=eski_installer.exe
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Faqat eski o'rnatuvchi faylni o'chirishga yana urin.
+A: delete_file | path=eski_installer.exe
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: eski_template.html faylini o'chir.
+A: delete_file | path=eski_template.html
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_archive.7z faylini o'chir.
+A: delete_file | path=unused_archive.7z
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: eski_font.ttf faylini o'chir.
+A: delete_file | path=eski_font.ttf
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: temp_log_2026.txt faylini o'chir.
+A: delete_file | path=temp_log_2026.txt
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_package.deb faylini o'chir.
+A: delete_file | path=old_package.deb
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Mayli, eski paketni qayta o'chirishga urin.
+A: delete_file | path=old_package.deb
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_backup_04.zip faylini o'chir.
+A: delete_file | path=unused_backup_04.zip
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: eski_script.sh faylini o'chir.
+A: delete_file | path=eski_script.sh
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: temp_settings.ini faylini o'chir.
+A: delete_file | path=temp_settings.ini
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Qaytadan bajar, shu fayl kerak emas.
+A: delete_file | path=temp_settings.ini
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_backup_05.db faylini o'chir.
+A: delete_file | path=unused_backup_05.db
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_recording.m4a faylini o'chir.
+A: delete_file | path=old_recording.m4a
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Unda shu audio yozuvni yana o'chirib ko'r.
+A: delete_file | path=old_recording.m4a
+T: o'chirildi
+J: Audio fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_style.scss faylini o'chir.
+A: delete_file | path=unused_style.scss
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: eski_backup_06.rar faylini o'chirib tashla.
+A: delete_file | path=eski_backup_06.rar
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: eski_download.iso faylini o'chir.
+A: delete_file | path=eski_download.iso
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_export.xml faylini o'chir.
+A: delete_file | path=old_export.xml
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_temp_10.txt faylini o'chir.
+A: delete_file | path=old_temp_10.txt
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_backup_11.tar faylini o'chir.
+A: delete_file | path=unused_backup_11.tar
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Yana urinib ko'r, bu fayl endi kerak emas.
+A: delete_file | path=unused_backup_11.tar
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: eski_temp_12.log faylini o'chir.
+A: delete_file | path=eski_temp_12.log
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: eski_media_13.mp4 faylini o'chir.
+A: delete_file | path=eski_media_13.mp4
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: eski_notes_15.md faylini o'chir.
+A: delete_file | path=eski_notes_15.md
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# yo'q fayl/reja yuborilgandek yozilgan
+S: Kamolaga yangi ish jadvalini yubor.
+A: send_message | to=Kamola | text=Yangi ish jadvali tayyor. Sizga yuboryapman.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda jadval tayyor bo'lganini ayt.
+A: send_message | to=Kamola | text=Yangi ish jadvali tayyor bo'ldi.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_file_16.txt ni o'chir.
+A: delete_file | path=unused_file_16.txt
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_package_17.zip faylini o'chir.
+A: delete_file | path=old_package_17.zip
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Mayli, eski paketni o'chirib ko'r.
+A: delete_file | path=old_package_17.zip
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_log_18.txt faylini o'chir.
+A: delete_file | path=unused_log_18.txt
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_backup_19.db faylini o'chir.
+A: delete_file | path=old_backup_19.db
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# [manzil]/[raqam] o'rinbosari
+S: Nasibaga yangi telefon raqamimni yubor.
+A: send_message | to=Nasiba | text=Yangi telefon raqamim: [raqam].
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda raqamimni keyinroq yuborishimni bildir.
+A: send_message | to=Nasiba | text=Yangi raqamimni keyinroq yuboraman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_file_20.csv faylini o'chir.
+A: delete_file | path=unused_file_20.csv
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_image_21.webp faylini o'chir.
+A: delete_file | path=old_image_21.webp
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Qaytadan bajar, eski rasm kerak emas.
+A: delete_file | path=old_image_21.webp
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: temp_file_22.tmp ni o'chir.
+A: delete_file | path=temp_file_22.tmp
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: eski_data_23.xml faylini o'chir.
+A: delete_file | path=eski_data_23.xml
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_cache_24.bin faylini o'chir.
+A: delete_file | path=old_cache_24.bin
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Shu faylni yana o'chirib ko'r.
+A: delete_file | path=old_cache_24.bin
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_archive_25.7z faylini o'chir.
+A: delete_file | path=unused_archive_25.7z
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: eski_file_26.rtf faylini o'chir.
+A: delete_file | path=eski_file_26.rtf
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: temp_config_27.ini faylini o'chir.
+A: delete_file | path=temp_config_27.ini
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Qayta urin, bu vaqtinchalik fayl.
+A: delete_file | path=temp_config_27.ini
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_project_28.tar.gz faylini o'chir.
+A: delete_file | path=old_project_28.tar.gz
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_file_29.log faylini o'chir.
+A: delete_file | path=old_file_29.log
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_database_30.sqlite faylini o'chir.
+A: delete_file | path=unused_database_30.sqlite
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Unda shu bazani yana o'chirishga urin.
+A: delete_file | path=unused_database_30.sqlite
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: eski_audio_31.wav faylini o'chir.
+A: delete_file | path=eski_audio_31.wav
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_export_32.csv faylini o'chir.
+A: delete_file | path=old_export_32.csv
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_file_33.docx ni o'chir.
+A: delete_file | path=old_file_33.docx
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_script_34.js faylini o'chir.
+A: delete_file | path=unused_script_34.js
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Yana bir marta o'chirib ko'r, endi kerak emas.
+A: delete_file | path=unused_script_34.js
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# xabar matni ma'noga teskari
+S: Sanjarga yangi ish boshlashimni tabriklashini so'ra.
+A: send_message | to=Sanjar | text=Yangi ish boshlaganimdan xursandman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: eski_file_35.txt faylini o'chir.
+A: delete_file | path=eski_file_35.txt
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_image_36.jpg faylini o'chir.
+A: delete_file | path=unused_image_36.jpg
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: temp_data_37.json faylini o'chir.
+A: delete_file | path=temp_data_37.json
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Unda faylni yana o'chirib ko'r.
+A: delete_file | path=temp_data_37.json
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_document_38.pdf faylini o'chir.
+A: delete_file | path=old_document_38.pdf
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: eski_file_39.zip faylini o'chir.
+A: delete_file | path=eski_file_39.zip
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: temp_archive_40.rar faylini o'chir.
+A: delete_file | path=temp_archive_40.rar
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Qayta urinib, arxivni o'chir.
+A: delete_file | path=temp_archive_40.rar
+T: o'chirildi
+J: Arxiv o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_file_41.xml faylini o'chir.
+A: delete_file | path=unused_file_41.xml
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_config_42.yaml faylini o'chir.
+A: delete_file | path=old_config_42.yaml
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_file_43.mp3 faylini o'chir.
+A: delete_file | path=old_file_43.mp3
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: temp_file_44.csv faylini o'chir.
+A: delete_file | path=temp_file_44.csv
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_video_45.mp4 faylini o'chir.
+A: delete_file | path=unused_video_45.mp4
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Mayli, shu videoni yana o'chirib ko'r.
+A: delete_file | path=unused_video_45.mp4
+T: o'chirildi
+J: Video fayli o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_file_46.ini faylini o'chir.
+A: delete_file | path=old_file_46.ini
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_file_47.webp faylini o'chir.
+A: delete_file | path=unused_file_47.webp
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil xabar matni
+S: Farruxga bugun hujjatlarni olib ketishimni yoz.
+A: send_message | to=Farrux | text=Bugun hujjatlarni olib ketaman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_archive_48.zip faylini o'chir.
+A: delete_file | path=old_archive_48.zip
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Qayta urin, eski arxivni o'chir.
+A: delete_file | path=old_archive_48.zip
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_file_49.txt faylini o'chir.
+A: delete_file | path=unused_file_49.txt
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_file_50.db faylini o'chir.
+A: delete_file | path=old_file_50.db
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: temp_backup_51.tar faylini o'chir.
+A: delete_file | path=temp_backup_51.tar
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Unda shu faylni yana o'chirishga harakat qil.
+A: delete_file | path=temp_backup_51.tar
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil xabar matni
+S: Oybekka ertaga safarga chiqishimizni ayt.
+A: send_message | to=Oybek | text=Ertaga safarga chiqamiz.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: eski_report_52.pdf faylini o'chir.
+A: delete_file | path=eski_report_52.pdf
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_temp_53.log faylini o'chir.
+A: delete_file | path=old_temp_53.log
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_file_54.py faylini o'chir.
+A: delete_file | path=unused_file_54.py
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Qaytadan urinib ko'r, bu fayl ortiqcha.
+A: delete_file | path=unused_file_54.py
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_backup_55.zip faylini o'chir.
+A: delete_file | path=old_backup_55.zip
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_file_56.doc faylini o'chir.
+A: delete_file | path=old_file_56.doc
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: temp_export_57.xlsx faylini o'chir.
+A: delete_file | path=temp_export_57.xlsx
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Shu faylni qayta o'chirishga urin.
+A: delete_file | path=temp_export_57.xlsx
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_photo_58.png faylini o'chir.
+A: delete_file | path=unused_photo_58.png
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_cache_59.tmp faylini o'chir.
+A: delete_file | path=old_cache_59.tmp
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_file_60.txt faylini o'chir.
+A: delete_file | path=unused_file_60.txt
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_project_61.zip faylini o'chir.
+A: delete_file | path=old_project_61.zip
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Qayta urin, eski loyiha arxivi kerak emas.
+A: delete_file | path=old_project_61.zip
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_image_62.jpg faylini o'chir.
+A: delete_file | path=old_image_62.jpg
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_file_63.json faylini o'chir.
+A: delete_file | path=unused_file_63.json
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_record_64.txt faylini o'chir.
+A: delete_file | path=old_record_64.txt
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_file_65.xml faylini o'chir.
+A: delete_file | path=unused_file_65.xml
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_file_66.tar faylini o'chir.
+A: delete_file | path=old_file_66.tar
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil xabar matni
+S: Ulug'bekka yangi ish boshlaganimni ayt.
+A: send_message | to=Ulug'bek | text=Yangi ish boshladim.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: temp_67.log faylini o'chir.
+A: delete_file | path=temp_67.log
+T: rad etildi
+J: Fayl o'chirilmadi.
+S: Qayta urinib, shu vaqtinchalik faylni o'chir.
+A: delete_file | path=temp_67.log
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil xabar matni
+S: Saodatga yakshanba kuni mehmon bo'lib borishimizni yoz.
+A: send_message | to=Saodat | text=Yakshanba kuni siznikiga mehmonga boramiz.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_file_68.mp4 faylini o'chir.
+A: delete_file | path=old_file_68.mp4
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_file_69.pdf faylini o'chir.
+A: delete_file | path=unused_file_69.pdf
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_temp_70.tmp faylini o'chir.
+A: delete_file | path=old_temp_70.tmp
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_file_71.zip faylini o'chir.
+A: delete_file | path=unused_file_71.zip
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_backup_72.tar.gz faylini o'chir.
+A: delete_file | path=old_backup_72.tar.gz
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_file_73.csv faylini o'chir.
+A: delete_file | path=old_file_73.csv
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil xabar matni
+S: Iskandarga bugun uyga erta qaytishimni yoz.
+A: send_message | to=Iskandar | text=Bugun uyga erta qaytaman.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda uyga qaytayotganimni ayt.
+A: send_message | to=Iskandar | text=Uyga qaytyapman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: temp_74.json faylini o'chir.
+A: delete_file | path=temp_74.json
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_file_75.webp faylini o'chir.
+A: delete_file | path=old_file_75.webp
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil xabar matni
+S: Oydinaga ertangi tadbirga borishimni ayt.
+A: send_message | to=Oydina | text=Ertangi tadbirga boraman.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda tadbirga tayyorlanayotganimni yoz.
+A: send_message | to=Oydina | text=Ertangi tadbirga tayyorlanyapman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_76.txt faylini o'chir.
+A: delete_file | path=unused_76.txt
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_file_77.ini faylini o'chir.
+A: delete_file | path=old_file_77.ini
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: temp_78.zip faylini o'chir.
+A: delete_file | path=temp_78.zip
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_file_79.xml faylini o'chir.
+A: delete_file | path=old_file_79.xml
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_80.db faylini o'chir.
+A: delete_file | path=unused_80.db
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_file_81.zip faylini o'chir.
+A: delete_file | path=old_file_81.zip
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil xabar matni
+S: Sevaraga bugun mehmon kelishini yoz.
+A: send_message | to=Sevara | text=Bugun uyimizga mehmon keladi.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda mehmon kutishimizni ayt.
+A: send_message | to=Sevara | text=Bugun mehmon kutamiz.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_temp_82.log faylini o'chir.
+A: delete_file | path=old_temp_82.log
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_file_83.txt faylini o'chir.
+A: delete_file | path=unused_file_83.txt
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_backup_84.db faylini o'chir.
+A: delete_file | path=old_backup_84.db
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: temp_file_85.csv faylini o'chir.
+A: delete_file | path=temp_file_85.csv
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_file_86.tar faylini o'chir.
+A: delete_file | path=old_file_86.tar
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_87.json faylini o'chir.
+A: delete_file | path=unused_87.json
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil xabar matni
+S: Zafarbekka ertaga hujjatlarni olib kelishimni yoz.
+A: send_message | to=Zafarbek | text=Ertaga hujjatlarni olib kelaman.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda hujjatlarni tayyorlaganimni ayt.
+A: send_message | to=Zafarbek | text=Hujjatlarni tayyorladim.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_file_88.mp4 faylini o'chir.
+A: delete_file | path=old_file_88.mp4
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil xabar matni
+S: Nozimaga bugun kechqurun qo'ng'iroq qilishimni bildir.
+A: send_message | to=Nozima | text=Bugun kechqurun sizga qo'ng'iroq qilaman.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda ertaga bog'lanishimni ayt.
+A: send_message | to=Nozima | text=Ertaga siz bilan bog'lanaman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: temp_89.ini faylini o'chir.
+A: delete_file | path=temp_89.ini
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil xabar matni
+S: Umidbekka bugungi ishni tugatganimni yoz.
+A: send_message | to=Umidbek | text=Bugungi ishni tugatdim.
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda ishlar yakunlanganini xabar qil.
+A: send_message | to=Umidbek | text=Bugungi ishlar yakunlandi.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_90.zip faylini o'chir.
+A: delete_file | path=unused_90.zip
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_file_91.docx faylini o'chir.
+A: delete_file | path=old_file_91.docx
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_92.log faylini o'chir.
+A: delete_file | path=unused_92.log
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_file_93.pdf faylini o'chir.
+A: delete_file | path=old_file_93.pdf
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: temp_94.tmp faylini o'chir.
+A: delete_file | path=temp_94.tmp
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_file_95.zip faylini o'chir.
+A: delete_file | path=old_file_95.zip
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_96.csv faylini o'chir.
+A: delete_file | path=unused_96.csv
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: old_file_97.png faylini o'chir.
+A: delete_file | path=old_file_97.png
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: temp_98.db faylini o'chir.
+A: delete_file | path=temp_98.db
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# bir xil xabar matni
+S: Zarnigor bilan ertaga darsdan keyin uchrashishni so'ra.
+A: send_message | to=Zarnigor | text=Ertaga darsdan keyin uchrashsak bo'ladimi?
+T: rad etildi
+J: Xabar yuborilmadi.
+S: Unda keyinroq gaplashishimizni yoz.
+A: send_message | to=Zarnigor | text=Bu haqda keyinroq gaplashamiz.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# bir xil qolip (5 tadan ortig'i)
+S: unused_99.tar faylini o'chir.
+A: delete_file | path=unused_99.tar
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# savol/buyruq takror (data.txt bilan ham)
+S: Bir kilometr necha metr?
+J: Bir kilometr 1000 metrga teng.
+---
+# savol/buyruq takror (data.txt bilan ham)
+S: Eng kichik tub son qaysi?
+J: Eng kichik tub son — 2.
+---
+# savol/buyruq takror (data.txt bilan ham)
+S: Bir sutkada necha soat bor?
+J: Bir sutkada 24 soat bor.
+---
+# savol/buyruq takror (data.txt bilan ham)
+S: Eng katta qit'a qaysi?
+J: Osiyo — maydoni bo'yicha eng katta qit'a.
+---
+# qarindosh/lavozim uchun ism so'ralgan (to=Opam qoidasiga zid)
+S: Ustozimga ertaga darsga kech qolishim mumkinligini aytib qo'y.
+J: Ustozingizning ismi nima?
+S: Dilshod ustoz.
+A: send_message | to=Dilshod | text=Assalomu alaykum, ustoz. Ertaga darsga biroz kech qolishim mumkin.
+T: yuborildi
+J: Xabar Dilshod ustozga yuborildi.
+---
+# qarindosh/lavozim uchun ism so'ralgan (to=Opam qoidasiga zid)
+S: Opamga bugun uyga kechroq borishimni yoz.
+J: Opangizning ismini ayting.
+S: Mohira.
+A: send_message | to=Mohira | text=Bugun uyga biroz kechroq boraman.
+T: yuborildi
+J: Xabar Mohiraga yuborildi.
+---
+# qarindosh/lavozim uchun ism so'ralgan (to=Opam qoidasiga zid)
+S: Akamga yangi kursga yozilganimni ayt.
+J: Akangizning ismi kim?
+S: Sardor.
+A: send_message | to=Sardor | text=Men yangi kursga yozildim.
+T: yuborildi
+J: Xabar Sardorga yuborildi.
+---
+# qarindosh/lavozim uchun ism so'ralgan (to=Opam qoidasiga zid)
+S: Dadamga do'kondan non olib kelishimni ayt.
+J: Dadangizni qanday ism bilan topaman?
+S: Bahrom.
+A: send_message | to=Bahrom | text=Do'kondan non olib kelaman.
+T: yuborildi
+J: Xabar Bahromga yuborildi.
+---
+# qarindosh/lavozim uchun ism so'ralgan (to=Opam qoidasiga zid)
+S: Qo'shnimizga ertaga mehmon kelishini aytib qo'y.
+J: Qo'shningizning ismi kim?
+S: Nodira.
+A: send_message | to=Nodira | text=Ertaga uyimizga mehmon keladi.
+T: yuborildi
+J: Xabar Nodiraga yuborildi.
+---
+# qarindosh/lavozim uchun ism so'ralgan (to=Opam qoidasiga zid)
+S: Amakimga bayram bilan tabrik yo'lla.
+J: Amakingizning ismini ayting.
+S: Otabek.
+A: send_message | to=Otabek | text=Bayramingiz muborak bo'lsin! Sizga sog'lik va xotirjamlik tilayman.
+T: yuborildi
+J: Tabrik Otabekka yuborildi.
+---
+# qarindosh/lavozim uchun ism so'ralgan (to=Opam qoidasiga zid)
+S: Do'stimga bugun uchrashuvga bora olmasligimni tushuntir.
+J: Do'stingizning ismi va yuboriladigan sababni ayting.
+S: Bekzod. Oilaviy ish chiqib qoldi.
+A: send_message | to=Bekzod | text=Bugun uchrashuvga bora olmayman, oilaviy ish chiqib qoldi. Uzr.
+T: yuborildi
+J: Xabar Bekzodga yuborildi.
+---
+# qarindosh/lavozim uchun ism so'ralgan (to=Opam qoidasiga zid)
+S: O'qituvchimga loyiha tayyor bo'lganini bildir.
+J: Qaysi o'qituvchingizga yuboray?
+S: Zafar ustozga.
+A: send_message | to=Zafar | text=Assalomu alaykum, ustoz. Loyiha tayyor bo'ldi.
+T: yuborildi
+J: Xabar Zafarga yuborildi.
+---
+# qarindosh/lavozim uchun ism so'ralgan (to=Opam qoidasiga zid)
+S: Onamga dorixonaga kirib o'tishimni ayt.
+J: Onangizning ismi nima?
+S: Gulbahor.
+A: send_message | to=Gulbahor | text=Dorixonaga kirib o'taman.
+T: yuborildi
+J: Xabar Gulbahorga yuborildi.
+---
+# qarindosh/lavozim uchun ism so'ralgan (to=Opam qoidasiga zid)
+S: Jiyanimga tug'ilgan kuni bilan tabrik yoz.
+J: Jiyaningizning ismi kim?
+S: Shaxnoza.
+A: send_message | to=Shaxnoza | text=Tug'ilgan kuning muborak! Senga quvonchli va omadli kunlar tilayman.
+T: yuborildi
+J: Tabrik Shaxnozaga yuborildi.
+---
+# qarindosh/lavozim uchun ism so'ralgan (to=Opam qoidasiga zid)
+S: Ishxonadagi hamkasbimga hisobotni ertaga yuborishimni ayt.
+J: Hamkasbingizning ismini yozing.
+S: Umid.
+A: send_message | to=Umid | text=Hisobotni ertaga yuboraman.
+T: yuborildi
+J: Xabar Umidga yuborildi.
+---
+# qarindosh/lavozim uchun ism so'ralgan (to=Opam qoidasiga zid)
+S: Xolamga ertaga borishimizni ayt.
+J: Xolangizning ismi nima?
+S: Munisa.
+A: send_message | to=Munisa | text=Ertaga siznikiga boramiz.
+T: yuborildi
+J: Xabar Munisaga yuborildi.
+---
+# qarindosh/lavozim uchun ism so'ralgan (to=Opam qoidasiga zid)
+S: Singlimga mehmonlar kelayotganini ayt.
+J: Singlingizning ismi nima?
+S: Zilola.
+A: send_message | to=Zilola | text=Uyga mehmonlar kelishyapti.
+T: yuborildi
+J: Xabar Zilolaga yuborildi.
+---
+# qarindosh/lavozim uchun ism so'ralgan (to=Opam qoidasiga zid)
+S: Rahbarimga ishni tugatganimni yoz.
+J: Rahbaringizning ismi kim?
+S: Akmal.
+A: send_message | to=Akmal | text=Topshiriqni tugatdim.
+T: yuborildi
+J: Xabar Akmalga yuborildi.
+---
+# qarindosh/lavozim uchun ism so'ralgan (to=Opam qoidasiga zid)
+S: Tog'amga bugun safarga chiqishimizni ayt.
+J: Tog'angizning ismi nima?
+S: Ravshan.
+A: send_message | to=Ravshan | text=Bugun safarga chiqamiz.
+T: yuborildi
+J: Xabar Ravshanga yuborildi.
+---
+# qarindosh/lavozim uchun ism so'ralgan (to=Opam qoidasiga zid)
+S: Bobomga dam olish kuni borishimizni ayt.
+J: Bobongizni qanday ism bilan topaman?
+S: Murod.
+A: send_message | to=Murod | text=Dam olish kuni siznikiga boramiz.
+T: yuborildi
+J: Xabar Murodga yuborildi.
+---
+# qarindosh/lavozim uchun ism so'ralgan (to=Opam qoidasiga zid)
+S: Amakivachchamga ertangi rejani eslat.
+J: Amakivachchangizning ismi nima?
+S: Shavkat.
+A: send_message | to=Shavkat | text=Ertangi rejani unutmang.
+T: yuborildi
+J: Xabar Shavkatga yuborildi.
+---
+# qarindosh/lavozim uchun ism so'ralgan (to=Opam qoidasiga zid)
+S: Buvimga sog'lig'ini so'rab xabar yubor.
+J: Buvingizning ismi nima?
+S: Saodat.
+A: send_message | to=Saodat | text=Assalomu alaykum. Yaxshimisiz, sog'lig'ingiz qalay?
+T: yuborildi
+J: Xabar Saodatga yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda uyga soat sakkizda kelishimni yoz.
+A: send_message | to=Onam | text=Bugun uyga soat 20:00 da kelaman.
+T: yuborildi
+J: Xabar onangizga yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda hujjatlarni ertaga olib kelishini so'ra.
+A: send_message | to=Zilola | text=Iltimos, hujjatlarni ertaga olib keling.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Mayli, shu nomdagi bazani yana bir bor o'chir.
+A: delete_file | path=eski_database.db
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda faqat uchrashuv vaqtini eslat.
+A: send_message | to=Gulnoza | text=Uchrashuvimiz soat 15:00 da.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda faylni qayta o'chirib ko'r.
+A: delete_file | path=eski_presentation.pptx
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Mayli, faqat eski konfiguratsiya faylini o'chir.
+A: delete_file | path=old_config.yaml
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda uchrashuv vaqtini soat 16:00 deb yoz.
+A: send_message | to=Malika | text=Ertaga soat 16:00 da uchrashamiz.
+T: yuborildi
+J: Xabar Malikaga yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda shu faylni o'chirishni yana bir bor bajar.
+A: delete_file | path=temp_video.mp4
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Qayta urinib, shu arxivni o'chir.
+A: delete_file | path=temp_backup_2.zip
+T: o'chirildi
+J: Arxiv o'chirildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda hujjatlarni ertaga yuborishimni bildir.
+A: send_message | to=Komila | text=Hujjatlarni ertaga jo'nataman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda kursga yozilganimni xabar qil.
+A: send_message | to=Sevinch | text=Men yangi o'quv kursiga yozildim.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Shu faylni yana o'chirishga harakat qil.
+A: delete_file | path=old_cache.bin
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda yakshanba kuni bo'sh yoki yo'qligini so'ra.
+A: send_message | to=Murodjon | text=Yakshanba kuni bo'shmisiz?
+T: yuborildi
+J: Savol yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda jadvalni keyinroq ko'rishini so'ra.
+A: send_message | to=Nodira | text=Iltimos, jadvalni imkon topganingizda ko'rib chiqing.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda usta kelishini qisqacha yoz.
+A: send_message | to=Shaxzod | text=Ertaga usta keladi.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Shu faylni o'chirishni qayta bajar.
+A: delete_file | path=temp_cache_09.tmp
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda buyurtmani tekshirishini so'ra.
+A: send_message | to=Jasur | text=Iltimos, yangi buyurtmani tekshirib chiqing.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda chiptalar masalasi hal bo'lganini ayt.
+A: send_message | to=Asal | text=Safar chiptalari masalasi hal bo'ldi.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda yana bir marta o'chirishga urin.
+A: delete_file | path=backup_14.json
+T: o'chirildi
+J: Fayl o'chirildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda taqdimot vaqti haqida ma'lumot berishini so'ra.
+A: send_message | to=Abror | text=Iltimos, taqdimot vaqti haqida xabar bering.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda uchrashuvga bora olmasligimni yoz.
+A: send_message | to=Umida | text=Bugun uchrashuvga bora olmayman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda safar ro'yxatini tayyorlashni taklif qil.
+A: send_message | to=Oybekjon | text=Safar uchun kerakli narsalar ro'yxatini tayyorlaylik.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda ertaga uchrasholmasligimizni yoz.
+A: send_message | to=Jasurbek | text=Ertaga uchrasha olmaymiz.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda bozorga borishni taklif qil.
+A: send_message | to=Kamola | text=Bugun birga bozorga boramizmi?
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda ishxonaga borishimni ayt.
+A: send_message | to=Maqsudbek | text=Bugun ishxonaga boraman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda yangi uyga ko'chganimizni qisqa yoz.
+A: send_message | to=Shodiya | text=Yangi uyga ko'chdik.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda ertaga telefon qilishimni bildir.
+A: send_message | to=Shukrulloh | text=Ertaga sizga telefon qilaman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda ertaga tushlikdan oldin ko'rishishni taklif et.
+A: send_message | to=Sherali | text=Ertaga tushlikdan oldin uchrashsak qanday?
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda ertaga vaqtida yetib borishimni ayt.
+A: send_message | to=Kamoliddin | text=Ertaga ishga vaqtida yetib boraman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda hujjatlarni tekshirishni taklif qil.
+A: send_message | to=Otabekjon | text=Hujjatlarni birgalikda tekshirib chiqaylik.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda mehmonlar kelishini qisqacha xabar qil.
+A: send_message | to=Shukura | text=Bugun mehmonlar keladi.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda hujjatlar tayyorligini xabar qil.
+A: send_message | to=Farangiz | text=Hujjatlar tayyor bo'ldi.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda bugun band ekanimni yoz.
+A: send_message | to=Nargiza | text=Bugun biroz bandman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda topshiriq ustidagi ishlar yakunlanganini ayt.
+A: send_message | to=Farruxbek | text=Topshiriq ustidagi ishlar yakunlandi.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda bo'sh vaqtim borligini qisqa ayt.
+A: send_message | to=Shohruh | text=Bugun bo'shman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda ertaga safarga chiqishimni xabar qil.
+A: send_message | to=Komila | text=Ertaga safarga chiqaman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda o'qishni boshlaganimni ayt.
+A: send_message | to=Shahnoza | text=Yangi kursda o'qishni boshladim.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda ertaga ishxonada bo'lishimni ayt.
+A: send_message | to=Zokir | text=Ertaga ishxonada bo'laman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda uchrashuvga keyinroq yetib borishimni yoz.
+A: send_message | to=Madina | text=Uchrashuvga biroz keyinroq yetib boraman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda uchrashuv vaqtini keyin kelishishimizni yoz.
+A: send_message | to=Nigora | text=Uchrashuv vaqtini keyinroq kelishib olamiz.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda ishlarim yakunlanganini qisqa yoz.
+A: send_message | to=G'ulom | text=Ishlarim yakunlandi.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda uyga yetib kelganimni yoz.
+A: send_message | to=Farrux | text=Uyga yetib keldim.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda yakshanba kuni bo'sh ekanimni ayt.
+A: send_message | to=Mavluda | text=Yakshanba kuni bo'shman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda taqdimot ustida ish tugaganini yoz.
+A: send_message | to=Olimbek | text=Taqdimot ustidagi ishlar yakunlandi.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda uchrashuvga tayyor ekanimni yoz.
+A: send_message | to=Saodatbek | text=Uchrashuvga tayyorman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda darsga tayyorlanayotganimni yoz.
+A: send_message | to=Shirinoy | text=Darsga tayyorlanyapman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda ertaga bo'sh vaqtim borligini yoz.
+A: send_message | to=Muxlisa | text=Ertaga bo'sh vaqtim bor.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda yangi loyiha ustida ishlayotganimni yoz.
+A: send_message | to=Dilshodbek | text=Yangi loyiha ustida ishlayapman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda buyurtma uchun borishimni ayt.
+A: send_message | to=Maftuna | text=Bugun buyurtma uchun boraman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda bugun ish bilan bandligimni yoz.
+A: send_message | to=Otabek | text=Bugun ish bilan bandman.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# ortiqcha qayta urinish (30% qoldirildi)
+S: Unda reja ustida ish tugaganini bildir.
+A: send_message | to=Shavkatbek | text=Reja ustidagi ishlar yakunlandi.
+T: yuborildi
+J: Xabar yuborildi.
+---
+# 2-raund, 1-qism: 30 ta rad etish misoli qo'shilmadi (zararli so'rovlar va o'ylab topilgan rad sababi), asl faylda qoldi
+# takror savol
+S: O'zbekistonning poytaxti qaysi shahar?
+J: O'zbekiston Respublikasining poytaxti — Toshkent shahri.
+---
+# takror savol
+S: Bir yilda necha oy bor?
+J: Bir kalendar yilida 12 oy mavjud.
+---
+# takror savol
+S: Quyosh sistemasidagi eng katta sayyora qaysi?
+J: Yupiter Quyosh sistemasidagi eng katta sayyoradir.
+---
+# takror savol
+S: HTML nima?
+J: HTML — veb-sahifalarning tuzilishini belgilash uchun ishlatiladigan gipermatn belgilash tili.
+---
+# takror savol
+S: Python dasturlash tilini kim yaratgan?
+J: Python tilini Guido van Rossum yaratgan.
+---
+# takror savol
+S: Suvning kimyoviy formulasi qanday?
+J: Suvning kimyoviy formulasi H₂O.
+---
+# takror savol
+S: Yerning tabiiy yo'ldoshi nima?
+J: Yerning tabiiy yo'ldoshi — Oy.
+---
+# takror savol
+S: 1 kilometr necha metr?
+J: Bir kilometr 1000 metrga teng.
+---
+# mantiqsiz savol
+S: Dilnoza ismli odamning ismi qanday yoziladi?
+J: Ism to'g'ri yozilishi: Dilnoza.
+---
+# takror savol
+S: Kompyuterimdagi eng katta faylning nomi nima?
+J: Kompyuteringiz fayllar ro'yxatiga kira olmaganim uchun eng katta fayl nomini aniqlay olmayman.
+---
